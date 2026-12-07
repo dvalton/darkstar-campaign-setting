@@ -3,7 +3,7 @@
   "_key": "!items!T3hBWy8SpQ0EGgxa",
   "name": "Spell Effect: Systems Overwatch",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/spells/systems-overwatch.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-spells.Item.nVRMEK7s7Y0uWl7L]. +1 status bonus to checks to Disable a Device, Recall Knowledge about technology, or Seek hidden technological threats while in the area.</p>"

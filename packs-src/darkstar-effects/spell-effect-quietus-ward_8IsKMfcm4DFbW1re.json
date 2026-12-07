@@ -3,7 +3,7 @@
   "_key": "!items!8IsKMfcm4DFbW1re",
   "name": "Spell Effect: Quietus Ward",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/spells/quietus-ward.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-spells.Item.jSSMAGBNJlep1stf]. Resistance to mental damage, a +1 status bonus to saving throws against emotion, fear and mental effects, and a success on one such save becomes a critical success.</p>"

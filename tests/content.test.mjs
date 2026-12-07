@@ -150,3 +150,9 @@ test("journals use the later date for conflicts", () => {
 test("module.json packs exist", () => {
   for (const p of manifest.packs) assert.ok(fs.existsSync(path.join(ROOT, "packs-src", p.name)), p.name);
 });
+
+test("module image paths point at files shipped in the module", () => {
+  const paths = [...text.matchAll(/modules\/darkstar-campaign-setting\/([^"]+?\.webp)/g)].map((m) => m[1]);
+  assert.ok(paths.length >= 10);
+  for (const p of paths) assert.ok(fs.existsSync(path.join(ROOT, p)), p);
+});

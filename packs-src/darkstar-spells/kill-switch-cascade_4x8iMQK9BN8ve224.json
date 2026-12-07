@@ -3,7 +3,7 @@
   "_key": "!items!4x8iMQK9BN8ve224",
   "name": "Kill-Switch Cascade",
   "type": "spell",
-  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/spells/kill-switch-cascade.webp",
   "system": {
     "area": null,
     "cost": {

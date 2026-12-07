@@ -3,7 +3,7 @@
   "_key": "!items!nVRMEK7s7Y0uWl7L",
   "name": "Systems Overwatch",
   "type": "spell",
-  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/spells/systems-overwatch.webp",
   "system": {
     "area": {
       "type": "burst",

@@ -3,7 +3,7 @@
   "_key": "!items!gc8YwOYjAHlscZr4",
   "name": "Spell Effect: Divergence Window",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/spells/divergence-window.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-spells.Item.tujuykWZaCq8Ys8w]. The first time each round you would critically fail a check or saving throw, you get a failure instead. Once during the spell, when you fail a check or saving throw, you can attempt a DC 11 flat check ([[/r 1d20]]); on a success, you get a success instead.</p>"

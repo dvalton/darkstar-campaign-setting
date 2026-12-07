@@ -3,6 +3,6 @@
 set -e
 cd "$(dirname "$0")/.."
 rm -rf dist && mkdir -p dist
-zip -qr dist/darkstar-campaign-setting.zip module.json README.md LICENSE CHANGELOG.md scripts styles packs
+zip -qr dist/darkstar-campaign-setting.zip module.json README.md LICENSE CHANGELOG.md scripts styles packs assets
 cp module.json dist/module.json
 echo dist/darkstar-campaign-setting.zip

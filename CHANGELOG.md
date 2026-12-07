@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+- Custom icons for the six DSC spells and their spell effects.
+- Pathbuilder/Starbuilder custom pack (`pathbuilder/`).
+
 ## 1.0.0
 
 - First release.

@@ -3,7 +3,7 @@
   "_key": "!items!tujuykWZaCq8Ys8w",
   "name": "Divergence Window",
   "type": "spell",
-  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/spells/divergence-window.webp",
   "system": {
     "area": null,
     "cost": {

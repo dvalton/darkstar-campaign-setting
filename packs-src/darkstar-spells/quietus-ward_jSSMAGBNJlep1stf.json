@@ -3,7 +3,7 @@
   "_key": "!items!jSSMAGBNJlep1stf",
   "name": "Quietus Ward",
   "type": "spell",
-  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/spells/quietus-ward.webp",
   "system": {
     "area": null,
     "cost": {
