@@ -1,0 +1,62 @@
+{
+  "_id": "VPMVhGT1b7ep5cxz",
+  "_key": "!items!VPMVhGT1b7ep5cxz",
+  "name": "Pressure Suit Locker Suit",
+  "type": "equipment",
+  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 2
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>An emergency pressure suit from the lockers placed throughout every ship and station. It grants basic environmental protections for 1 hour and takes 1 minute to don. It offers no armor bonus.</p>"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 0
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 0
+      }
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "pressure-suit-locker-suit"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

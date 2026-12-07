@@ -1,0 +1,54 @@
+{
+  "_id": "kr3nuTvpspNXBJ5e",
+  "_key": "!items!kr3nuTvpspNXBJ5e",
+  "name": "Dead Drop Mastery",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your cutout chains run deep. You can use Cutout Network twice per day, the package it holds can be Medium or smaller, and the civilian route can bypass up to two obvious checkpoints.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Cutout Network"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "dead-drop-mastery"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

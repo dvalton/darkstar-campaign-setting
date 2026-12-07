@@ -1,0 +1,51 @@
+{
+  "_id": "Noq5KF3ondPEE20h",
+  "_key": "!items!Noq5KF3ondPEE20h",
+  "name": "Clean Channel",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Choose one ally within 60 feet who can hear you. That ally can immediately attempt a new saving throw against a mental effect that would end on a success, gaining a +1 status bonus to the roll.</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "envoy",
+        "auditory"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "clean-channel"
+  },
+  "effects": [],
+  "folder": "cen4aQ4ivuX3ozYU",
+  "flags": {}
+}

@@ -1,0 +1,86 @@
+{
+  "_id": "rN07zbXkxwyw7zjP",
+  "_key": "!items!rN07zbXkxwyw7zjP",
+  "name": "Black File Courier Dedication",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<em>Black File Couriers move sensitive data, biological samples, restricted devices and living witnesses through unstable environments, trained in chain of custody, low-signature movement and denial of hostile interpretation.</em>\n<p>You gain the @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.DWXSlGmvyeFTLKT2] reaction.</p>\n<p>While carrying 1 Bulk or less of mission-critical gear, you gain a +1 circumstance bonus to checks to @UUID[Compendium.sf2e.actions.Item.qVNVSmsgpKFGk9hV], to @UUID[Compendium.sf2e.actions.Item.GkmbTGfg8KcgynOA] involving carried cargo, and to @UUID[Compendium.sf2e.actions.Item.VMozDqMMuK5kpoX4].</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Black File Courier archetype."
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "trained in Computers or Thievery"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.darkstar-campaign-setting.darkstar-feats.Item.DWXSlGmvyeFTLKT2"
+      },
+      {
+        "key": "RollOption",
+        "option": "mission-cargo",
+        "toggleable": true,
+        "label": "Carrying 1 Bulk or less of mission-critical gear"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "stealth",
+          "deception"
+        ],
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "mission-cargo",
+          {
+            "or": [
+              "action:conceal-an-object",
+              "action:create-a-diversion",
+              "action:sneak"
+            ]
+          }
+        ],
+        "label": "Black File Courier"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "dedication"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "black-file-courier-dedication"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

@@ -1,0 +1,14 @@
+{
+  "_id": "QIGTMwTCj2AM9ZCj",
+  "_key": "!macros!QIGTMwTCj2AM9ZCj",
+  "name": "Scene Gravity",
+  "type": "script",
+  "command": "game.modules.get('darkstar-campaign-setting')?.api?.gravityDialog();",
+  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "ownership": {
+    "default": 2
+  }
+}

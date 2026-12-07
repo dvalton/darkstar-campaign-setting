@@ -1,0 +1,378 @@
+{
+  "_id": "oFesdr6K64Y9yGI9",
+  "_key": "!actors!oFesdr6K64Y9yGI9",
+  "name": "Kai Nakamura",
+  "type": "npc",
+  "folder": "XKrqhgZQVM4ftNpM",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Feedback Spike",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 26
+        },
+        "damageRolls": {
+          "UefMrL2KChDREb0e": {
+            "damage": "4d8+13",
+            "damageType": "electricity"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": {
+          "increment": 60,
+          "max": 600
+        },
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "tech",
+            "range-increment-60"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "feedback-spike",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "zDhcqjHwKIilRtfe",
+      "_key": "!actors.items!oFesdr6K64Y9yGI9.zDhcqjHwKIilRtfe",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Distributed Self",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>When Kai's current body or projection is destroyed, he isn't killed: he re-instances in a networked device within 1 mile after 1d4 rounds.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "distributed-self",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "6FuGD13Gtp4CgiX1",
+      "_key": "!actors.items!oFesdr6K64Y9yGI9.6FuGD13Gtp4CgiX1",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Network Ghost",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Kai moves his presence into any networked device within 120 feet, teleporting to its location. He can't do so if the device is in a Faraday-shielded area.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "network-ghost",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "TIlz3dgQ8H75M7GU",
+      "_key": "!actors.items!oFesdr6K64Y9yGI9.TIlz3dgQ8H75M7GU",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Legal Firewall",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> Kai or an ally within 30 feet is targeted by a Hack or a tech effect.<hr />The attacker attempts a @Check[will|dc:38] save; on a failure the effect fails and the attacker's device glitches 1."
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "legal-firewall",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "isI83FA4qtRcLmg7",
+      "_key": "!actors.items!oFesdr6K64Y9yGI9.isI83FA4qtRcLmg7",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Consciousness Rights Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 33
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "consciousness-rights-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "08f5ywSYt8Pz3xri",
+      "_key": "!actors.items!oFesdr6K64Y9yGI9.08f5ywSYt8Pz3xri",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Law Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 29
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "law-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "yVDLrwzqVETiwH30",
+      "_key": "!actors.items!oFesdr6K64Y9yGI9.yVDLrwzqVETiwH30",
+      "sort": 500000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Kai Nakamura",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 4
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 7
+      },
+      "wis": {
+        "mod": 5
+      },
+      "cha": {
+        "mod": 7
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 37
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 214,
+        "temp": 0,
+        "value": 214
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [
+        {
+          "type": "bleed"
+        },
+        {
+          "type": "disease"
+        },
+        {
+          "type": "poison"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "mental",
+          "value": 10
+        }
+      ]
+    },
+    "details": {
+      "blurb": "Digital consciousness; leader of the Consciousness Rights Collective",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "ulnaari-len",
+          "nihongo-sora",
+          "orbitali"
+        ]
+      },
+      "level": {
+        "value": 16
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Age 156 (biological 42 when uploaded). Uploaded due to terminal illness and now sees digital existence as a gift. Leads the Consciousness Rights Collective; rumoured to give legal cover to digital beings in hiding. Stat block for his presence in a networked body or hard-light projection.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 32,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 22
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 28
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 31
+      }
+    },
+    "skills": {
+      "computers": {
+        "base": 33,
+        "special": []
+      },
+      "diplomacy": {
+        "base": 33,
+        "special": []
+      },
+      "society": {
+        "base": 29,
+        "special": []
+      },
+      "deception": {
+        "base": 29,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "humanoid",
+        "tech"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

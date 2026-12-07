@@ -1,0 +1,114 @@
+{
+  "_id": "OhiaeEIEtJcnV03W",
+  "_key": "!actors!OhiaeEIEtJcnV03W",
+  "name": "Explosive Decompression (8)",
+  "type": "hazard",
+  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "folder": null,
+  "flags": {},
+  "effects": [],
+  "items": [
+    {
+      "_id": "UGyvPUZQGVWUl2Da",
+      "_key": "!actors.items!OhiaeEIEtJcnV03W.UGyvPUZQGVWUl2Da",
+      "name": "Vent",
+      "type": "action",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 0,
+      "effects": [],
+      "flags": {},
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> The hull is breached.\n<hr />\n<p>Creatures within 30 feet of the breach attempt a @Check[reflex|dc:26] save.</p>\n<strong>Critical Success</strong> The creature braces and isn't moved.<br /><strong>Success</strong> The creature is pulled 10 feet toward the breach.<br /><strong>Failure</strong> The creature is pulled 20 feet toward the breach and takes @Damage[(4d8+18)[bludgeoning]] damage from debris (halved if it stops short of the breach).<br /><strong>Critical Failure</strong> As failure, and the creature is pulled through the breach into vacuum unless it's tethered.\n<p>Creatures without environmental protection are exposed to vacuum until the breach is sealed.</p>"
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "vent",
+        "traits": {
+          "value": []
+        },
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Explosive Decompression (8)",
+    "actorLink": false
+  },
+  "system": {
+    "attributes": {
+      "ac": {
+        "value": null
+      },
+      "emitsSound": false,
+      "hardness": 0,
+      "hp": {
+        "details": "",
+        "max": 0,
+        "temp": 0,
+        "value": 0
+      },
+      "immunities": [],
+      "resistances": [],
+      "weaknesses": [],
+      "stealth": {
+        "details": "",
+        "value": null
+      }
+    },
+    "details": {
+      "description": "<p>A hull breach vents the compartment to vacuum. Loose objects and people are dragged toward the hole.</p>",
+      "disable": "<p>@Check[crafting|dc:24] or @Check[athletics|dc:26] to seal the breach (two successes), or use Emergency Sealant Drill; a sealed bulkhead ends the hazard.</p>",
+      "isComplex": false,
+      "level": {
+        "value": 8
+      },
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      },
+      "reset": "",
+      "routine": ""
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0
+      },
+      "reflex": {
+        "value": 0
+      },
+      "will": {
+        "value": 0
+      }
+    },
+    "traits": {
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "environmental",
+        "tech"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_id": "XjGa96mgJKRxgKjY",
+  "_key": "!journal!XjGa96mgJKRxgKjY",
+  "name": "Culture & Media",
+  "pages": [
+    {
+      "_id": "kte4Xt5FGKxSAAEq",
+      "_key": "!journal.pages!XjGa96mgJKRxgKjY.kte4Xt5FGKxSAAEq",
+      "name": "The Last Earth Day (2487)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The documentary of the day Earth's crisis was declared resolved; an annual viewing tradition and a source of humanity's confidence.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "2wXwo1qLrUbJyBva",
+      "_key": "!journal.pages!XjGa96mgJKRxgKjY.2wXwo1qLrUbJyBva",
+      "name": "Starlight Memories",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Consciousness art installation where visitors live others' recorded memories. Profound, disturbing and a pilgrimage destination.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "1gflVzcm6UJqKfoJ",
+      "_key": "!journal.pages!XjGa96mgJKRxgKjY.1gflVzcm6UJqKfoJ",
+      "name": "The Long Night",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Serial drama about a generation ship's sixty-year voyage; watched by billions and starring Zara Volkov as Dr. Sarah Chen.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "aZwDzIixeZs934u9",
+      "_key": "!journal.pages!XjGa96mgJKRxgKjY.aZwDzIixeZs934u9",
+      "name": "Void Songs",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Music composed in zero gravity from spacecraft resonance and translated solar radiation; born among Void Mystics, embraced by Cosmists.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "p3sfMC5ztQdoc8NH",
+      "_key": "!journal.pages!XjGa96mgJKRxgKjY.p3sfMC5ztQdoc8NH",
+      "name": "The Expansion Files",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>James Okoye's programme, the main public source on the Expansion Initiative; its questions are getting sharper.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "BEkXY7hSgSnO0IOn",
+      "_key": "!journal.pages!XjGa96mgJKRxgKjY.BEkXY7hSgSnO0IOn",
+      "name": "Sports",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Void-sports (zero-g racing, diving, acrobatics), traditional Earth and Mars sports, and mixed-gravity competitions.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "OYoSzokrb2cJd9dm",
+  "sort": 8,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

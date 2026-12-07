@@ -1,0 +1,46 @@
+{
+  "_id": "SFLPxIB6Re5bLbGc",
+  "_key": "!items!SFLPxIB6Re5bLbGc",
+  "name": "Pioneer Baseline Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Baseline Human",
+      "slug": "baseline-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.lfzOkGtCR4fmceym"
+    },
+    "description": {
+      "value": "<p>You might be the child of surveyors, frontier settlers or diplomats stationed far from home. Choose cold or heat; for the chosen element, environmental effects are one step less extreme for you. You become trained in Survival (or another skill of your choice if you already were) and gain the @UUID[Compendium.sf2e.feats.Item.4tTkRyOQ0VuRBac3] skill feat.</p>"
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.survival.rank",
+        "value": 1
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.sf2e.feats.Item.4tTkRyOQ0VuRBac3"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Starfinder Player Core"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "pioneer-baseline-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

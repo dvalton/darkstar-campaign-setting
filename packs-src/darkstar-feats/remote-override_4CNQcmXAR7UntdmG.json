@@ -1,0 +1,55 @@
+{
+  "_id": "4CNQcmXAR7UntdmG",
+  "_key": "!items!4CNQcmXAR7UntdmG",
+  "name": "Remote Override",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You reach into a device through your interface. You attempt to @UUID[Compendium.sf2e.actions.Item.RF8xNJ8QsMwogerB] a device within 60 feet without needing to touch it or have a hacking toolkit, though a critical failure also makes you @UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{stupefied 1} for 1 minute.</p>"
+    },
+    "level": {
+      "value": 9
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "trained in Computers"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cyber-augmented",
+        "concentrate"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "remote-override"
+  },
+  "effects": [],
+  "folder": "OXRI1DeGrOv1S7MB",
+  "flags": {}
+}

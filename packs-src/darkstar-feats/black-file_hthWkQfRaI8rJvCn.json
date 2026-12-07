@@ -1,0 +1,54 @@
+{
+  "_id": "hthWkQfRaI8rJvCn",
+  "_key": "!items!hthWkQfRaI8rJvCn",
+  "name": "Black File",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your Compartment Case can hold 4 Bulk. Non-specialized scans can't detect its contents at all, and a specialized scan reveals them only if its check result meets or exceeds your class DC.</p>"
+    },
+    "level": {
+      "value": 18
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Compartment Case"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "black-file"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

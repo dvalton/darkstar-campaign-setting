@@ -1,0 +1,75 @@
+{
+  "_id": "AGeDvdiKmslJekfQ",
+  "_key": "!items!AGeDvdiKmslJekfQ",
+  "name": "Hard Insertion",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you Force Open, Leap, Fly or Pilot through hazardous entry conditions as part of the first round of an encounter, you gain a +2 circumstance bonus to the relevant check. On a success, one ally within 30 feet can Step or Stride up to half their Speed as a reaction.</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Null-Breach Specialist Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "hard-insertion",
+        "toggleable": true,
+        "label": "Hazardous entry during the first round"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "athletics",
+          "acrobatics",
+          "piloting"
+        ],
+        "type": "circumstance",
+        "value": 2,
+        "predicate": [
+          "hard-insertion"
+        ],
+        "label": "Hard Insertion"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "hard-insertion"
+  },
+  "effects": [],
+  "folder": "l8T8yLfB0pwvsfcn",
+  "flags": {}
+}

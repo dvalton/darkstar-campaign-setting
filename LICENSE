@@ -1,0 +1,36 @@
+Darkstar Campaign Setting — Foundry VTT module
+
+Code (scripts/, styles/, tools/, content/*.py, tests/): MIT License
+
+Copyright (c) 2026 dvalton
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+-------------------------------------------------------------------------------------------------------------------
+
+ORC Notice
+
+This product is licensed under the ORC License held in the Library of Congress at TX 9-307-067 and available online at
+various locations including www.paizo.com/orclicense, www.azoralaw.com/orclicense, and others. All warranties are
+disclaimed as set forth therein.
+
+Attribution: This product is based on the following Licensed Material: Starfinder Player Core © 2025, Paizo Inc.,
+Authors: Jessica Catalan, Thurston Hillman, Jenny Jarzabski and others. Game mechanics used with the Starfinder Second
+Edition system for Foundry VTT.
+
+Reserved Material: The Darkstar setting — its names, places, organizations, characters, history, languages and story
+text — is Reserved Material and is not licensed under the ORC License.
+
+Expressly Designated Licensed Material: the game mechanics (rules text) of the ancestries, heritages, feats, spells,
+equipment, effects and hazards in this product.

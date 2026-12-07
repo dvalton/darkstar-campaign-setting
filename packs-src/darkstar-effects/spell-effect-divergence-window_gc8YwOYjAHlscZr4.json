@@ -1,0 +1,71 @@
+{
+  "_id": "gc8YwOYjAHlscZr4",
+  "_key": "!items!gc8YwOYjAHlscZr4",
+  "name": "Spell Effect: Divergence Window",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-spells.Item.tujuykWZaCq8Ys8w]. The first time each round you would critically fail a check or saving throw, you get a failure instead. Once during the spell, when you fail a check or saving throw, you can attempt a DC 11 flat check ([[/r 1d20]]); on a success, you get a success instead.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "minutes",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "divergence-first-crit-fail",
+        "toggleable": true,
+        "label": "First critical failure this round",
+        "value": true
+      },
+      {
+        "key": "AdjustDegreeOfSuccess",
+        "selector": [
+          "saving-throw",
+          "skill-check",
+          "perception",
+          "attack-roll"
+        ],
+        "adjustment": {
+          "criticalFailure": "one-degree-better"
+        },
+        "predicate": [
+          "divergence-first-crit-fail"
+        ]
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": [
+        "fortune"
+      ]
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "spell-effect-divergence-window"
+  },
+  "effects": [],
+  "folder": "qPeVA43ltfbpW4xh",
+  "flags": {}
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "6wxHE5vdLVXRc59u",
+  "_key": "!items!6wxHE5vdLVXRc59u",
+  "name": "Weapon-Mount Enhanced Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Enhanced Human",
+      "slug": "enhanced-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.oruLmhubzErNuzfK"
+    },
+    "description": {
+      "value": "<p>One of your forearms houses a hardpoint. During your daily preparations, you can mount one one-handed weapon of 1 Bulk or less on it. While mounted, the weapon can't be disarmed, you can draw or stow it as a free action, and it doesn't occupy your hand when stowed.</p>"
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "weapon-mount",
+        "toggleable": true,
+        "label": "Mounted weapon drawn"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "weapon-mount-enhanced-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

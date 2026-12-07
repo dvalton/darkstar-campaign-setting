@@ -1,0 +1,45 @@
+{
+  "_id": "dsaWDF7D7ruHHwYT",
+  "_key": "!items!dsaWDF7D7ruHHwYT",
+  "name": "Void-Touched Stellar Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Stellar Human",
+      "slug": "stellar-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.Fqo44sd1DnKYUZfR"
+    },
+    "description": {
+      "value": "<p>You were born on a remote station or a long-haul vessel, far from any star's comfort. You gain low-light vision, and the cold resistance from Void-Adapted increases to your level.</p>"
+    },
+    "rules": [
+      {
+        "key": "Sense",
+        "selector": "low-light-vision"
+      },
+      {
+        "key": "Resistance",
+        "type": "cold",
+        "value": "max(1,ceil(@actor.level/2))"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "void-touched-stellar-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

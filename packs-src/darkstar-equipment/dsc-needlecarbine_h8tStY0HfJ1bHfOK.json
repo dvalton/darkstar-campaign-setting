@@ -1,0 +1,104 @@
+{
+  "_id": "h8tStY0HfJ1bHfOK",
+  "_key": "!items!h8tStY0HfJ1bHfOK",
+  "name": "DSC Needlecarbine",
+  "type": "weapon",
+  "img": "systems/sf2e/icons/default-icons/weapon.svg",
+  "system": {
+    "ammo": {
+      "baseType": "projectile-ammo",
+      "builtIn": false,
+      "capacity": 12
+    },
+    "baseItem": null,
+    "bonus": {
+      "value": 0
+    },
+    "bulk": {
+      "value": 1
+    },
+    "category": "martial",
+    "containerId": null,
+    "damage": {
+      "damageType": "piercing",
+      "dice": 1,
+      "die": "d8"
+    },
+    "description": {
+      "value": "<p>A slim, low-signature long arm built for controlled shots in crowded environments.</p>\n<strong>Critical Specialization</strong> If the target is @UUID[Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg]{off-guard}, it takes 1 persistent bleed damage.\n<strong>Usage</strong> magazine (12)."
+    },
+    "expend": 1,
+    "group": "projectile",
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 7
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 330
+      }
+    },
+    "quantity": 1,
+    "range": 90,
+    "reload": {
+      "value": "1"
+    },
+    "rules": [
+      {
+        "key": "Note",
+        "selector": "strike-damage",
+        "text": "If the target is off-guard, it takes [[/r 1[persistent,bleed]]] (critical specialization).",
+        "predicate": [
+          "target:condition:off-guard"
+        ],
+        "outcome": [
+          "criticalSuccess"
+        ],
+        "title": "DSC Needlecarbine"
+      }
+    ],
+    "runes": {
+      "potency": 0,
+      "property": [],
+      "striking": 0
+    },
+    "size": "med",
+    "splashDamage": {
+      "value": 0
+    },
+    "traits": {
+      "rarity": "uncommon",
+      "value": [
+        "agile",
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "held-in-two-hands"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "dsc-needlecarbine"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

@@ -1,0 +1,214 @@
+{
+  "_id": "QnZFFa8uMW6cdhgV",
+  "_key": "!actors!QnZFFa8uMW6cdhgV",
+  "name": "Dr. Priya Mohan",
+  "type": "npc",
+  "folder": "8L5HHonxPBfSjPmY",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Unarmed",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 18
+        },
+        "damageRolls": {
+          "7Y0f5xMmVn6eyak3": {
+            "damage": "3d10+0",
+            "damageType": "bludgeoning"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": null,
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "agile",
+            "nonlethal"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "unarmed",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "seXzCBtejLSim04c",
+      "_key": "!actors.items!QnZFFa8uMW6cdhgV.seXzCBtejLSim04c",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Dataism Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 27
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "dataism-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "jtSLLfuf01oKScvz",
+      "_key": "!actors.items!QnZFFa8uMW6cdhgV.jtSLLfuf01oKScvz",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Dr. Priya Mohan",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 2
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 4
+      },
+      "wis": {
+        "mod": 5
+      },
+      "cha": {
+        "mod": 6
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 29
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 152,
+        "temp": 0,
+        "value": 152
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Leading Dataism philosopher",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "hindiri",
+          "ulnaari-len"
+        ]
+      },
+      "level": {
+        "value": 12
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Age 156 (biological 44). Author of \"Information as Sacred\"; teaches at the Academy; now investigating whether governments hide consciousness technology.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 23,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 16
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 19
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 22
+      }
+    },
+    "skills": {
+      "occultism": {
+        "base": 27,
+        "special": []
+      },
+      "computers": {
+        "base": 23,
+        "special": []
+      },
+      "society": {
+        "base": 23,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

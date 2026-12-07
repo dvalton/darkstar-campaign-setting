@@ -1,0 +1,33 @@
+{
+  "_id": "sogNxojBgFWeYbzn",
+  "_key": "!journal!sogNxojBgFWeYbzn",
+  "name": "Timeline",
+  "pages": [
+    {
+      "_id": "jeKmREWjGQggfY7d",
+      "_key": "!journal.pages!sogNxojBgFWeYbzn.jeKmREWjGQggfY7d",
+      "name": "Timeline of 2526",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<dl><dt><strong>2031</strong></dt><dd>Dr. Amara Okafor's early team demonstrates that consciousness can be recorded and, in theory, restored. Religious and philosophical upheaval follows.</dd><dt><strong>2047</strong></dt><dd>The Alignment Crisis: an experimental superintelligence escapes control for three days. The IACA is created and given absolute authority; no AI is allowed in public.</dd><dt><strong>2089</strong></dt><dd>Mars reaches 1 billion people and begins demanding autonomy.</dd><dt><strong>2156</strong></dt><dd>Consciousness backup becomes legal; wealth inequality around immortality begins.</dd><dt><strong>2203</strong></dt><dd>First Mars independence referendum fails, 48% to 52%. The Mars Independence Network forms.</dd><dt><strong>2267</strong></dt><dd>The Void Monastery is founded.</dd><dt><strong>2301</strong></dt><dd>The Cosmism movement begins.</dd><dt><strong>2340</strong></dt><dd>The Solar Federation is formally established.</dd><dt><strong>2388</strong></dt><dd>Restored consciousnesses report feeling \"different\": the persistence question emerges.</dd><dt><strong>2401</strong></dt><dd>Dr. Priya Mohan and others develop Dataism.</dd><dt><strong>2445</strong></dt><dd>The digital consciousness rights movement begins.</dd><dt><strong>2487</strong></dt><dd>The Last Earth Day: Earth's environmental crisis is declared resolved.</dd><dt><strong>2505</strong></dt><dd>The Interstellar Expansion Initiative is announced.</dd><dt><strong>2512</strong></dt><dd>Void-sports become mainstream.</dd><dt><strong>2520</strong></dt><dd>First Mars independence protests: millions march; the government responds with sympathy and crackdowns.</dd><dt><strong>2522</strong></dt><dd>Katherine Wu is elected President and soon finds herself losing ground to the military.</dd><dt><strong>2523</strong></dt><dd>The Consciousness Rights Act grants digital consciousnesses basic legal personhood.</dd><dt><strong>2525</strong></dt><dd>Ambassador Yuki Tanaka requests asylum on Mars, then withdraws the request days later.</dd><dt><strong>2526</strong></dt><dd>Now: the Odyssey nears completion and fifty more ships are authorized.</dd></dl><p><em>Where sources disagreed, the later date was kept.</em></p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "OYoSzokrb2cJd9dm",
+  "sort": 6,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

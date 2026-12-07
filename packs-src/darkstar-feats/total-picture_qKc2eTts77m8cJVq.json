@@ -1,0 +1,54 @@
+{
+  "_id": "qKc2eTts77m8cJVq",
+  "_key": "!items!qKc2eTts77m8cJVq",
+  "name": "Total Picture",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Correlate Evidence takes you 1 minute instead of 10, and each time you use it you can ask two of its questions instead of one.</p>"
+    },
+    "level": {
+      "value": 18
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Correlate Evidence"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "total-picture"
+  },
+  "effects": [],
+  "folder": "JdbBSFEQua2jkYFe",
+  "flags": {}
+}

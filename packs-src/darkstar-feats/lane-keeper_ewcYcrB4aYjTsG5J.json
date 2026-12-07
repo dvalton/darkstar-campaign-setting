@@ -1,0 +1,54 @@
+{
+  "_id": "ewcYcrB4aYjTsG5J",
+  "_key": "!items!ewcYcrB4aYjTsG5J",
+  "name": "Lane Keeper",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Squares adjacent to you are difficult terrain for enemies, and an enemy that starts its turn adjacent to you can't Step away from you unless it first succeeds at an Acrobatics check against your class DC.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Hold the Threshold"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "lane-keeper"
+  },
+  "effects": [],
+  "folder": "8BGoK4c8AIqq7TjQ",
+  "flags": {}
+}

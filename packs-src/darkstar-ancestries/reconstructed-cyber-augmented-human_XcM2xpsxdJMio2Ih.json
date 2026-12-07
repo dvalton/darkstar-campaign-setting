@@ -1,0 +1,46 @@
+{
+  "_id": "XcM2xpsxdJMio2Ih",
+  "_key": "!items!XcM2xpsxdJMio2Ih",
+  "name": "Reconstructed Cyber-Augmented Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Cyber-Augmented Human",
+      "slug": "cyber-augmented-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.XhVOHzgoX4VgQ6HB"
+    },
+    "description": {
+      "value": "<p>Most of your body was replaced after catastrophic trauma. You gain 10 Hit Points from your ancestry instead of 8 and the @UUID[Compendium.sf2e.feats.Item.I0BhPWqYf1bbzEYg] feat.</p>"
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "path": "system.attributes.ancestryhp",
+        "value": 10
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.sf2e.feats.Item.I0BhPWqYf1bbzEYg"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "reconstructed-cyber-augmented-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

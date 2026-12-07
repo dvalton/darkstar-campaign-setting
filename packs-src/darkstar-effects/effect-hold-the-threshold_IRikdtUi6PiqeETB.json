@@ -1,0 +1,57 @@
+{
+  "_id": "IRikdtUi6PiqeETB",
+  "_key": "!items!IRikdtUi6PiqeETB",
+  "name": "Effect: Hold the Threshold",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.ahGRjfLEq4OzMp8a]. +1 circumstance bonus to AC against the first melee attack made against you before the start of your next turn.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "rounds",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "ac",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "item:melee"
+        ],
+        "label": "Hold the Threshold"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-hold-the-threshold"
+  },
+  "effects": [],
+  "folder": "eFx6WJUKLHhW0FKg",
+  "flags": {}
+}

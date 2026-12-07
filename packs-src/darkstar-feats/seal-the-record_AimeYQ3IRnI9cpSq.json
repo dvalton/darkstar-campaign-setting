@@ -1,0 +1,74 @@
+{
+  "_id": "AimeYQ3IRnI9cpSq",
+  "_key": "!items!AimeYQ3IRnI9cpSq",
+  "name": "Seal the Record",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your current mission, you get a critical success instead. If you already critically succeeded, the time required is halved.</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Black File Courier Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "seal-the-record",
+        "toggleable": true,
+        "label": "Encrypting, erasing, disabling or spoofing mission records"
+      },
+      {
+        "key": "AdjustDegreeOfSuccess",
+        "selector": [
+          "computers",
+          "thievery"
+        ],
+        "predicate": [
+          "seal-the-record"
+        ],
+        "adjustment": {
+          "success": "one-degree-better"
+        }
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "seal-the-record"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

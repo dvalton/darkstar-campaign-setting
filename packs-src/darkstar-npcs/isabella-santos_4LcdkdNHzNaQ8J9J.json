@@ -1,0 +1,214 @@
+{
+  "_id": "4LcdkdNHzNaQ8J9J",
+  "_key": "!actors!4LcdkdNHzNaQ8J9J",
+  "name": "Isabella Santos",
+  "type": "npc",
+  "folder": "ji9ycdLeKG8hC2SH",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Unarmed",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 14
+        },
+        "damageRolls": {
+          "ghUWiRV1GIu6YzDz": {
+            "damage": "2d10+2",
+            "damageType": "bludgeoning"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": null,
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "agile",
+            "nonlethal"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "unarmed",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "0eAKltH6E3aiK4wC",
+      "_key": "!actors.items!4LcdkdNHzNaQ8J9J.0eAKltH6E3aiK4wC",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Fashion Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 22
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "fashion-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "8kcSfFrhuW5J0gk5",
+      "_key": "!actors.items!4LcdkdNHzNaQ8J9J.8kcSfFrhuW5J0gk5",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Isabella Santos",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 2
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 4
+      },
+      "wis": {
+        "mod": 5
+      },
+      "cha": {
+        "mod": 6
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 24
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 105,
+        "temp": 0,
+        "value": 105
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Creator of void-fashion",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "lusofonia-nova",
+          "orbitali"
+        ]
+      },
+      "level": {
+        "value": 9
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Age 89 (biological 51). Her clothing works in zero-g and high-g and looks extraordinary; now designing \"political fashion\" about Mars independence and consciousness rights.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 19,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 12
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 15
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 21
+      }
+    },
+    "skills": {
+      "crafting": {
+        "base": 22,
+        "special": []
+      },
+      "diplomacy": {
+        "base": 18,
+        "special": []
+      },
+      "society": {
+        "base": 18,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

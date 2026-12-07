@@ -1,0 +1,76 @@
+{
+  "_id": "rvBaUX96FYm86lSV",
+  "_key": "!items!rvBaUX96FYm86lSV",
+  "name": "Vacuum Combatant",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You have fought in more breaches than most soldiers have seen. In zero gravity you don't become clumsy or off-guard from being untethered, and you gain a +1 circumstance bonus to attack rolls in zero gravity and in areas with failing atmosphere.</p>"
+    },
+    "level": {
+      "value": 14
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Null-Breach Specialist Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "failing-atmosphere",
+        "toggleable": true,
+        "label": "Area with failing atmosphere"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "attack-roll",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "environment:gravity:zero",
+              "failing-atmosphere"
+            ]
+          }
+        ],
+        "label": "Vacuum Combatant"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "vacuum-combatant"
+  },
+  "effects": [],
+  "folder": "l8T8yLfB0pwvsfcn",
+  "flags": {}
+}

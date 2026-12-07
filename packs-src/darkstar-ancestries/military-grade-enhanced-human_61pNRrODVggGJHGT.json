@@ -1,0 +1,61 @@
+{
+  "_id": "61pNRrODVggGJHGT",
+  "_key": "!items!61pNRrODVggGJHGT",
+  "name": "Military-Grade Enhanced Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Enhanced Human",
+      "slug": "enhanced-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.oruLmhubzErNuzfK"
+    },
+    "description": {
+      "value": "<p>Your augments came from a defence programme. Your implant strike deals 1d8 damage instead of 1d6 and gains the deadly d8 trait; you can choose slashing or bludgeoning damage each time you Strike with it.</p>"
+    },
+    "rules": [
+      {
+        "key": "DamageDice",
+        "selector": "implant-strike-damage",
+        "override": {
+          "upgrade": true
+        }
+      },
+      {
+        "key": "AdjustStrike",
+        "mode": "add",
+        "property": "weapon-traits",
+        "value": "deadly-d8",
+        "definition": [
+          "item:slug:implant-strike"
+        ]
+      },
+      {
+        "key": "AdjustStrike",
+        "mode": "add",
+        "property": "weapon-traits",
+        "value": "versatile-s",
+        "definition": [
+          "item:slug:implant-strike"
+        ]
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "military-grade-enhanced-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

@@ -1,0 +1,14 @@
+{
+  "_id": "jbzMAbN4NupqR8jh",
+  "_key": "!macros!jbzMAbN4NupqR8jh",
+  "name": "Light-Lag Calculator",
+  "type": "script",
+  "command": "game.modules.get('darkstar-campaign-setting')?.api?.lightLag();",
+  "img": "icons/magic/time/clock-stopwatch-white-blue.webp",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "ownership": {
+    "default": 2
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "_id": "q2UYcB9JhyaA25NM",
+  "_key": "!actors!q2UYcB9JhyaA25NM",
+  "name": "Suit Breach (8)",
+  "type": "hazard",
+  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "folder": null,
+  "flags": {},
+  "effects": [],
+  "items": [
+    {
+      "_id": "gEGs1xITVjjr3Q5s",
+      "_key": "!actors.items!q2UYcB9JhyaA25NM.gEGs1xITVjjr3Q5s",
+      "name": "Leak",
+      "type": "action",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 0,
+      "effects": [],
+      "flags": {},
+      "system": {
+        "actionType": {
+          "value": "free"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> The wearer's suit is breached (typically a critical hit or a failed Reflex save against shrapnel).\n<hr />\n<p>At the end of each of the wearer's turns until patched, it attempts a @Check[fortitude|dc:22] save. On a failure it loses 1 minute of remaining air and becomes fatigued; on a critical failure it also takes @Damage[(4d6)[cold]] damage.</p>"
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "leak",
+        "traits": {
+          "value": []
+        },
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Suit Breach (8)",
+    "actorLink": false
+  },
+  "system": {
+    "attributes": {
+      "ac": {
+        "value": null
+      },
+      "emitsSound": false,
+      "hardness": 0,
+      "hp": {
+        "details": "",
+        "max": 0,
+        "temp": 0,
+        "value": 0
+      },
+      "immunities": [],
+      "resistances": [],
+      "weaknesses": [],
+      "stealth": {
+        "details": "",
+        "value": null
+      }
+    },
+    "details": {
+      "description": "<p>A puncture in a pressure suit leaks air and heat into vacuum.</p>",
+      "disable": "<p>Patch kit (2 actions) or @Check[crafting|dc:20] with improvised materials.</p>",
+      "isComplex": false,
+      "level": {
+        "value": 8
+      },
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      },
+      "reset": "",
+      "routine": ""
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0
+      },
+      "reflex": {
+        "value": 0
+      },
+      "will": {
+        "value": 0
+      }
+    },
+    "traits": {
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "environmental"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "_id": "FVWumxaXTOF3q87M",
+  "_key": "!items!FVWumxaXTOF3q87M",
+  "name": "Firewalled Cyber-Augmented Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Cyber-Augmented Human",
+      "slug": "cyber-augmented-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.XhVOHzgoX4VgQ6HB"
+    },
+    "description": {
+      "value": "<p>Hardened partitions protect your mind. You gain mental resistance equal to half your level (minimum 1), and a +1 circumstance bonus to saving throws against effects with the linguistic or mental trait that would control your actions.</p>"
+    },
+    "rules": [
+      {
+        "key": "Resistance",
+        "type": "mental",
+        "value": "max(1,floor(@actor.level/2))"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "item:trait:mental",
+          {
+            "or": [
+              "inflicts:controlled",
+              "inflicts:confused"
+            ]
+          }
+        ],
+        "label": "Firewalled"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "firewalled-cyber-augmented-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "IT3xB3aDeC95CSad",
+  "_key": "!items!IT3xB3aDeC95CSad",
+  "name": "Versatile Baseline Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Baseline Human",
+      "slug": "baseline-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.lfzOkGtCR4fmceym"
+    },
+    "description": {
+      "value": "<p>Humanity spread across the Solar System because it adapts. Select a 1st-level general feat of your choice for which you meet the prerequisites (as with your ancestry feat, you can select it at any point during character creation).</p>"
+    },
+    "rules": [
+      {
+        "adjustName": false,
+        "choices": {
+          "filter": [
+            "item:level:1",
+            "item:trait:general"
+          ],
+          "itemType": "feat"
+        },
+        "flag": "versatileHeritage",
+        "key": "ChoiceSet",
+        "prompt": "PF2E.SpecificRule.GeneralTraining.Prompt"
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.system.rulesSelections.versatileHeritage}"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Starfinder Player Core"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "versatile-baseline-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

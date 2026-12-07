@@ -1,0 +1,108 @@
+{
+  "_id": "oruLmhubzErNuzfK",
+  "_key": "!items!oruLmhubzErNuzfK",
+  "name": "Enhanced Human",
+  "type": "ancestry",
+  "img": "systems/sf2e/icons/ancestries/human.webp",
+  "system": {
+    "additionalLanguages": {
+      "count": 1,
+      "custom": "",
+      "value": [
+        "huoxinghua",
+        "jamaa-lugha",
+        "ummah-rim",
+        "beltere",
+        "orbitali",
+        "hindiri"
+      ]
+    },
+    "boosts": {
+      "0": {
+        "value": [
+          "str"
+        ]
+      },
+      "1": {
+        "value": [
+          "con"
+        ]
+      },
+      "2": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "flaws": {
+      "0": {
+        "value": [
+          "wis"
+        ]
+      }
+    },
+    "description": {
+      "value": "<em>Genetic packages and implants built bodies for war, for heavy labour and for places that kill the unmodified. Many enhanced humans were made for a purpose before they were old enough to choose it.</em>\n<p>The Player's Guide built enhanced humans on the vesk for their strength, their durability, a natural weapon and their military conditioning. Here the natural weapon is an implant and the ferocity is training.</p>\n<strong>Attributes</strong> Strength, Constitution, one free boost; flaw in Wisdom. <strong>Hit Points</strong> 10. <strong>Speed</strong> 25 feet. <strong>Languages</strong> Kesuun and one more common language of 2526.\n<strong>Character concepts</strong> military professional, security specialist, worker in a lethal environment, someone examining their own origin."
+    },
+    "hands": 2,
+    "hp": 10,
+    "items": {
+      "lVyIi": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Combat Augments",
+        "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.UsjAu1TJ0ozJJ6us"
+      }
+    },
+    "languages": {
+      "custom": "",
+      "value": [
+        "common"
+      ]
+    },
+    "reach": 5,
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "path": "flags.system.standardizedAncestryFeats",
+        "priority": 10,
+        "value": {
+          "ancestralSkills": {
+            "skillOne": "athletics",
+            "skillTwo": "intimidation"
+          }
+        }
+      }
+    ],
+    "size": "med",
+    "speed": 25,
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "humanoid",
+        "human",
+        "enhanced"
+      ]
+    },
+    "vision": "normal",
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "enhanced-human"
+  },
+  "effects": [],
+  "folder": "eh22yzYocTnKr7hU",
+  "flags": {}
+}

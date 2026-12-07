@@ -1,0 +1,64 @@
+{
+  "_id": "CRhsDZp7phYKOM9g",
+  "_key": "!items!CRhsDZp7phYKOM9g",
+  "name": "Mars Defense Veteran",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "str",
+          "con"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You served in Martian planetary defence, fighting across canyon walls, dome scaffolds and orbital platforms. You're skilled, experienced and quietly sympathetic to Martian independence.</p>\n<p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Athletics skill and the Military Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.09PurtIanNUPfNRq] skill feat.</p>"
+    },
+    "items": {
+      "Bfdzy": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Combat Climber",
+        "uuid": "Compendium.sf2e.feats.Item.09PurtIanNUPfNRq"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Military Lore"
+      ],
+      "value": [
+        "athletics"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "mars-defense-veteran"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

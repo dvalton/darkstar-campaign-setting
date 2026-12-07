@@ -1,0 +1,64 @@
+{
+  "_id": "JM6ZngZYCLxahr06",
+  "_key": "!items!JM6ZngZYCLxahr06",
+  "name": "Consciousness Rights Activist",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "cha",
+          "int"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You marched, lobbied and kept protests calm for the Consciousness Rights Collective. You know digital people personally, and you know how quickly a crowd turns.</p>\n<p>Choose two attribute boosts. One must be to <strong>Charisma</strong> or <strong>Intelligence</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Diplomacy skill and the Consciousness Rights Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.6ON8DjFXSMITZleX] skill feat.</p>"
+    },
+    "items": {
+      "eMyGm": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "No Cause for Alarm",
+        "uuid": "Compendium.sf2e.feats.Item.6ON8DjFXSMITZleX"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Consciousness Rights Lore"
+      ],
+      "value": [
+        "diplomacy"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "consciousness-rights-activist"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

@@ -1,0 +1,613 @@
+{
+  "_id": "wq3EXfAcVieBRbFN",
+  "_key": "!journal!wq3EXfAcVieBRbFN",
+  "name": "Phrasebook of 2526",
+  "pages": [
+    {
+      "_id": "HmqJ5REVCPvYdIhw",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.HmqJ5REVCPvYdIhw",
+      "name": "Languages of 2526",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Five centuries of colonization reshaped human language: isolation drove divergence while mixed crews drove simplification, producing prestige languages, stable creoles and spiritual registers. Machine translation is everywhere, but people keep their languages as identity.</p>\n<strong>Kesuun</strong> is the common tongue in this module: every character speaks it. Switching to Kesuun in an emergency or a tense negotiation marks professionalism and the need to be understood.\n<table><thead><tr><th>Language</th><th>Rarity</th><th>Status</th></tr></thead><tbody><tr><td>Kesuun</td><td>Common</td><td>Neutral lingua franca for guaranteed inter-system communication; taught in schools, used in the military, emergency channels and formal legal proceedings.</td></tr><tr><td>Huǒxīnghuà</td><td>Common</td><td>Prestige language of government, law and corporate power.</td></tr><tr><td>Jama'a Lugha</td><td>Common</td><td>Solar trade creole; lingua franca of docks, markets and cheap stations.</td></tr><tr><td>Ummah'Rim</td><td>Common</td><td>Major Martian Islamic macro-language; language of Islamic institutions and domes.</td></tr><tr><td>Belteré</td><td>Common</td><td>Core identity language of Belt-born people; marks spacer heritage.</td></tr><tr><td>Orbitali</td><td>Common</td><td>Working language of big rotating habitats and administrative hubs.</td></tr><tr><td>Hindiri</td><td>Common</td><td>Major diaspora language of South Asian blocks.</td></tr><tr><td>Nusantara Lingua</td><td>Uncommon</td><td>Indonesian/Malay-based space standard for Southeast Asian sectors.</td></tr><tr><td>Turkaz</td><td>Uncommon</td><td>Turkic-majority space language; administrative and trade language.</td></tr><tr><td>Lusofonia Nova</td><td>Uncommon</td><td>Portuguese/Brazilian macro-language for Lusophone blocs.</td></tr><tr><td>Rus'Kas</td><td>Uncommon</td><td>Russian-family language for engineering crews and old settlements.</td></tr><tr><td>Maghrebiyya</td><td>Uncommon</td><td>North African Arabic-family space variant; regional prestige.</td></tr><tr><td>Swahili+</td><td>Uncommon</td><td>Swahili-based macro-language for East African habitats.</td></tr><tr><td>Nihongo-Sora</td><td>Uncommon</td><td>Japanese-derived space language; precision and technical sectors.</td></tr><tr><td>Hausa'Net</td><td>Uncommon</td><td>Hausa-based lingua of West African diaspora sectors.</td></tr><tr><td>Francité Orbite</td><td>Uncommon</td><td>French-family language for Francophone habitats and culture sectors.</td></tr><tr><td>TagLuma</td><td>Uncommon</td><td>Tagalog-based space language; hospitality, medical, crew support.</td></tr><tr><td>Voidkesh</td><td>Uncommon</td><td>Mystic language of Void monasteries; a register used across other languages.</td></tr><tr><td>Kulshaan</td><td>Uncommon</td><td>Ritual language of the Cosmism movement; techno-spiritual vocabulary.</td></tr><tr><td>Sabihaat</td><td>Uncommon</td><td>Scientific standard register; academic and technical language.</td></tr><tr><td>Lingua Swadesh</td><td>Uncommon</td><td>Simplified auxiliary creole for emergencies and rough trade.</td></tr><tr><td>Ulnaari Len</td><td>Rare</td><td>Native language of many digital consciousnesses; emerging post-human speech.</td></tr><tr><td>DeuTech</td><td>Rare</td><td>German-family engineering language; precision and safety-critical systems.</td></tr><tr><td>Hanguk'Void</td><td>Rare</td><td>Korean-derived space language; entertainment and culture sectors.</td></tr><tr><td>Polarny Język</td><td>Rare</td><td>Polish-family language for cold-rim mining and engineering.</td></tr><tr><td>Viet Luu</td><td>Rare</td><td>Vietnamese-family diaspora language; food, agriculture, maintenance.</td></tr><tr><td>Helénikos Neo</td><td>Rare</td><td>Greek-family spiritual and academic language; philosophy and meditation.</td></tr><tr><td>FinnVoid</td><td>Rare</td><td>Finnish-family niche language; cold-rim technical specialists.</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "xlNlQ8TgFp099fYZ",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.xlNlQ8TgFp099fYZ",
+      "name": "Kesuun",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>The Common Tongue – Solar Standard</em> — Common\n<strong>Status:</strong> Neutral lingua franca for guaranteed inter-system communication; taught in schools, used in the military, emergency channels and formal legal proceedings.\n<strong>Where spoken:</strong> Everywhere as a second language; everyone learns it by age 10; mandatory in military, corporate and emergency services.\n<strong>Origin:</strong> ~100% passive fluency, ~60% native. Synthetic hybrid of Mandarin grammar, Arabic vocabulary and English phonetics, simplified and standardized.\n<table><tbody><tr><td><strong>kesaa</strong></td><td>hello (formal-neutral)</td></tr><tr><td><strong>kesai</strong></td><td>hi (casual)</td></tr><tr><td><strong>shai</strong></td><td>yes</td></tr><tr><td><strong>nai</strong></td><td>no</td></tr><tr><td><strong>malak?</strong></td><td>understand?</td></tr><tr><td><strong>malak-shai</strong></td><td>I understand</td></tr><tr><td><strong>malak-nai</strong></td><td>I don't understand</td></tr><tr><td><strong>kelur</strong></td><td>thank you</td></tr><tr><td><strong>sharem</strong></td><td>sorry</td></tr><tr><td><strong>shen-mar?</strong></td><td>what? / say again?</td></tr><tr><td><strong>sol-point</strong></td><td>reference point / baseline / standard</td></tr><tr><td><strong>void-safe</strong></td><td>confirmed safe</td></tr><tr><td><strong>confirm-red</strong></td><td>urgent confirmation needed</td></tr><tr><td><strong>status-check</strong></td><td>situation report</td></tr><tr><td><strong>go-now</strong></td><td>urgent, move immediately</td></tr><tr><td><strong>hold-position</strong></td><td>stay where you are</td></tr><tr><td><strong>need-help</strong></td><td>calling for assistance</td></tr><tr><td><strong>all-clear</strong></td><td>all systems go</td></tr><tr><td><strong>emer-code</strong></td><td>emergency protocol activated</td></tr><tr><td><strong>trade-fair</strong></td><td>honest dealing</td></tr><tr><td><strong>crew-bond</strong></td><td>loyalty / team unity</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "lSl4bLrZ2pToMawf",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.lSl4bLrZ2pToMawf",
+      "name": "Huǒxīnghuà",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>火星话 – Mars Speech</em> — Common\n<strong>Status:</strong> Prestige language of government, law and corporate power.\n<strong>Where spoken:</strong> Mars cities, Martian elites everywhere, high officials on stations and Earth.\n<strong>Origin:</strong> ~18% of the Solar population; Sinitic (Mandarin-based Martian evolution).\n<table><tbody><tr><td><strong>àiya</strong></td><td>ugh / damn</td></tr><tr><td><strong>wā, kù ya</strong></td><td>wow, that's cool</td></tr><tr><td><strong>méi shì</strong></td><td>it's fine</td></tr><tr><td><strong>méi wèntí</strong></td><td>no problem</td></tr><tr><td><strong>zhēn de ma?</strong></td><td>really?</td></tr><tr><td><strong>tài niú le</strong></td><td>insanely impressive</td></tr><tr><td><strong>huǒxīng rén</strong></td><td>Martian</td></tr><tr><td><strong>xīn shēng</strong></td><td>new-born; used for fresh uploads</td></tr><tr><td><strong>língguāng</strong></td><td>flash of insight</td></tr><tr><td><strong>yǔzhòu xīn</strong></td><td>cosmic heart; deep empathy</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "F3ebWlxGGHgE7IEf",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.F3ebWlxGGHgE7IEf",
+      "name": "Jama'a Lugha",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Community Tongue</em> — Common\n<strong>Status:</strong> Solar trade creole; lingua franca of docks, markets and cheap stations.\n<strong>Where spoken:</strong> Belt markets, orbital docks, mixed working crews, merchant ships.\n<strong>Origin:</strong> ~22% of the Solar population as a second language; Arabic, Hausa, Swahili, Urdu and Indonesian foundation.\n<table><tbody><tr><td><strong>salam, habibi</strong></td><td>hey, my friend</td></tr><tr><td><strong>safi, safi</strong></td><td>all good</td></tr><tr><td><strong>khalas</strong></td><td>done; drop it</td></tr><tr><td><strong>haram-deal</strong></td><td>shady deal</td></tr><tr><td><strong>halal-route</strong></td><td>clean, fair plan</td></tr><tr><td><strong>baraka-job</strong></td><td>blessed gig</td></tr><tr><td><strong>wallah</strong></td><td>I swear</td></tr><tr><td><strong>inshallah-dock</strong></td><td>if God wills, we dock</td></tr><tr><td><strong>ummah-crew</strong></td><td>my close crew</td></tr><tr><td><strong>takbir-moment</strong></td><td>big hype moment</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "mWcC12BNe2nYUFcL",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.mWcC12BNe2nYUFcL",
+      "name": "Ummah'Rim",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>أّم ِرم – The Community Rim</em> — Common\n<strong>Status:</strong> Major Martian Islamic macro-language; language of Islamic institutions and domes.\n<strong>Where spoken:</strong> Muslim-majority Martian domes, religious courts, Islamic universities in space.\n<strong>Origin:</strong> ~15% of the Solar population; Arabic, Urdu, Bengali, Turkish and Hausa synthesis.\n<table><tbody><tr><td><strong>salam'star</strong></td><td>peace and stars</td></tr><tr><td><strong>ummah-rim</strong></td><td>our Martian Muslim community</td></tr><tr><td><strong>taqwa-deep</strong></td><td>person of deep God-consciousness</td></tr><tr><td><strong>qalb-light</strong></td><td>heart of light; a good person</td></tr><tr><td><strong>sabr-long</strong></td><td>long patience</td></tr><tr><td><strong>rahma-void</strong></td><td>mercy in the Void</td></tr><tr><td><strong>akhira-upload</strong></td><td>digital afterlife</td></tr><tr><td><strong>halal-ship</strong></td><td>ship that runs honorably</td></tr><tr><td><strong>haram-route</strong></td><td>a morally wrong path</td></tr><tr><td><strong>du'a-link</strong></td><td>I'll keep you in my prayers</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "ZYLVTdwlTmUkHJ3E",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.ZYLVTdwlTmUkHJ3E",
+      "name": "Belteré",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Belteré Lenga – Belt Language</em> — Common\n<strong>Status:</strong> Core identity language of Belt-born people; marks spacer heritage.\n<strong>Where spoken:</strong> Belt mining colonies, hard-scrap crews, older families, salvage operations.\n<strong>Origin:</strong> ~8% of the Solar population; French, Swahili, Portuguese, Arabic and Russian, simplified and reshaped.\n<table><tbody><tr><td><strong>oya</strong></td><td>hey</td></tr><tr><td><strong>bele?</strong></td><td>okay? you good?</td></tr><tr><td><strong>sawa-sawa</strong></td><td>okay-okay</td></tr><tr><td><strong>maisha-hard</strong></td><td>life's hard right now</td></tr><tr><td><strong>vazio-mazé</strong></td><td>the void maze; a confusing situation</td></tr><tr><td><strong>forte-crew</strong></td><td>solid crew</td></tr><tr><td><strong>kaput-kasko</strong></td><td>the hull's busted</td></tr><tr><td><strong>sorte-grande</strong></td><td>big luck</td></tr><tr><td><strong>benza-benza</strong></td><td>blessings</td></tr><tr><td><strong>luz-fraca</strong></td><td>weak light; low hope or low power</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "r1pmiUh4QAp4t6Y4",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.r1pmiUh4QAp4t6Y4",
+      "name": "Orbitali",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Lingua Orbitali – Station Language</em> — Common\n<strong>Status:</strong> Working language of big rotating habitats and administrative hubs.\n<strong>Where spoken:</strong> Rotating habitats, O'Neill cylinders, admin centres, middle-class station life.\n<strong>Origin:</strong> ~10% of the Solar population; Italian/Greek and Arabic blend.\n<table><tbody><tr><td><strong>ohé</strong></td><td>hey</td></tr><tr><td><strong>tutto bene</strong></td><td>all good</td></tr><tr><td><strong>calma, calma</strong></td><td>easy, relax</td></tr><tr><td><strong>malakia</strong></td><td>nonsense plan</td></tr><tr><td><strong>bravo-crew</strong></td><td>nice job, team</td></tr><tr><td><strong>stazione-mama</strong></td><td>the station as a safe home</td></tr><tr><td><strong>luce-bassa</strong></td><td>low budgets, low morale</td></tr><tr><td><strong>yalla-spin</strong></td><td>let's get moving</td></tr><tr><td><strong>habib-station</strong></td><td>a station-attached person</td></tr><tr><td><strong>madonna-void</strong></td><td>when something goes catastrophically wrong</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "a6IjKJagv80hv4t7",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.a6IjKJagv80hv4t7",
+      "name": "Hindiri",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Hindiri Zubaan – South Asian Speech</em> — Common\n<strong>Status:</strong> Major diaspora language of South Asian blocks.\n<strong>Where spoken:</strong> South Asian domes on Mars, orbital neighbourhoods, cheap haulers, family speech.\n<strong>Origin:</strong> ~12% of the Solar population; Hindi–Urdu–Bengali continuum, space-born variant.\n<table><tbody><tr><td><strong>yaar</strong></td><td>buddy</td></tr><tr><td><strong>achha, theek hai</strong></td><td>okay, fine</td></tr><tr><td><strong>mast</strong></td><td>awesome</td></tr><tr><td><strong>jaldi-jaldi</strong></td><td>hurry up</td></tr><tr><td><strong>dil-heavy</strong></td><td>heavy heart</td></tr><tr><td><strong>naseeb-hit</strong></td><td>fate hit you</td></tr><tr><td><strong>duaa-boost</strong></td><td>prayer-buff</td></tr><tr><td><strong>izzat-drop</strong></td><td>respect lost</td></tr><tr><td><strong>shaanti-mode</strong></td><td>de-escalate</td></tr><tr><td><strong>karma-loop</strong></td><td>here we go again</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "7atZ5BQnedyMitVZ",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.7atZ5BQnedyMitVZ",
+      "name": "Nusantara Lingua",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Bahasa Nusantara – Southeast Asian Language</em> — Uncommon\n<strong>Status:</strong> Indonesian/Malay-based space standard for Southeast Asian sectors.\n<strong>Where spoken:</strong> Southeast Asian domes, cargo crews, hydroponics, food production.\n<strong>Origin:</strong> ~7% of the Solar population; Indonesian–Malay foundation.\n<table><tbody><tr><td><strong>santai</strong></td><td>chill</td></tr><tr><td><strong>ayo, jalan</strong></td><td>let's go</td></tr><tr><td><strong>ya udah</strong></td><td>fine, whatever</td></tr><tr><td><strong>lumayan</strong></td><td>not bad</td></tr><tr><td><strong>rezeki-luar</strong></td><td>unexpected blessing</td></tr><tr><td><strong>hati-hati</strong></td><td>careful</td></tr><tr><td><strong>malu-nih</strong></td><td>so embarrassing</td></tr><tr><td><strong>berkah-job</strong></td><td>blessed job</td></tr><tr><td><strong>kosong-hampa</strong></td><td>cosmic emptiness</td></tr><tr><td><strong>saudara-crew</strong></td><td>crew brother/sister</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "zOgHVy3b1auZlg2q",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.zOgHVy3b1auZlg2q",
+      "name": "Turkaz",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Türkaz Lisanı – Turkic Macro-Language</em> — Uncommon\n<strong>Status:</strong> Turkic-majority space language; administrative and trade language.\n<strong>Where spoken:</strong> Turkish-led stations, parts of Mars and the Belt, Turkic diaspora.\n<strong>Origin:</strong> ~6% of the Solar population; Turkish, Kazakh and Uyghur synthesis.\n<table><tbody><tr><td><strong>abi/abla</strong></td><td>bro/sis</td></tr><tr><td><strong>ya</strong></td><td>man / come on</td></tr><tr><td><strong>tamam</strong></td><td>okay, agreed</td></tr><tr><td><strong>vallahi</strong></td><td>honestly</td></tr><tr><td><strong>helal-iş</strong></td><td>clean work</td></tr><tr><td><strong>haram-yol</strong></td><td>wrong path</td></tr><tr><td><strong>gönül-soft</strong></td><td>soft-hearted</td></tr><tr><td><strong>akıl-kapalı</strong></td><td>stubborn</td></tr><tr><td><strong>sabır-uzun</strong></td><td>long patience</td></tr><tr><td><strong>nazar-hit</strong></td><td>jinxed</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1000000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "w2P8tdgtqYxSNHV5",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.w2P8tdgtqYxSNHV5",
+      "name": "Lusofonia Nova",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Português Novo – Future Luso Macro-Language</em> — Uncommon\n<strong>Status:</strong> Portuguese/Brazilian macro-language for Lusophone blocs.\n<strong>Where spoken:</strong> Brazilian and Lusophone domes, some Belt quarters, trade hubs.\n<strong>Origin:</strong> ~6% of the Solar population; European and Brazilian Portuguese synthesis.\n<table><tbody><tr><td><strong>e aí, véi?</strong></td><td>what's up, dude?</td></tr><tr><td><strong>de boas</strong></td><td>it's fine</td></tr><tr><td><strong>tá osso</strong></td><td>this is rough</td></tr><tr><td><strong>massa demais</strong></td><td>very cool</td></tr><tr><td><strong>vamo nessa</strong></td><td>let's roll</td></tr><tr><td><strong>vazio brabo</strong></td><td>nasty Void situation</td></tr><tr><td><strong>fé no fluxo</strong></td><td>faith in the flow</td></tr><tr><td><strong>alma leve</strong></td><td>peace of mind</td></tr><tr><td><strong>treta de nave</strong></td><td>ship drama</td></tr><tr><td><strong>bença-voa</strong></td><td>good launch</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "gLuhvs2wt1IhrKeF",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.gLuhvs2wt1IhrKeF",
+      "name": "Rus'Kas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>РусьКас – Russian-Derived Space Language</em> — Uncommon\n<strong>Status:</strong> Russian-family language for engineering crews and old settlements.\n<strong>Where spoken:</strong> Old engineering crews, cold-rim stations, outer Belt sectors.\n<strong>Origin:</strong> ~5% of the Solar population; Russian with space adaptations.\n<table><tbody><tr><td><strong>privet</strong></td><td>hey</td></tr><tr><td><strong>da/nyet</strong></td><td>yes/no</td></tr><tr><td><strong>normal'no</strong></td><td>it's fine</td></tr><tr><td><strong>kapets</strong></td><td>we're screwed</td></tr><tr><td><strong>molodets</strong></td><td>good job</td></tr><tr><td><strong>dusha-teplo</strong></td><td>warm soul</td></tr><tr><td><strong>void-chyorny</strong></td><td>worst-case scenario</td></tr><tr><td><strong>tovarish-crew</strong></td><td>comrade crew</td></tr><tr><td><strong>svet-vechnyi</strong></td><td>eternal light</td></tr><tr><td><strong>udar-sud'ba</strong></td><td>plot twist</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "7eQSo7Q3YHDtM5Lx",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.7eQSo7Q3YHDtM5Lx",
+      "name": "Maghrebiyya",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Darija Maghrebiyya – North African Arabic</em> — Uncommon\n<strong>Status:</strong> North African Arabic-family space variant; regional prestige.\n<strong>Where spoken:</strong> Maghrebi-led Belt sectors, docks, food and water rings.\n<strong>Origin:</strong> ~5% of the Solar population; Moroccan, Algerian and Tunisian Arabic.\n<table><tbody><tr><td><strong>salam, khouya</strong></td><td>peace, my brother</td></tr><tr><td><strong>labas?</strong></td><td>all good?</td></tr><tr><td><strong>bikhir</strong></td><td>fine</td></tr><tr><td><strong>baraka-allah</strong></td><td>blessings</td></tr><tr><td><strong>safi, safi</strong></td><td>enough</td></tr><tr><td><strong>haram-hada</strong></td><td>this is wrong</td></tr><tr><td><strong>zwin-ship</strong></td><td>nice ship</td></tr><tr><td><strong>qalb-sahra</strong></td><td>desert heart</td></tr><tr><td><strong>rizq-void</strong></td><td>a good find</td></tr><tr><td><strong>sabr-sahra</strong></td><td>desert patience</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "k3zUnKaolK5xmBzl",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.k3zUnKaolK5xmBzl",
+      "name": "Swahili+",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Kiswahili wa Anga – Space Swahili</em> — Uncommon\n<strong>Status:</strong> Swahili-based macro-language for East African habitats.\n<strong>Where spoken:</strong> East African ring habitats, water and air crews, agricultural sectors.\n<strong>Origin:</strong> ~5% of the Solar population; Swahili with space additions.\n<table><tbody><tr><td><strong>habari?</strong></td><td>what's up?</td></tr><tr><td><strong>sawa-sawa</strong></td><td>okay-okay</td></tr><tr><td><strong>asante sana</strong></td><td>thanks a lot</td></tr><tr><td><strong>pole sana</strong></td><td>sorry, that sucks</td></tr><tr><td><strong>roho-safi</strong></td><td>clean soul</td></tr><tr><td><strong>hatari-void</strong></td><td>danger in the Void!</td></tr><tr><td><strong>pamoja</strong></td><td>together</td></tr><tr><td><strong>bahati-kubwa</strong></td><td>big luck</td></tr><tr><td><strong>mzigo-tamu</strong></td><td>profitable shipment</td></tr><tr><td><strong>nyota-bwana</strong></td><td>star-lord; a captain</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "WsvnyEWGAGy5mAgK",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.WsvnyEWGAGy5mAgK",
+      "name": "Nihongo-Sora",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>日本語・空 – Sky Japanese</em> — Uncommon\n<strong>Status:</strong> Japanese-derived space language; precision and technical sectors.\n<strong>Where spoken:</strong> High-tech stations, precision engineering, labs, monastic communities.\n<strong>Origin:</strong> ~4% of the Solar population; Japanese with space and mystical additions.\n<table><tbody><tr><td><strong>yo</strong></td><td>soft emphasis</td></tr><tr><td><strong>maa maa</strong></td><td>so-so, calm down</td></tr><tr><td><strong>yabai</strong></td><td>dangerous / wild</td></tr><tr><td><strong>mendokusai</strong></td><td>such a hassle</td></tr><tr><td><strong>daijoubu</strong></td><td>it's okay</td></tr><tr><td><strong>kokoro-light</strong></td><td>gentle person</td></tr><tr><td><strong>uchuu-kami</strong></td><td>space gods</td></tr><tr><td><strong>mu-void</strong></td><td>meditative emptiness</td></tr><tr><td><strong>nemui-brain</strong></td><td>brain sleepy</td></tr><tr><td><strong>ganbaru-mode</strong></td><td>push-through mode</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "NPAIMLIIsY4deC9H",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.NPAIMLIIsY4deC9H",
+      "name": "Hausa'Net",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>HausaNet – West African Network Language</em> — Uncommon\n<strong>Status:</strong> Hausa-based lingua of West African diaspora sectors.\n<strong>Where spoken:</strong> Food production rings, logistics crews, trader clans.\n<strong>Origin:</strong> ~4% of the Solar population; Hausa and related Chadic languages.\n<table><tbody><tr><td><strong>sannu</strong></td><td>hello</td></tr><tr><td><strong>lafiya?</strong></td><td>you good?</td></tr><tr><td><strong>nagode</strong></td><td>thanks</td></tr><tr><td><strong>wallahi</strong></td><td>I swear</td></tr><tr><td><strong>albarka-deal</strong></td><td>blessed deal</td></tr><tr><td><strong>iskoki-void</strong></td><td>weird luck</td></tr><tr><td><strong>zuciya-ja</strong></td><td>strong emotional pull</td></tr><tr><td><strong>hakuri-long</strong></td><td>hold on</td></tr><tr><td><strong>jani-crew</strong></td><td>pull me into your crew</td></tr><tr><td><strong>gani-later</strong></td><td>see you later</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "b7i3XiDnNLhkZkUZ",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.b7i3XiDnNLhkZkUZ",
+      "name": "Francité Orbite",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Français Orbital – Orbital French</em> — Uncommon\n<strong>Status:</strong> French-family language for Francophone habitats and culture sectors.\n<strong>Where spoken:</strong> Francophone stations, culture blocks, arts and philosophy sectors.\n<strong>Origin:</strong> ~4% of the Solar population; French with space and philosophical additions.\n<table><tbody><tr><td><strong>alors…</strong></td><td>so…</td></tr><tr><td><strong>ça va?</strong></td><td>you okay?</td></tr><tr><td><strong>tranquille</strong></td><td>it's chill</td></tr><tr><td><strong>bordel de vide</strong></td><td>big trouble</td></tr><tr><td><strong>trop stylé</strong></td><td>so cool</td></tr><tr><td><strong>ame-légère</strong></td><td>light soul</td></tr><tr><td><strong>chance-cosmique</strong></td><td>cosmic luck</td></tr><tr><td><strong>merde-orbit</strong></td><td>orbital mess</td></tr><tr><td><strong>ensemble-toujours</strong></td><td>always together</td></tr><tr><td><strong>lumière-éternelle</strong></td><td>eternal light</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "acJPIyazmMA6ZwVi",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.acJPIyazmMA6ZwVi",
+      "name": "TagLuma",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Tagalog Luma – Old Filipino</em> — Uncommon\n<strong>Status:</strong> Tagalog-based space language; hospitality, medical, crew support.\n<strong>Where spoken:</strong> Ship crews, hospitality, med-bays, service industries.\n<strong>Origin:</strong> ~4% of the Solar population; Tagalog/Filipino with space additions.\n<table><tbody><tr><td><strong>uy</strong></td><td>hey!</td></tr><tr><td><strong>grabe</strong></td><td>intense / wow</td></tr><tr><td><strong>ayos lang</strong></td><td>it's okay</td></tr><tr><td><strong>swerte</strong></td><td>lucky</td></tr><tr><td><strong>malas</strong></td><td>unlucky</td></tr><tr><td><strong>puso-magaan</strong></td><td>light heart</td></tr><tr><td><strong>kaluluwa-lakbay</strong></td><td>soul-journey</td></tr><tr><td><strong>walang-hanggan-void</strong></td><td>endless Void</td></tr><tr><td><strong>sama-sama</strong></td><td>all together</td></tr><tr><td><strong>ilaw-walang-hanggan</strong></td><td>everlasting light</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "QaHhsj4JjlVHAoYR",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.QaHhsj4JjlVHAoYR",
+      "name": "Voidkesh",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Voi'desh Kesh – Void Speech</em> — Uncommon\n<strong>Status:</strong> Mystic language of Void monasteries; a register used across other languages.\n<strong>Where spoken:</strong> Meditation chambers, Void communities, cosmically inclined youth, rituals.\n<strong>Origin:</strong> ~5% native; synthetic, no single Earth base.\n<table><tbody><tr><td><strong>voi…</strong></td><td>the Void; a contemplative sigh</td></tr><tr><td><strong>voi-sham</strong></td><td>eerie calm</td></tr><tr><td><strong>nara-voi</strong></td><td>listening to the Void</td></tr><tr><td><strong>eka-we</strong></td><td>we-as-one</td></tr><tr><td><strong>mira-ash</strong></td><td>spark of insight</td></tr><tr><td><strong>zum-rah</strong></td><td>flow of breath</td></tr><tr><td><strong>voi-hava</strong></td><td>change approaching</td></tr><tr><td><strong>akh-eka</strong></td><td>soul-level unity</td></tr><tr><td><strong>shen-draal</strong></td><td>spiritual crisis</td></tr><tr><td><strong>ash-kesh</strong></td><td>small blessing</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 1900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "bb9sZid0tKE0HT6L",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.bb9sZid0tKE0HT6L",
+      "name": "Kulshaan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Kulshaan Reshna – Cosmic Resonance</em> — Uncommon\n<strong>Status:</strong> Ritual language of the Cosmism movement; techno-spiritual vocabulary.\n<strong>Where spoken:</strong> Cosmist temples, techno-rituals, consciousness-expansion rallies.\n<strong>Origin:</strong> ~7% active users; mixed Semitic–Indo-Iranian roots.\n<table><tbody><tr><td><strong>kulshaan</strong></td><td>cosmic perfection</td></tr><tr><td><strong>nur-flow</strong></td><td>a good run of events</td></tr><tr><td><strong>rah-zenith</strong></td><td>personal growth arc</td></tr><tr><td><strong>sirr-deep</strong></td><td>hidden pattern</td></tr><tr><td><strong>tariq-star</strong></td><td>destiny</td></tr><tr><td><strong>zaman-rise</strong></td><td>time of rising</td></tr><tr><td><strong>ummah-kul</strong></td><td>cosmic community</td></tr><tr><td><strong>sakr-upgrade</strong></td><td>painful but necessary change</td></tr><tr><td><strong>kul-tawaf</strong></td><td>circling the truth</td></tr><tr><td><strong>shaan-drop</strong></td><td>sudden clarity</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2000000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "NFCrZdMQEdR7pr6U",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.NFCrZdMQEdR7pr6U",
+      "name": "Sabihaat",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Lisaan Sabihaat – Tongue of Clarities</em> — Uncommon\n<strong>Status:</strong> Scientific standard register; academic and technical language.\n<strong>Where spoken:</strong> Academies, research vessels, inter-institutional papers, labs.\n<strong>Origin:</strong> ~3% fluent, ~10% passive; Arabic–Persian scientific tradition.\n<table><tbody><tr><td><strong>dalil-strong</strong></td><td>strong evidence</td></tr><tr><td><strong>shakk-high</strong></td><td>big doubt</td></tr><tr><td><strong>sahih-line</strong></td><td>valid argument</td></tr><tr><td><strong>batil-claim</strong></td><td>invalid claim</td></tr><tr><td><strong>mizan-point</strong></td><td>key trade-off</td></tr><tr><td><strong>tajarba-run</strong></td><td>run an experiment</td></tr><tr><td><strong>haqiqa-core</strong></td><td>core datum</td></tr><tr><td><strong>nizam-break</strong></td><td>system failure</td></tr><tr><td><strong>nur-data</strong></td><td>enlightening data</td></tr><tr><td><strong>fitra-model</strong></td><td>baseline model</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "Nw8vamh6hYAnsocm",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.Nw8vamh6hYAnsocm",
+      "name": "Lingua Swadesh",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Solar Basic – Emergency Lingua Franca</em> — Uncommon\n<strong>Status:</strong> Simplified auxiliary creole for emergencies and rough trade.\n<strong>Where spoken:</strong> Cheap dock deals, emergency communications, multi-language crews.\n<strong>Origin:</strong> ~25% as an emergency second language; constructed from global basic vocabulary.\n<table><tbody><tr><td><strong>me go / me stay</strong></td><td>I'm going / I'm staying</td></tr><tr><td><strong>you come?</strong></td><td>are you coming?</td></tr><tr><td><strong>this good / this bad</strong></td><td>basic judgement</td></tr><tr><td><strong>no safe</strong></td><td>dangerous</td></tr><tr><td><strong>big luck / bad luck</strong></td><td>fortune</td></tr><tr><td><strong>sky-home</strong></td><td>habitat / station</td></tr><tr><td><strong>dark-void</strong></td><td>space outside</td></tr><tr><td><strong>all-friend</strong></td><td>we're allies</td></tr><tr><td><strong>cut-talk</strong></td><td>stop talking</td></tr><tr><td><strong>slow-say</strong></td><td>speak slowly</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "isvet9ofKG8mDbAv",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.isvet9ofKG8mDbAv",
+      "name": "Ulnaari Len",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>ULN – Speech of the Many-Selves</em> — Rare\n<strong>Status:</strong> Native language of many digital consciousnesses; emerging post-human speech.\n<strong>Where spoken:</strong> Consciousness networks, data clusters, research labs.\n<strong>Origin:</strong> ~4% native (digital), ~15% contact; fully post-human constructed language.\n<table><tbody><tr><td><strong>ulna</strong></td><td>I-self / single instance</td></tr><tr><td><strong>mulna</strong></td><td>we-many</td></tr><tr><td><strong>len</strong></td><td>speech, packet</td></tr><tr><td><strong>sync-rah</strong></td><td>we synced</td></tr><tr><td><strong>fork-sha</strong></td><td>split off a copy</td></tr><tr><td><strong>merge-ash</strong></td><td>merge back in</td></tr><tr><td><strong>stream-long</strong></td><td>long journey</td></tr><tr><td><strong>ping-voi</strong></td><td>send a feeler into the Void</td></tr><tr><td><strong>lag-bru</strong></td><td>desync hangover</td></tr><tr><td><strong>loop-kesh</strong></td><td>obsessive thought loop</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "SNxE8gUVZ7Hfj3Yx",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.SNxE8gUVZ7Hfj3Yx",
+      "name": "DeuTech",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Deutsch-Technik – German Engineering Language</em> — Rare\n<strong>Status:</strong> German-family engineering language; precision and safety-critical systems.\n<strong>Where spoken:</strong> High-precision yards, systems design, safety teams.\n<strong>Origin:</strong> ~3% of the Solar population; German with a technical focus.\n<table><tbody><tr><td><strong>alles gut</strong></td><td>all good</td></tr><tr><td><strong>klar doch</strong></td><td>sure thing</td></tr><tr><td><strong>gefährlich-void</strong></td><td>serious risk</td></tr><tr><td><strong>ordnung-zuerst</strong></td><td>order first</td></tr><tr><td><strong>sauber-job</strong></td><td>clean job</td></tr><tr><td><strong>kopf-voll</strong></td><td>brain overloaded</td></tr><tr><td><strong>seele-ruhig</strong></td><td>calm mood</td></tr><tr><td><strong>pech-tag</strong></td><td>bad luck day</td></tr><tr><td><strong>licht-lang</strong></td><td>long safe period</td></tr><tr><td><strong>schicksal-push</strong></td><td>fate push</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "ntZDxwtudE8Mn2j2",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.ntZDxwtudE8Mn2j2",
+      "name": "Hanguk'Void",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>한국보이드어 – Korean-Void Speech</em> — Rare\n<strong>Status:</strong> Korean-derived space language; entertainment and culture sectors.\n<strong>Where spoken:</strong> Korean blocs, entertainment hubs, sim-design centres, younger crowds.\n<strong>Origin:</strong> ~3% of the Solar population; Korean with Void-spiritual additions.\n<table><tbody><tr><td><strong>ya, chingu</strong></td><td>hey, friend</td></tr><tr><td><strong>jinjja?</strong></td><td>really?</td></tr><tr><td><strong>daebak</strong></td><td>epic</td></tr><tr><td><strong>mashisseo-plan</strong></td><td>good strategy</td></tr><tr><td><strong>gwaenchanha</strong></td><td>it's fine</td></tr><tr><td><strong>heung-flow</strong></td><td>excited flow</td></tr><tr><td><strong>hon-soul</strong></td><td>inner soul mode</td></tr><tr><td><strong>gonghe-void</strong></td><td>dramatic moment</td></tr><tr><td><strong>aigo…</strong></td><td>exasperation</td></tr><tr><td><strong>fighting!</strong></td><td>we got this</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "ZlO29Vg4l9eo130n",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.ZlO29Vg4l9eo130n",
+      "name": "Polarny Język",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Polski Kosmiczny – Polish Cosmic Language</em> — Rare\n<strong>Status:</strong> Polish-family language for cold-rim mining and engineering.\n<strong>Where spoken:</strong> Cold-rim mining colonies, engineering yards, older settlements.\n<strong>Origin:</strong> ~3% of the Solar population; Polish with survival additions.\n<table><tbody><tr><td><strong>hej, stary</strong></td><td>hey, man</td></tr><tr><td><strong>spoko</strong></td><td>it's cool</td></tr><tr><td><strong>masakra</strong></td><td>this is a mess</td></tr><tr><td><strong>dusza-ciepła</strong></td><td>warm soul</td></tr><tr><td><strong>próżnia-ostra</strong></td><td>tough space</td></tr><tr><td><strong>fart-kosmiczny</strong></td><td>cosmic luck</td></tr><tr><td><strong>razem-zawsze</strong></td><td>always together</td></tr><tr><td><strong>światło-wieczne</strong></td><td>eternal light</td></tr><tr><td><strong>los-srogi</strong></td><td>harsh fate</td></tr><tr><td><strong>prawda-głęboka</strong></td><td>deep truth</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "QCu6GZeUBjudoywu",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.QCu6GZeUBjudoywu",
+      "name": "Viet Luu",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Việt Lưu – Vietnamese Stream</em> — Rare\n<strong>Status:</strong> Vietnamese-family diaspora language; food, agriculture, maintenance.\n<strong>Where spoken:</strong> Food domes, agricultural sectors, maintenance crews, family networks.\n<strong>Origin:</strong> ~3% of the Solar population; Vietnamese with space-born adaptations.\n<table><tbody><tr><td><strong>này, bạn</strong></td><td>hey, friend</td></tr><tr><td><strong>ổn mà</strong></td><td>it's fine</td></tr><tr><td><strong>trời ơi</strong></td><td>oh my god</td></tr><tr><td><strong>hên-ghê</strong></td><td>so lucky</td></tr><tr><td><strong>xui-quá</strong></td><td>so unlucky</td></tr><tr><td><strong>tâm-nhẹ</strong></td><td>light heart</td></tr><tr><td><strong>hồn-bay</strong></td><td>zoning out</td></tr><tr><td><strong>hư-không</strong></td><td>emptiness</td></tr><tr><td><strong>đồng-hành</strong></td><td>walking together</td></tr><tr><td><strong>ánh-sáng-mãi</strong></td><td>light forever</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "3muvEVdnp5oX9D9B",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.3muvEVdnp5oX9D9B",
+      "name": "Helénikos Neo",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Νεο-Ελληνικός του Κενού – Neo-Greek of the Void</em> — Rare\n<strong>Status:</strong> Greek-family spiritual and academic language; philosophy and meditation.\n<strong>Where spoken:</strong> Philosophy domes, Void monasteries, old universities.\n<strong>Origin:</strong> ~2% of the Solar population; Greek with metaphysical additions.\n<table><tbody><tr><td><strong>re, file</strong></td><td>hey, friend</td></tr><tr><td><strong>ela, ela</strong></td><td>come on</td></tr><tr><td><strong>endáxi</strong></td><td>okay</td></tr><tr><td><strong>psychí-fos</strong></td><td>soul-light</td></tr><tr><td><strong>kénon-vathy</strong></td><td>heavy situation</td></tr><tr><td><strong>logos-deep</strong></td><td>deep reasoning</td></tr><tr><td><strong>tychi-kali</strong></td><td>good fortune</td></tr><tr><td><strong>phos-aidios</strong></td><td>eternal light</td></tr><tr><td><strong>koinonia-crew</strong></td><td>community crew</td></tr><tr><td><strong>anástasi-stream</strong></td><td>re-instanced mind</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "jKFkUvjdMNLUmsuv",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.jKFkUvjdMNLUmsuv",
+      "name": "FinnVoid",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Suomi Tyhjyys – Finnish Void</em> — Rare\n<strong>Status:</strong> Finnish-family niche language; cold-rim technical specialists.\n<strong>Where spoken:</strong> Niche engineering habitats, cold-rim crews, research outposts.\n<strong>Origin:</strong> ~1–2% of the Solar population; Finnish with technical and Void additions.\n<table><tbody><tr><td><strong>moi</strong></td><td>hi</td></tr><tr><td><strong>joo</strong></td><td>yeah</td></tr><tr><td><strong>ihan jees</strong></td><td>pretty okay</td></tr><tr><td><strong>tyhjyys-syvä</strong></td><td>deep Void</td></tr><tr><td><strong>sisu-mode</strong></td><td>grit mode</td></tr><tr><td><strong>valo-pitkä</strong></td><td>long safe period</td></tr><tr><td><strong>onni-hyvä</strong></td><td>good luck</td></tr><tr><td><strong>mieli-rauhassa</strong></td><td>mind at peace</td></tr><tr><td><strong>porukka-yksi</strong></td><td>crew is one</td></tr><tr><td><strong>kohtalo-vienti</strong></td><td>going with it</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 2900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "bZKgIFXCSjHUXcKr",
+      "_key": "!journal.pages!wq3EXfAcVieBRbFN.bZKgIFXCSjHUXcKr",
+      "name": "Spacer Slang",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><tbody><tr><td><strong>On the float</strong></td><td>zero gravity; engines off</td></tr><tr><td><strong>Burn</strong></td><td>acceleration under thrust</td></tr><tr><td><strong>Flip and burn</strong></td><td>the 180° rotation and deceleration burn at mid-journey</td></tr><tr><td><strong>Dirt-side</strong></td><td>a planetary surface, as opposed to space</td></tr><tr><td><strong>Belter</strong></td><td>an Asteroid Belt resident</td></tr><tr><td><strong>Earther / Martian</strong></td><td>planetary identity markers</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 3000000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "aXoLRhFN2dxMXF0Q",
+  "sort": 2,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

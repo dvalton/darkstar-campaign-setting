@@ -1,0 +1,96 @@
+{
+  "_id": "F0hk1Oz7LubFnA5H",
+  "_key": "!items!F0hk1Oz7LubFnA5H",
+  "name": "Breachblade Baton",
+  "type": "weapon",
+  "img": "systems/sf2e/icons/default-icons/weapon.svg",
+  "system": {
+    "baseItem": null,
+    "bonus": {
+      "value": 0
+    },
+    "bulk": {
+      "value": 0.1
+    },
+    "category": "martial",
+    "containerId": null,
+    "damage": {
+      "damageType": "bludgeoning",
+      "dice": 1,
+      "die": "d6"
+    },
+    "description": {
+      "value": "<p>A reinforced shock baton used by boarding teams and close-protection operatives.</p>\n<strong>Critical Specialization</strong> The target must succeed at a Fortitude save against your class DC or become @UUID[Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg]{off-guard} until the start of your next turn."
+    },
+    "group": "club",
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 6
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 240
+      }
+    },
+    "quantity": 1,
+    "range": null,
+    "reload": {
+      "value": null
+    },
+    "rules": [
+      {
+        "key": "Note",
+        "selector": "strike-damage",
+        "text": "The target must succeed at a @Check[fortitude|against:class] save or become off-guard until the start of your next turn (critical specialization).",
+        "outcome": [
+          "criticalSuccess"
+        ],
+        "title": "Breachblade Baton"
+      }
+    ],
+    "runes": {
+      "potency": 0,
+      "property": [],
+      "striking": 0
+    },
+    "size": "med",
+    "splashDamage": {
+      "value": 0
+    },
+    "traits": {
+      "rarity": "uncommon",
+      "value": [
+        "agile",
+        "shove",
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "held-in-one-hand"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "breachblade-baton"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

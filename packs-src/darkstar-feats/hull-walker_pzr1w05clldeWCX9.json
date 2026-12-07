@@ -1,0 +1,74 @@
+{
+  "_id": "pzr1w05clldeWCX9",
+  "_key": "!items!pzr1w05clldeWCX9",
+  "name": "Hull-Walker",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You gain a climb Speed equal to half your Speed while in zero gravity, on compromised surfaces or on a vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Null-Breach Specialist Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "hull-walker",
+        "toggleable": true,
+        "label": "Zero gravity, compromised surface or vessel exterior"
+      },
+      {
+        "key": "BaseSpeed",
+        "selector": "climb",
+        "value": "floor(@actor.attributes.speed.value/2)",
+        "predicate": [
+          {
+            "or": [
+              "hull-walker",
+              "environment:gravity:zero"
+            ]
+          }
+        ]
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "hull-walker"
+  },
+  "effects": [],
+  "folder": "l8T8yLfB0pwvsfcn",
+  "flags": {}
+}

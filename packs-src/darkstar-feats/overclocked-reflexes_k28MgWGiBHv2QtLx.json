@@ -1,0 +1,58 @@
+{
+  "_id": "k28MgWGiBHv2QtLx",
+  "_key": "!items!k28MgWGiBHv2QtLx",
+  "name": "Overclocked Reflexes",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>Your nervous system was rebuilt for speed. You gain a +1 circumstance bonus to initiative rolls, and once per encounter you can Step as a free action when you roll initiative.</p>"
+    },
+    "level": {
+      "value": 9
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "initiative",
+        "type": "circumstance",
+        "value": 1,
+        "label": "Overclocked Reflexes"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "enhanced"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "overclocked-reflexes"
+  },
+  "effects": [],
+  "folder": "Hpp7tnPAG4u8NWbh",
+  "flags": {}
+}

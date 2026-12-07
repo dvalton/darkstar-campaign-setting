@@ -1,0 +1,66 @@
+{
+  "_id": "KYc0h3ZECzfQYV3z",
+  "_key": "!items!KYc0h3ZECzfQYV3z",
+  "name": "Dust-Storm Survivor",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You crossed the surface during the great storms. You gain a +1 circumstance bonus to saving throws against inhaled and environmental effects, and you ignore concealment caused by dust, smoke or fog for creatures within 10 feet.</p>"
+    },
+    "level": {
+      "value": 5
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:inhaled",
+              "item:trait:environmental"
+            ]
+          }
+        ],
+        "label": "Dust-Storm Survivor"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "martian"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "dust-storm-survivor"
+  },
+  "effects": [],
+  "folder": "euDGH0iJP3AC8nmR",
+  "flags": {}
+}

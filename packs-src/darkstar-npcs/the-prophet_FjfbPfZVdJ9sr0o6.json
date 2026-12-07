@@ -1,0 +1,338 @@
+{
+  "_id": "FjfbPfZVdJ9sr0o6",
+  "_key": "!actors!FjfbPfZVdJ9sr0o6",
+  "name": "The Prophet",
+  "type": "npc",
+  "folder": "8L5HHonxPBfSjPmY",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Resonant Word",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 29
+        },
+        "damageRolls": {
+          "9ZSPvXhJxdwwjhdH": {
+            "damage": "4d8+16",
+            "damageType": "mental"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": {
+          "increment": 60,
+          "max": 600
+        },
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "magical",
+            "range-increment-60"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "resonant-word",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "cCO1P0dXGZjNEVDV",
+      "_key": "!actors.items!FjfbPfZVdJ9sr0o6.cCO1P0dXGZjNEVDV",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Aura of Conviction",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>30 feet. Enemies in the aura take a –2 status penalty to Will saves, and Cosmists in the aura can't become frightened.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "aura-of-conviction",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "SX9yhCBNwZBNAUhg",
+      "_key": "!actors.items!FjfbPfZVdJ9sr0o6.SX9yhCBNwZBNAUhg",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Voice of the Zenith",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Every creature within 60 feet that can hear the Prophet attempts a @Check[will|dc:44] save. On a failure it's fascinated by the Prophet for 1 round; on a critical failure it's also stupefied 2 for 1 minute.</p>"
+        },
+        "traits": {
+          "value": [
+            "auditory",
+            "emotion",
+            "mental"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "voice-of-the-zenith",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "tRE0RcD22Rv9xt3U",
+      "_key": "!actors.items!FjfbPfZVdJ9sr0o6.tRE0RcD22Rv9xt3U",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Unknown Face",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Attempts to identify the Prophet through records, magic or technology fail unless the effect's counteract rank is 10 or higher.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "unknown-face",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "i1k8UQV6iAscrO1m",
+      "_key": "!actors.items!FjfbPfZVdJ9sr0o6.i1k8UQV6iAscrO1m",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Cosmism Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 36
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "cosmism-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "bRF7XD4DJaANZ7Ha",
+      "_key": "!actors.items!FjfbPfZVdJ9sr0o6.bRF7XD4DJaANZ7Ha",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "The Prophet",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 5
+      },
+      "wis": {
+        "mod": 8
+      },
+      "cha": {
+        "mod": 8
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 40
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 315,
+        "temp": 0,
+        "value": 315
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Masked leader of Cosmism",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "kulshaan",
+          "huoxinghua",
+          "voidkesh"
+        ]
+      },
+      "level": {
+        "value": 18
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Identity deliberately hidden. The Prophet's broadcasts reach billions and drive Cosmism's growth. Some believe the Prophet is one person; others, a collective.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 33,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 29
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 29
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 35
+      }
+    },
+    "skills": {
+      "diplomacy": {
+        "base": 36,
+        "special": []
+      },
+      "religion": {
+        "base": 36,
+        "special": []
+      },
+      "occultism": {
+        "base": 32,
+        "special": []
+      },
+      "deception": {
+        "base": 32,
+        "special": []
+      },
+      "performance": {
+        "base": 32,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

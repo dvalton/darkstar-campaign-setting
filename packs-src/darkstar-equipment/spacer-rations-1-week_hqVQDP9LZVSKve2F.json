@@ -1,0 +1,60 @@
+{
+  "_id": "hqVQDP9LZVSKve2F",
+  "_key": "!items!hqVQDP9LZVSKve2F",
+  "name": "Spacer Rations (1 week)",
+  "type": "equipment",
+  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 1
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>Sealed pouches, paste tubes and vacuum-packed meals designed for zero-g consumption: no crumbs, no floating liquids. Nutritionally complete and shelf-stable; nobody calls them delicious.</p>"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 0
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 4
+      }
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "spacer-rations-1-week"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

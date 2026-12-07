@@ -1,0 +1,74 @@
+{
+  "_id": "T3hBWy8SpQ0EGgxa",
+  "_key": "!items!T3hBWy8SpQ0EGgxa",
+  "name": "Spell Effect: Systems Overwatch",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-spells.Item.nVRMEK7s7Y0uWl7L]. +1 status bonus to checks to Disable a Device, Recall Knowledge about technology, or Seek hidden technological threats while in the area.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "minutes",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "overwatch-tech",
+        "toggleable": true,
+        "label": "The check concerns technology",
+        "value": true
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "skill-check",
+          "perception"
+        ],
+        "type": "status",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "action:disable-a-device",
+              "action:recall-knowledge",
+              "action:seek"
+            ]
+          },
+          "overwatch-tech"
+        ],
+        "label": "Systems Overwatch"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "spell-effect-systems-overwatch"
+  },
+  "effects": [],
+  "folder": "qPeVA43ltfbpW4xh",
+  "flags": {}
+}

@@ -1,0 +1,214 @@
+{
+  "_id": "tyrTCjT46b3MpVDT",
+  "_key": "!actors!tyrTCjT46b3MpVDT",
+  "name": "Dr. Richard Sharma",
+  "type": "npc",
+  "folder": "XKrqhgZQVM4ftNpM",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Unarmed",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 20
+        },
+        "damageRolls": {
+          "xslZJQrUt603IPdq": {
+            "damage": "3d10+1",
+            "damageType": "bludgeoning"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": null,
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "agile",
+            "nonlethal"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "unarmed",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "hhUFaU9fBQSwxfKK",
+      "_key": "!actors.items!tyrTCjT46b3MpVDT.hhUFaU9fBQSwxfKK",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Consciousness Technology Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 28
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "consciousness-technology-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "fOjvFAvD24ecO8hB",
+      "_key": "!actors.items!tyrTCjT46b3MpVDT.fOjvFAvD24ecO8hB",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Dr. Richard Sharma",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 2
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 4
+      },
+      "wis": {
+        "mod": 5
+      },
+      "cha": {
+        "mod": 6
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 30
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 168,
+        "temp": 0,
+        "value": 168
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Director of a consciousness research institute",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "hindiri",
+          "sabihaat"
+        ]
+      },
+      "level": {
+        "value": 13
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Age 201 (biological 64). Groundbreaking research on continuity through backup and restoration. Went silent six months ago; colleagues are worried.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 25,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 18
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 21
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 24
+      }
+    },
+    "skills": {
+      "medicine": {
+        "base": 24,
+        "special": []
+      },
+      "occultism": {
+        "base": 28,
+        "special": []
+      },
+      "society": {
+        "base": 21,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

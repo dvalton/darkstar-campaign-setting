@@ -1,0 +1,42 @@
+{
+  "_id": "Faf6LCri1cm7AotE",
+  "_key": "!items!Faf6LCri1cm7AotE",
+  "name": "Deep-Interface Cyber-Augmented Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Cyber-Augmented Human",
+      "slug": "cyber-augmented-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.XhVOHzgoX4VgQ6HB"
+    },
+    "description": {
+      "value": "<p>Your interface runs deep into your cortex. You become trained in Computers (or a skill of your choice if you already were). At 5th level, you become an expert in Computers.</p>"
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.computers.rank",
+        "value": "ternary(gte(@actor.level,5),2,1)"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "deep-interface-cyber-augmented-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

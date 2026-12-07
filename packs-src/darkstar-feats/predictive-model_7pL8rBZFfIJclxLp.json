@@ -1,0 +1,54 @@
+{
+  "_id": "7pL8rBZFfIJclxLp",
+  "_key": "!items!7pL8rBZFfIJclxLp",
+  "name": "Predictive Model",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you use Forecast Thread, allies within 30 feet also gain a +1 circumstance bonus to AC against the chosen target until the end of your next turn. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.Y9zO7j9soz3gmvOK]</p>"
+    },
+    "level": {
+      "value": 14
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Forecast Thread"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "predictive-model"
+  },
+  "effects": [],
+  "folder": "JdbBSFEQua2jkYFe",
+  "flags": {}
+}

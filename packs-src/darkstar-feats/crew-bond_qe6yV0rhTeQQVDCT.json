@@ -1,0 +1,50 @@
+{
+  "_id": "qe6yV0rhTeQQVDCT",
+  "_key": "!items!qe6yV0rhTeQQVDCT",
+  "name": "Crew Bond",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>Habitat life taught you that nobody survives alone. When you critically succeed at Aiding an ally, that ally also gains a +1 circumstance bonus to AC until the start of your next turn.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "stellar"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "crew-bond"
+  },
+  "effects": [],
+  "folder": "3F7gWouVy5zEjSYO",
+  "flags": {}
+}

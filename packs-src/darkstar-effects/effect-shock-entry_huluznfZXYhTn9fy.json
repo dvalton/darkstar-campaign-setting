@@ -1,0 +1,54 @@
+{
+  "_id": "huluznfZXYhTn9fy",
+  "_key": "!items!huluznfZXYhTn9fy",
+  "name": "Effect: Shock Entry",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.SLmzr8RpWrIZ7CRj]. –1 circumstance penalty to attack rolls until the start of its next turn.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "rounds",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "attack-roll",
+        "type": "circumstance",
+        "value": -1,
+        "label": "Shock Entry"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-shock-entry"
+  },
+  "effects": [],
+  "folder": "eFx6WJUKLHhW0FKg",
+  "flags": {}
+}

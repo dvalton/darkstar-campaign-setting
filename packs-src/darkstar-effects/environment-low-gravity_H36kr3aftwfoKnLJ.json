@@ -1,0 +1,56 @@
+{
+  "_id": "H36kr3aftwfoKnLJ",
+  "_key": "!items!H36kr3aftwfoKnLJ",
+  "name": "Environment: Low Gravity",
+  "type": "effect",
+  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "system": {
+    "description": {
+      "value": "<p>Mars (0.38 g), the Moon, small spin sections. Creatures can High Jump and Long Jump twice the normal distance and take half damage from falling. Martian humans move at their full Speed.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "unlimited",
+      "value": -1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "environment:gravity:low"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "environment-low-gravity"
+  },
+  "effects": [],
+  "folder": "9f8vhseuag9hlwaH",
+  "flags": {
+    "darkstar-campaign-setting": {
+      "gravity": "low"
+    }
+  }
+}

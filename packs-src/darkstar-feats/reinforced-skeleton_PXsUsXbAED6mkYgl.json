@@ -1,0 +1,69 @@
+{
+  "_id": "PXsUsXbAED6mkYgl",
+  "_key": "!items!PXsUsXbAED6mkYgl",
+  "name": "Reinforced Skeleton",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>Your bones are laced with polymer. You gain a +1 circumstance bonus to Fortitude and Reflex DCs against attempts to Shove or Trip you, and you take no damage from falling 20 feet or less.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "fortitude-dc",
+          "reflex-dc"
+        ],
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "action:shove",
+              "action:trip"
+            ]
+          }
+        ],
+        "label": "Reinforced Skeleton"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "enhanced"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "reinforced-skeleton"
+  },
+  "effects": [],
+  "folder": "Hpp7tnPAG4u8NWbh",
+  "flags": {}
+}

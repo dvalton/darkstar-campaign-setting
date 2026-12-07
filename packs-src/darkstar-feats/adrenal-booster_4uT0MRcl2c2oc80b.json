@@ -1,0 +1,59 @@
+{
+  "_id": "4uT0MRcl2c2oc80b",
+  "_key": "!items!4uT0MRcl2c2oc80b",
+  "name": "Adrenal Booster",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per hour</p><hr /><p>A gland implant floods you with stimulants. You gain temporary Hit Points equal to your level and a +10-foot status bonus to your Speed until the end of your next turn.</p>"
+    },
+    "level": {
+      "value": 5
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "enhanced",
+        "concentrate"
+      ]
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT1H"
+    },
+    "selfEffect": {
+      "name": "Effect: Adrenal Booster",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-effects.Item.EyidnaA4ihw51akn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "adrenal-booster"
+  },
+  "effects": [],
+  "folder": "Hpp7tnPAG4u8NWbh",
+  "flags": {}
+}

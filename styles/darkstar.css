@@ -1,0 +1,17 @@
+.darkstar-app .window-content { padding: 10px 12px; }
+.darkstar-app .darkstar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-bottom: 8px; }
+.darkstar-app .darkstar-grid label { display: flex; flex-direction: column; gap: 2px; font-size: 12px; }
+.darkstar-app .darkstar-grid label.checkbox { flex-direction: row; align-items: center; gap: 6px; }
+.darkstar-app .darkstar-date { display: flex; gap: 2px; align-items: center; }
+.darkstar-app .darkstar-date input { width: 4.5em; }
+.darkstar-app .darkstar-table { width: 100%; border-collapse: collapse; margin: 6px 0; }
+.darkstar-app .darkstar-table th { text-align: left; width: 45%; font-weight: 600; }
+.darkstar-app .darkstar-table td, .darkstar-app .darkstar-table th { padding: 3px 6px; border-bottom: 1px solid rgba(128,128,128,.25); }
+.darkstar-app .darkstar-drop { border: 1px dashed rgba(128,128,128,.6); border-radius: 6px; padding: 10px; margin: 8px 0; text-align: center; }
+.darkstar-app .darkstar-drop ul { text-align: left; margin: 6px 0 0; padding-left: 18px; }
+.darkstar-app .darkstar-drop.ok { border-color: #3a9d63; }
+.darkstar-app .darkstar-drop.bad { border-color: #c0392b; }
+.darkstar-app li.ok { color: #3a9d63; }
+.darkstar-app li.bad { color: #c0392b; }
+.darkstar-app .hint { font-size: 11px; opacity: .75; }
+.darkstar-app footer { display: flex; gap: 6px; justify-content: flex-end; }

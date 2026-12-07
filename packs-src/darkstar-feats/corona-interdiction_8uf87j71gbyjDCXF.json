@@ -1,0 +1,50 @@
+{
+  "_id": "8uf87j71gbyjDCXF",
+  "_key": "!items!8uf87j71gbyjDCXF",
+  "name": "Corona Interdiction",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>After you Attune or make a Strike with your solar weapon, until the start of your next turn enemies within your reach take a –1 status penalty to attack rolls against creatures other than you. An enemy that leaves a square within your reach during this time takes fire damage equal to half your level ([[/r floor(@actor.level/2)[fire]]]).</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "solarian"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "corona-interdiction"
+  },
+  "effects": [],
+  "folder": "cen4aQ4ivuX3ozYU",
+  "flags": {}
+}

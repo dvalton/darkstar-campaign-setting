@@ -1,0 +1,653 @@
+{
+  "_id": "wkblocnk5d6gz5NA",
+  "_key": "!journal!wkblocnk5d6gz5NA",
+  "name": "Places of Interest",
+  "pages": [
+    {
+      "_id": "JO2MpH8z9VYdRIjw",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.JO2MpH8z9VYdRIjw",
+      "name": "The Arcadian Habitat (O'Neill #7)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Earth–Mars Lagrange point, 800,000 people. Artistic hub: galleries, consciousness art museums, experimental music, philosophy forums and the Grand Theater Complex.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "nbiV68NchDINaSE1",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.nbiV68NchDINaSE1",
+      "name": "Valles Marineris Mining Settlement",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Mars, 2 million people. Working-class heart of the Martian economy: the richest deposits, the most accidents, the strongest unions and the most resistance to Earth.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "x7yapxI6qMpUGnym",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.x7yapxI6qMpUGnym",
+      "name": "The Rings Manufacturing Complex",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Saturn's rings, 100,000 shift workers. Zero-g manufacturing impossible elsewhere; dangerous, cutting-edge and very well paid.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "zPNESjbSbi3FsJRs",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.zPNESjbSbi3FsJRs",
+      "name": "Earth Central Archives",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Underground network spanning continents, 50,000 staff. All human knowledge and consciousness preservation archives.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "inRSFWaKG5vFzXK3",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.inRSFWaKG5vFzXK3",
+      "name": "New Shanghai Orbital Station",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Earth orbit, 5 million residents. Largest commercial hub; the Media Quarter broadcasts from here.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "YLn7xtmfHXeKTurx",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.YLn7xtmfHXeKTurx",
+      "name": "Andromeda Station",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Earth orbit, rival of New Shanghai. Cutting-edge technology and IACA-overseen AI research.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "m6b2OPpU9W8PDBEb",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.m6b2OPpU9W8PDBEb",
+      "name": "Luna One",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The Moon's largest settlement and Earth–Mars transport hub, with a busy underbelly.</p>",
+        "format": 1
+      },
+      "sort": 700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "k9T8o7vF54ugfMY3",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.k9T8o7vF54ugfMY3",
+      "name": "Port Ceres",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Largest Belt station, 600 million people. Frontier, lawless, barter-friendly.</p>",
+        "format": 1
+      },
+      "sort": 800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "Egsrx0izHNJrRtuM",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.Egsrx0izHNJrRtuM",
+      "name": "Mars Central Station",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Administrative capital of Mars, 500 million people; hotbed of Earth–Mars tension.</p>",
+        "format": 1
+      },
+      "sort": 900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "UJwgySxNj2fMFVhh",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.UJwgySxNj2fMFVhh",
+      "name": "The Spire",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Mars; 50 km tall, the tallest structure ever built. Sacred to Cosmists.</p>",
+        "format": 1
+      },
+      "sort": 1000000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "NqZAi21erfZSgdvl",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.NqZAi21erfZSgdvl",
+      "name": "The Genesis Project",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Underground Mars. Officially doesn't exist; classified consciousness and genetic research.</p>",
+        "format": 1
+      },
+      "sort": 1100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "WmXwkWwhZgWN4K9E",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.WmXwkWwhZgWN4K9E",
+      "name": "The Academy's Outer Campus",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Classified remote station for consciousness and solarian research.</p>",
+        "format": 1
+      },
+      "sort": 1200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "JcGiR83UTbYMVXo1",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.JcGiR83UTbYMVXo1",
+      "name": "The Temporal Observatory",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Earth orbit. Studies time, causality and the foundations of reality; witchwarper origins may be understood here.</p>",
+        "format": 1
+      },
+      "sort": 1300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "6LIrlMDrhgKhcTqz",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.6LIrlMDrhgKhcTqz",
+      "name": "The Void Monastery",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Remote asteroid, 1,000 monks. Centre of Void Mysticism.</p>",
+        "format": 1
+      },
+      "sort": 1400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "cHxZUHMUlfPqhUjR",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.cHxZUHMUlfPqhUjR",
+      "name": "The Void Crucible",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Remote high-radiation asteroids. Extreme tourism and solarian awakening; high mortality.</p>",
+        "format": 1
+      },
+      "sort": 1500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "nghv6XPxTOASOgqP",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.nghv6XPxTOASOgqP",
+      "name": "The Terrace Resorts (O'Neill #3)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Luxury habitat with zero-g pools and private consciousness recording suites.</p>",
+        "format": 1
+      },
+      "sort": 1600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "EVGiNZTDb4c5qM3f",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.EVGiNZTDb4c5qM3f",
+      "name": "Saturn's Rings Tourist Complex",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Adventure tourism: observation domes, zero-g climbing, void-racing.</p>",
+        "format": 1
+      },
+      "sort": 1700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "kpbLcdsHdxxZevoN",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.kpbLcdsHdxxZevoN",
+      "name": "Earth's Recovered Rainforests",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Heritage sites of the great restoration; zero-tech retreats.</p>",
+        "format": 1
+      },
+      "sort": 1800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "2TolQrhGbOCSWXkB",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.2TolQrhGbOCSWXkB",
+      "name": "Memory Palace Museums",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>In every major settlement: experience recorded memories through your interface.</p>",
+        "format": 1
+      },
+      "sort": 1900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "NiQ8ggcQ8p6IRg2G",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.NiQ8ggcQ8p6IRg2G",
+      "name": "The Generation Ships",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Shipyards across the system; the Odyssey is nearly complete.</p>",
+        "format": 1
+      },
+      "sort": 2000000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "epA9aLnRxweBDgGa",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.epA9aLnRxweBDgGa",
+      "name": "The Solar Collection Grid",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Between Earth and the Sun: the power source of civilization, visible from Earth.</p>",
+        "format": 1
+      },
+      "sort": 2100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "tD0r3pRYrkVoGov2",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.tD0r3pRYrkVoGov2",
+      "name": "The Halo Fortress",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Mars orbit. Primary military space command; access restricted.</p>",
+        "format": 1
+      },
+      "sort": 2200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "azk0Ekiicd0OAJog",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.azk0Ekiicd0OAJog",
+      "name": "The Digital Archive",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Distributed backup of all consciousness backups. Rumours say the military holds copies.</p>",
+        "format": 1
+      },
+      "sort": 2300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "wQx380piCgWNelqN",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.wQx380piCgWNelqN",
+      "name": "The Shipwrecks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Asteroid Belt derelicts of earlier, failed expansion attempts.</p>",
+        "format": 1
+      },
+      "sort": 2400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "17OkBvZe6hbSapXx",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.17OkBvZe6hbSapXx",
+      "name": "The Prophet's Cathedral",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Secret orbital site of Cosmist pilgrimage.</p>",
+        "format": 1
+      },
+      "sort": 2500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "QY1lAnTnLTHZpreJ",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.QY1lAnTnLTHZpreJ",
+      "name": "Tycho",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A large station that uses spin gravity.</p>",
+        "format": 1
+      },
+      "sort": 2600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "vk9TAqNTmhR9fU0E",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.vk9TAqNTmhR9fU0E",
+      "name": "Aster House — Earth, Geneva Arcology Belt",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>DSC: diplomatic-looking residence for briefings, shelter and off-record exchanges.</p>",
+        "format": 1
+      },
+      "sort": 2700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "kuVgB2FV3OMtUPWS",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.kuVgB2FV3OMtUPWS",
+      "name": "The Quiet Dock — Ceres Transfer Ring",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>DSC: freight node hidden in routine shipping; secure cargo and witness hand-offs.</p>",
+        "format": 1
+      },
+      "sort": 2800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "redgc9qyCkxAZ9WH",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.redgc9qyCkxAZ9WH",
+      "name": "Helios Habitat — Legrand Orbit",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>DSC: orbital installation in the Venus traffic web for sensitive travel and restricted meetings.</p>",
+        "format": 1
+      },
+      "sort": 2900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "CeVgmv92xKZ7qAGr",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.CeVgmv92xKZ7qAGr",
+      "name": "The Glass Array Annex — Lunar Far Side",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>DSC: high-sensitivity verification and deep-signal review.</p>",
+        "format": 1
+      },
+      "sort": 3000000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "L2a45ZnI6jfDtubf",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.L2a45ZnI6jfDtubf",
+      "name": "Khepri Vault — Mars, Noctis Network",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>DSC: continuity site for archives, secured research and preservation.</p>",
+        "format": 1
+      },
+      "sort": 3100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "bUU0eLcFNfH6KrXQ",
+      "_key": "!journal.pages!wkblocnk5d6gz5NA.bUU0eLcFNfH6KrXQ",
+      "name": "Perihelion Lab Nine — Mercury Twilight Rail",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>DSC: mobile research facility for prototypes and containment-sensitive projects.</p>",
+        "format": 1
+      },
+      "sort": 3200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "OYoSzokrb2cJd9dm",
+  "sort": 5,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

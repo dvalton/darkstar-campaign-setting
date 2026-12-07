@@ -1,0 +1,50 @@
+{
+  "_id": "uUI5JbRe8mG8WlVH",
+  "_key": "!items!uUI5JbRe8mG8WlVH",
+  "name": "Operational Read",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Trigger</strong> You roll initiative.</p><hr /><p>Choose up to three allies who can see or hear you. Each chosen ally gains a +1 status bonus to either its first Strike, first skill check or first saving throw of the encounter. Each ally chooses which bonus applies the first time it would use the benefit. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.pu6lYlZ0RpJ1icTL]</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "envoy"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "operational-read"
+  },
+  "effects": [],
+  "folder": "cen4aQ4ivuX3ozYU",
+  "flags": {}
+}

@@ -1,0 +1,372 @@
+{
+  "_id": "AZCE0BrlHOByg8HA",
+  "_key": "!actors!AZCE0BrlHOByg8HA",
+  "name": "Admiral Marcus Chen",
+  "type": "npc",
+  "folder": "kZD63PndicegG5ZD",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Command Pistol",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 33
+        },
+        "damageRolls": {
+          "Bhd7RvRGdeFsBMkg": {
+            "damage": "5d8+14",
+            "damageType": "piercing"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": {
+          "increment": 80,
+          "max": 800
+        },
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "tech",
+            "agile",
+            "range-increment-80"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "command-pistol",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "cRb8k8RaJDc0fuuw",
+      "_key": "!actors.items!AZCE0BrlHOByg8HA.cRb8k8RaJDc0fuuw",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Fleet Authority",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Chen can't be flanked while he can communicate with his staff, and allied military creatures within 60 feet gain a +1 status bonus to attack rolls and saves against fear.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "fleet-authority",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "W4FsoED4oIhJac2e",
+      "_key": "!actors.items!AZCE0BrlHOByg8HA.W4FsoED4oIhJac2e",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Calculated Order",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Up to three allies within 60 feet who can hear Chen can immediately Step or Strike as a reaction. Chen can use Calculated Order once per round.</p>"
+        },
+        "traits": {
+          "value": [
+            "auditory"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "calculated-order",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "k8fICfUARtJ3tcEK",
+      "_key": "!actors.items!AZCE0BrlHOByg8HA.k8fICfUARtJ3tcEK",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Contingency Protocol",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> An enemy Chen can see succeeds at a check against him or an ally within 60 feet.<hr />Chen reveals he planned for it: the result is reduced by one degree of success. Once per day."
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "contingency-protocol",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "Nvcg9ZVS2wsCtklt",
+      "_key": "!actors.items!AZCE0BrlHOByg8HA.Nvcg9ZVS2wsCtklt",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Unassailable Position",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Chen gains a +2 circumstance bonus to Will DC against Deception, Diplomacy and Intimidation, and is immune to being @UUID[Compendium.sf2e.conditions.Item.TBSHQspnbcqxsmjL]{frightened} by creatures of lower level.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "unassailable-position",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "kddPSxWuiti2qjDW",
+      "_key": "!actors.items!AZCE0BrlHOByg8HA.kddPSxWuiti2qjDW",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Military Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 38
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "military-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "o51vksIlYPCy3aUF",
+      "_key": "!actors.items!AZCE0BrlHOByg8HA.o51vksIlYPCy3aUF",
+      "sort": 500000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Admiral Marcus Chen",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 4
+      },
+      "dex": {
+        "mod": 5
+      },
+      "con": {
+        "mod": 5
+      },
+      "int": {
+        "mod": 7
+      },
+      "wis": {
+        "mod": 6
+      },
+      "cha": {
+        "mod": 7
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 44
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 335,
+        "temp": 0,
+        "value": 335
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Head of Military Command",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "huoxinghua",
+          "orbitali"
+        ]
+      },
+      "level": {
+        "value": 19
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Age 156 (biological 38). Restructured the military for spacefaring operations, tripled its budget in two years and has the President's ear. Efficient, secretive and increasingly independent of civilian oversight.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 34,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 33
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 30
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 36
+      }
+    },
+    "skills": {
+      "diplomacy": {
+        "base": 34,
+        "special": []
+      },
+      "intimidation": {
+        "base": 38,
+        "special": []
+      },
+      "society": {
+        "base": 34,
+        "special": []
+      },
+      "piloting": {
+        "base": 34,
+        "special": []
+      },
+      "athletics": {
+        "base": 31,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

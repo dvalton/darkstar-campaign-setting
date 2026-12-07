@@ -1,0 +1,80 @@
+{
+  "_id": "Da6GtWaqw9XhyFfp",
+  "_key": "!items!Da6GtWaqw9XhyFfp",
+  "name": "Null-Breach Specialist Dedication",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<em>Null-Breach Specialists are trained for shipboard entries, failed habitats, decompression zones, radiation wash and collapsed infrastructure, where the environment is as dangerous as the opposition.</em>\n<p>You gain a +1 circumstance bonus to checks and saving throws against environmental hazards caused by vacuum, decompression, failing gravity, radiation leaks or unstable architecture. You also reduce forced movement caused by such hazards by 5 feet.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Null-Breach Specialist archetype."
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "trained in Athletics or Piloting"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "environmental-hazard",
+        "toggleable": true,
+        "label": "Facing an environmental hazard (vacuum, decompression, gravity, radiation, collapse)"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "saving-throw",
+          "skill-check"
+        ],
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:environmental",
+              "environmental-hazard"
+            ]
+          }
+        ],
+        "label": "Null-Breach Specialist"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "dedication"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "null-breach-specialist-dedication"
+  },
+  "effects": [],
+  "folder": "l8T8yLfB0pwvsfcn",
+  "flags": {}
+}

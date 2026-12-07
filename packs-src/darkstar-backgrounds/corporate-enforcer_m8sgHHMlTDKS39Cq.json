@@ -1,0 +1,64 @@
+{
+  "_id": "m8sgHHMlTDKS39Cq",
+  "_key": "!items!m8sgHHMlTDKS39Cq",
+  "name": "Corporate Enforcer",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "str",
+          "cha"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You protected facilities, shipments and executives for one of the specialized corporations of 2526. You were well paid and seldom asked who benefited.</p>\n<p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Intimidation skill and the Corporate Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.ar2DUlvDK4LDcH9J] skill feat.</p>"
+    },
+    "items": {
+      "qsshR": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Quick Coercion",
+        "uuid": "Compendium.sf2e.feats.Item.ar2DUlvDK4LDcH9J"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Corporate Lore"
+      ],
+      "value": [
+        "intimidation"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "corporate-enforcer"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

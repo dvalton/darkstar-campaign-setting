@@ -1,0 +1,67 @@
+{
+  "_id": "FqtmgnEdOaYItmXR",
+  "_key": "!items!FqtmgnEdOaYItmXR",
+  "name": "Stellar Lore",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You know the habitats, the docks and the unwritten rules of life in space. You become trained in Acrobatics and Piloting; if you would automatically become trained in one of them, you instead become trained in a skill of your choice. You also gain the @UUID[Compendium.sf2e.feats.Item.BocFD2KV0qgUC76x] general feat for Spacer Lore.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.acrobatics.rank",
+        "value": 1
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.piloting.rank",
+        "value": 1
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.sf2e.feats.Item.BocFD2KV0qgUC76x"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "stellar"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "stellar-lore"
+  },
+  "effects": [],
+  "folder": "3F7gWouVy5zEjSYO",
+  "flags": {}
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "FbtD8CF4KPvr1vKX",
+  "_key": "!items!FbtD8CF4KPvr1vKX",
+  "name": "Environment: High Gravity",
+  "type": "effect",
+  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "system": {
+    "description": {
+      "value": "<p>Sustained acceleration above about 2 g, or a heavy world. Creatures take a –10-foot circumstance penalty to all Speeds and can't High Jump or Long Jump more than half the normal distance. A hard burn above 3 g uses the @UUID[Compendium.darkstar-campaign-setting.darkstar-hazards.Actor.GzYQu6y4ZlYWjsfU]{High-G Burn} hazard.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "unlimited",
+      "value": -1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "environment:gravity:high"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "all-speeds",
+        "type": "circumstance",
+        "value": -10,
+        "label": "High Gravity"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "environment-high-gravity"
+  },
+  "effects": [],
+  "folder": "9f8vhseuag9hlwaH",
+  "flags": {
+    "darkstar-campaign-setting": {
+      "gravity": "high"
+    }
+  }
+}

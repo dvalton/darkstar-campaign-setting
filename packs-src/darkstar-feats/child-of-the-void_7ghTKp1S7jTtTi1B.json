@@ -1,0 +1,63 @@
+{
+  "_id": "7ghTKp1S7jTtTi1B",
+  "_key": "!items!7ghTKp1S7jTtTi1B",
+  "name": "Child of the Void",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>The void is your home. You always have basic environmental protections. In zero gravity your fly Speed from Float Fighter increases by 10 feet and you can't become untethered.</p>"
+    },
+    "level": {
+      "value": 17
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Float Fighter"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "BaseSpeed",
+        "selector": "fly",
+        "value": "@actor.attributes.speed.value + 10",
+        "predicate": [
+          "environment:gravity:zero"
+        ]
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "stellar"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "child-of-the-void"
+  },
+  "effects": [],
+  "folder": "3F7gWouVy5zEjSYO",
+  "flags": {}
+}

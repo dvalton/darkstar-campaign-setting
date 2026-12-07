@@ -1,0 +1,113 @@
+{
+  "_id": "S4Hn4cKsyOVAdvPR",
+  "_key": "!journal!S4Hn4cKsyOVAdvPR",
+  "name": "Using the Darkstar Campaign Setting",
+  "pages": [
+    {
+      "_id": "ZfpWGeoAkxJ5EFH2",
+      "_key": "!journal.pages!S4Hn4cKsyOVAdvPR.ZfpWGeoAkxJ5EFH2",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>This module turns a Starfinder Second Edition world into the Darkstar setting of 2526. Everything is in compendiums; nothing is imported until you drag it in.</p>\n<ul><li><strong>Darkstar Ancestries</strong> — Baseline, Stellar, Enhanced, Cyber-Augmented and Martian humans, with heritages and features.</li><li><strong>Darkstar Feats</strong> — human ancestry feats, the four DSC archetypes (with feats up to 18th level) and the DSC class feats.</li><li><strong>Darkstar Spells, Equipment, Effects, Backgrounds, Philosophies</strong>.</li><li><strong>Darkstar NPCs</strong> — 33 people of 2526, levels 9–19.</li><li><strong>Darkstar Hazards</strong> — decompression, suit breach, radiation, fire, High-G burn (levels 8, 12 and 16).</li><li><strong>Darkstar Journals</strong> and <strong>Darkstar Macros</strong>.</li></ul>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "XmvSE2NHQNRMO2UW",
+      "_key": "!journal.pages!S4Hn4cKsyOVAdvPR.XmvSE2NHQNRMO2UW",
+      "name": "World Setup",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The first time a GM opens the world, a dialog offers to apply the Darkstar setup:</p>\n<ul><li><strong>Languages</strong> — Kesuun becomes the common tongue; the 27 other languages of 2526 get their rarities; alien languages become unavailable.</li><li><strong>Humans only</strong> — players can't see or add non-human ancestries and versatile heritages (the system's ancestry and heritage compendiums are hidden from players and drops are refused). GMs keep full access.</li></ul>\n<p>You can reopen it from <em>Game Settings → Darkstar Campaign Setting → Darkstar Setup</em>, and undo it there.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "wM76cdDBcZRf8som",
+      "_key": "!journal.pages!S4Hn4cKsyOVAdvPR.wM76cdDBcZRf8som",
+      "name": "Gravity",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Scene controls include a <strong>Gravity</strong> selector (Standard, Low, Zero, High). It's saved on the scene and applies the matching <em>Environment</em> effect to every creature token in it. In zero gravity, creatures without a fly Speed, active magboots, Float Fighter or a similar ability also gain the untethered condition. Feats such as Low-Gravity Frame, Float Fighter and Vacuum Combatant read the effect automatically.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "zWUcgjdnYFa1Uemv",
+      "_key": "!journal.pages!S4Hn4cKsyOVAdvPR.zWUcgjdnYFa1Uemv",
+      "name": "Tools",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li><strong>Light-Lag Calculator</strong> — signal delay and travel time between bodies of the Solar System for the current game date, using the calendar of the world.</li><li><strong>Mission Retrieval</strong> — the DSC budget for the party's level and size (to level 20), and an eligibility check for any dropped item.</li><li><strong>Ancestry Migration</strong> — converts an existing character (for example a shirren built with the Player's Guide reskin) to a Darkstar ancestry and heritage, replacing ancestry feats one by one while keeping everything else.</li></ul>\n<p>All three are in the Darkstar Macros compendium and in the module's API (<code>game.modules.get('darkstar-campaign-setting').api</code>).</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "Aid6asJJC69dwRYX",
+      "_key": "!journal.pages!S4Hn4cKsyOVAdvPR.Aid6asJJC69dwRYX",
+      "name": "Notes on Conversion",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The DSC Field Agent Guide used some Starfinder First Edition terms. They were converted: Mysticism → Occultism, Physical Science → Crafting, Analyze Data → Access Infosphere, Identify a Creature → Recall Knowledge; spell schools (removed by the remaster) were dropped; solarian “stellar mode” and “fully attuned” use SF2e attunement. Archetype feats of 12th level and above are new, because the guide covers levels 6–10 and the campaign runs to 20.</p>\n<p>Universal Basic Income (₡3,000/month) is setting flavour, not in-game income; the game uses Starfinder credits and Mission Retrieval.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "11l0lq8whSE2Wjk3",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

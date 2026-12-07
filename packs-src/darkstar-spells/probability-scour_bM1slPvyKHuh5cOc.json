@@ -1,0 +1,86 @@
+{
+  "_id": "bM1slPvyKHuh5cOc",
+  "_key": "!items!bM1slPvyKHuh5cOc",
+  "name": "Probability Scour",
+  "type": "spell",
+  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "system": {
+    "area": null,
+    "cost": {
+      "value": ""
+    },
+    "counteraction": false,
+    "damage": {
+      "probabilityScour": {
+        "applyMod": false,
+        "category": null,
+        "formula": "4d8",
+        "kinds": [
+          "damage"
+        ],
+        "materials": [],
+        "type": "mental"
+      }
+    },
+    "defense": {
+      "save": {
+        "basic": false,
+        "statistic": "will"
+      }
+    },
+    "description": {
+      "value": "<p>You drag the target through a burst of incompatible outcomes. The target takes 4d8 mental damage and attempts a Will save.</p>\n<strong>Critical Success</strong> The target is unaffected.<br /><strong>Success</strong> The target takes half damage and is @UUID[Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg]{off-guard} until the start of its next turn.<br /><strong>Failure</strong> The target takes full damage, is off-guard, and can't use reactions until the start of its next turn.<br /><strong>Critical Failure</strong> As failure, and the target is @UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{stupefied 1} until the end of its next turn.\n<hr />\n<strong>Heightened (+1)</strong> The damage increases by 1d8."
+    },
+    "duration": {
+      "sustained": false,
+      "value": ""
+    },
+    "level": {
+      "value": 4
+    },
+    "range": {
+      "value": "60 feet"
+    },
+    "requirements": "",
+    "rules": [],
+    "target": {
+      "value": "1 creature"
+    },
+    "time": {
+      "value": "2"
+    },
+    "traits": {
+      "rarity": "rare",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "value": [
+        "concentrate",
+        "manipulate",
+        "mental",
+        "witchwarper"
+      ]
+    },
+    "heightening": {
+      "type": "interval",
+      "interval": 1,
+      "damage": {
+        "probabilityScour": "1d8"
+      }
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "probability-scour"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

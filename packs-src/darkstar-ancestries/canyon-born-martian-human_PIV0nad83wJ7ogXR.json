@@ -1,0 +1,58 @@
+{
+  "_id": "PIV0nad83wJ7ogXR",
+  "_key": "!items!PIV0nad83wJ7ogXR",
+  "name": "Canyon-Born Martian Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Martian Human",
+      "slug": "martian-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.JKNQRf4dRmbZqDWe"
+    },
+    "description": {
+      "value": "<p>You come from the mining towns of Valles Marineris, where bodies are built by work. You gain 10 Hit Points from your ancestry instead of 8, and a +1 circumstance bonus to Athletics checks to Force Open, Shove or Trip.</p>"
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "path": "system.attributes.ancestryhp",
+        "value": 10
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "athletics",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "action:force-open",
+              "action:shove",
+              "action:trip"
+            ]
+          }
+        ],
+        "label": "Canyon-Born"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "canyon-born-martian-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

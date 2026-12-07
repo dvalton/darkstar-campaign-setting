@@ -1,0 +1,64 @@
+{
+  "_id": "1qrqQbp4eHI5ElHc",
+  "_key": "!items!1qrqQbp4eHI5ElHc",
+  "name": "Government Operative",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "int",
+          "cha"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You worked inside the Solar Federation's administration — a ministry, a governor's office or a classified programme. You know how forms, budgets and clearances really move, and you're increasingly troubled by what they hide.</p>\n<p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Society skill and the Solar Federation Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.eR73a0yWba7clUyC] skill feat.</p>"
+    },
+    "items": {
+      "dMqGs": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Management Material",
+        "uuid": "Compendium.sf2e.feats.Item.eR73a0yWba7clUyC"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Solar Federation Lore"
+      ],
+      "value": [
+        "society"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "government-operative"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

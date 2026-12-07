@@ -1,0 +1,173 @@
+{
+  "_id": "5gMA3l3P2SBrL8xA",
+  "_key": "!journal!5gMA3l3P2SBrL8xA",
+  "name": "Classes in 2526",
+  "pages": [
+    {
+      "_id": "RwSilALpcTapmDCJ",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.RwSilALpcTapmDCJ",
+      "name": "Soldier",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Military personnel, security operatives, mercenaries and expedition guards. Training emphasizes zero-g combat and tactical coordination. Concepts: government operative, corporate enforcer, Mars defence veteran, enhanced trooper, explorer's guard.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "508TnKfZ6QKti6v6",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.508TnKfZ6QKti6v6",
+      "name": "Envoy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Diplomats, negotiators, organizers and media personalities. Improvisations are trained social techniques, sometimes boosted by empathy-reading interfaces. Concepts: government negotiator, Martian organizer, corporate deal-maker, investigative journalist, digital influencer.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "qDG3KEtI2OLIWjiO",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.qDG3KEtI2OLIWjiO",
+      "name": "Mechanic",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Engineers who keep a technological civilization alive. The \"AI\" drone is sophisticated automation within IACA rules, controlled through the neural interface. Concepts: generation ship engineer, spacer mechanic, consciousness technician, corporate innovator, Belt tinkerer.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "cs77f1ofoxv1Fye1",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.cs77f1ofoxv1Fye1",
+      "name": "Mystic",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Spiritual advisers and consciousness researchers. Spells are trained consciousness control through meditation and neural mastery. Concepts: Cosmist visionary, digital spiritual guide, Void monk, crisis counselor, Academy philosopher.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "1vqQei8mm3s7HeIS",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.1vqQei8mm3s7HeIS",
+      "name": "Operative",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Spies, infiltrators, hackers and investigators. Concepts: government intelligence officer, corporate spy, journalist, Mars underground operative, information broker.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "Mi9OkDg2yqgDkbNU",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.Mi9OkDg2yqgDkbNU",
+      "name": "Solarian",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Warrior-mystics transformed by cosmic phenomena and intense training; manifestations are hard light or plasma channelled through consciousness. Concepts: Void Monastery warrior, Academy researcher, military asset, cosmic survivor, Cosmist believer.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "y0IkOY5nNwGpd0ne",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.y0IkOY5nNwGpd0ne",
+      "name": "Technomancer",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Consciousness-level hackers; spells are system exploits and cache hacks stored in the neural interface. Concepts: military cyber warrior, corporate hacker, Academy researcher, Digital Underground member, information broker.</p>",
+        "format": 1
+      },
+      "sort": 700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "PyegfgYZzN3VUM3H",
+      "_key": "!journal.pages!5gMA3l3P2SBrL8xA.PyegfgYZzN3VUM3H",
+      "name": "Witchwarper (rare)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Reality engineers who touch gravity, probability and space-time; extremely rare and usually recruited into classified programmes. Concepts: classified asset, Academy researcher, cosmic survivor, generation ship engineer, unknown origin.</p>",
+        "format": 1
+      },
+      "sort": 800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "OYoSzokrb2cJd9dm",
+  "sort": 9,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

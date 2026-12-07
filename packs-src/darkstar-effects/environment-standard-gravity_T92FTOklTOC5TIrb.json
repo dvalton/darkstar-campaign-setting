@@ -1,0 +1,56 @@
+{
+  "_id": "T92FTOklTOC5TIrb",
+  "_key": "!items!T92FTOklTOC5TIrb",
+  "name": "Environment: Standard Gravity",
+  "type": "effect",
+  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "system": {
+    "description": {
+      "value": "<p>About 1 g: Earth, thrust gravity under a 1 g burn, or the floor of a large spin habitat. Normal rules apply. Martian humans take the speed penalty from Low-Gravity Frame.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "unlimited",
+      "value": -1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "environment:gravity:standard"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "environment-standard-gravity"
+  },
+  "effects": [],
+  "folder": "9f8vhseuag9hlwaH",
+  "flags": {
+    "darkstar-campaign-setting": {
+      "gravity": "standard"
+    }
+  }
+}

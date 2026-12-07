@@ -1,0 +1,76 @@
+{
+  "_id": "rNgetYdRpfMEea8s",
+  "_key": "!actors!rNgetYdRpfMEea8s",
+  "name": "High-G Burn (8)",
+  "type": "hazard",
+  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "folder": null,
+  "flags": {},
+  "effects": [],
+  "items": [],
+  "prototypeToken": {
+    "name": "High-G Burn (8)",
+    "actorLink": false
+  },
+  "system": {
+    "attributes": {
+      "ac": {
+        "value": null
+      },
+      "emitsSound": "encounter",
+      "hardness": 0,
+      "hp": {
+        "details": "",
+        "max": 0,
+        "temp": 0,
+        "value": 0
+      },
+      "immunities": [],
+      "resistances": [],
+      "weaknesses": [],
+      "stealth": {
+        "details": "",
+        "value": null
+      }
+    },
+    "details": {
+      "description": "<p>A combat manoeuvre or emergency burn pushes the crew past 3 g. Unsecured crew black out, and loose objects become projectiles.</p>",
+      "disable": "<p>The pilot can end the burn early; strapping in (Effect: Strapped In) grants +2 to the save.</p>",
+      "isComplex": true,
+      "level": {
+        "value": 8
+      },
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      },
+      "reset": "",
+      "routine": "<p>(1 action) Each creature aboard attempts a @Check[fortitude|dc:26] save.</p>\n<strong>Success</strong> No effect.<br /><strong>Failure</strong> The creature is clumsy 1 and slowed 1 while the burn lasts (red-out and tunnel vision).<br /><strong>Critical Failure</strong> The creature falls unconscious until the end of its next turn after the burn ends.\n<p>Unsecured objects strike one random unstrapped creature for @Damage[(4d8)[bludgeoning]] damage (@Check[reflex|dc:24|basic] save).</p>"
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0
+      },
+      "reflex": {
+        "value": 0
+      },
+      "will": {
+        "value": 0
+      }
+    },
+    "traits": {
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "environmental"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

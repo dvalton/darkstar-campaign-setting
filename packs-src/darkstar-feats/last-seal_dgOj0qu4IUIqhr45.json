@@ -1,0 +1,58 @@
+{
+  "_id": "dgOj0qu4IUIqhr45",
+  "_key": "!items!dgOj0qu4IUIqhr45",
+  "name": "Last Seal",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>Once per day, you can use Emergency Sealant Drill as a single action, and it can seal a breach of any size up to a 20-foot square. Ongoing environmental harm from that breach stops for 1 minute regardless of its scale.</p>"
+    },
+    "level": {
+      "value": 18
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Emergency Sealant Drill"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT24H"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "last-seal"
+  },
+  "effects": [],
+  "folder": "l8T8yLfB0pwvsfcn",
+  "flags": {}
+}

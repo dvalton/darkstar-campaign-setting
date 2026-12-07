@@ -1,0 +1,62 @@
+{
+  "_id": "Y44IFfTeRHA8PZT0",
+  "_key": "!items!Y44IFfTeRHA8PZT0",
+  "name": "Spacer Survival Kit",
+  "type": "equipment",
+  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 1
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>The kit every spacer carries. It contains an emergency rebreather (30 minutes of air), a suit patch kit, a tether with carabiner clips, magnetic gloves, and an emergency beacon.</p>\n<ul><li><strong>Rebreather</strong> 30 minutes of breathable air; an Interact action to put on.</li><li><strong>Patch kit</strong> 2 actions: seal a breach in your or an adjacent creature's suit, ending exposure from that breach.</li><li><strong>Tether</strong> while tethered you don't drift when untethered in zero gravity.</li><li><strong>Magnetic gloves</strong> you can hold onto a metal surface in zero gravity with one hand.</li><li><strong>Emergency beacon</strong> works as an @UUID[Compendium.sf2e.equipment.Item.5GeONzHSxmn3uvtw]{emergency beacon}.</li></ul>"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 1
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 60
+      }
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "spacer-survival-kit"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "f2cX1gewBPXBs1KA",
+  "_key": "!items!f2cX1gewBPXBs1KA",
+  "name": "Immovable Interdictor",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You can't be moved against your will unless the effect's counteract rank or level is higher than yours. Once per round, when an enemy adjacent to you leaves a square within your reach, you can Strike it as a reaction.</p>"
+    },
+    "level": {
+      "value": 18
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Dominant Position"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "immovable-interdictor"
+  },
+  "effects": [],
+  "folder": "8BGoK4c8AIqq7TjQ",
+  "flags": {}
+}

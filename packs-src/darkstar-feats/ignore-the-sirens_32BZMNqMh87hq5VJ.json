@@ -1,0 +1,74 @@
+{
+  "_id": "32BZMNqMh87hq5VJ",
+  "_key": "!items!32BZMNqMh87hq5VJ",
+  "name": "Ignore the Sirens",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>While in an area affected by alarms, emergency lighting, smoke, decompression, low gravity or lockdown warnings, you gain a +1 status bonus to Perception and initiative. Flat checks to target you because of concealment from those effects are DC 3 instead of DC 5.</p>"
+    },
+    "level": {
+      "value": 8
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Null-Breach Specialist Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "sirens",
+        "toggleable": true,
+        "label": "Alarms, emergency lighting, smoke, decompression, low gravity or lockdown"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "perception",
+          "initiative"
+        ],
+        "type": "status",
+        "value": 1,
+        "predicate": [
+          "sirens"
+        ],
+        "label": "Ignore the Sirens"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "ignore-the-sirens"
+  },
+  "effects": [],
+  "folder": "l8T8yLfB0pwvsfcn",
+  "flags": {}
+}

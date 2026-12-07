@@ -1,0 +1,73 @@
+{
+  "_id": "pu6lYlZ0RpJ1icTL",
+  "_key": "!items!pu6lYlZ0RpJ1icTL",
+  "name": "Effect: Operational Read",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.uUI5JbRe8mG8WlVH]. Choose one: +1 status bonus to your first Strike, first skill check or first saving throw of this encounter. Remove the effect once used.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "minutes",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "operationalRead",
+        "prompt": "Choose the roll to improve",
+        "choices": [
+          {
+            "label": "First Strike",
+            "value": "strike-attack-roll"
+          },
+          {
+            "label": "First skill check",
+            "value": "skill-check"
+          },
+          {
+            "label": "First saving throw",
+            "value": "saving-throw"
+          }
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "{item|flags.system.rulesSelections.operationalRead}",
+        "type": "status",
+        "value": 1,
+        "label": "Operational Read"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-operational-read"
+  },
+  "effects": [],
+  "folder": "eFx6WJUKLHhW0FKg",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "xELzuhUs5B9aBihb",
+  "_key": "!items!xELzuhUs5B9aBihb",
+  "name": "Voice of Mars",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>When you speak for Mars, others listen. You can Make an Impression on up to 10 creatures at once in 1 minute, and creatures that share your cause are at least indifferent to you.</p>"
+    },
+    "level": {
+      "value": 13
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Martian Lore"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "martian"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "voice-of-mars"
+  },
+  "effects": [],
+  "folder": "euDGH0iJP3AC8nmR",
+  "flags": {}
+}

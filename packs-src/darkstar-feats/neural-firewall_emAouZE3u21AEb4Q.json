@@ -1,0 +1,66 @@
+{
+  "_id": "emAouZE3u21AEb4Q",
+  "_key": "!items!emAouZE3u21AEb4Q",
+  "name": "Neural Firewall",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You gain a +2 circumstance bonus to saving throws against effects that would make you glitching or that target your implants and cybernetics.</p>"
+    },
+    "level": {
+      "value": 5
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "circumstance",
+        "value": 2,
+        "predicate": [
+          {
+            "or": [
+              "inflicts:glitching",
+              "item:tag:cybernetics"
+            ]
+          }
+        ],
+        "label": "Neural Firewall"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cyber-augmented"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "neural-firewall"
+  },
+  "effects": [],
+  "folder": "OXRI1DeGrOv1S7MB",
+  "flags": {}
+}

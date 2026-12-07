@@ -1,0 +1,54 @@
+{
+  "_id": "ahGRjfLEq4OzMp8a",
+  "_key": "!items!ahGRjfLEq4OzMp8a",
+  "name": "Hold the Threshold",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you @UUID[Compendium.sf2e.actions.Item.ust1jJSCZQUhBZIz] adjacent to a doorway, hatch, gantry rail or similar choke point, you gain a +1 circumstance bonus to AC against the first melee attack made against you before the start of your next turn. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.IRikdtUi6PiqeETB]</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Vanguard Interdictor Dedication"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "hold-the-threshold"
+  },
+  "effects": [],
+  "folder": "8BGoK4c8AIqq7TjQ",
+  "flags": {}
+}

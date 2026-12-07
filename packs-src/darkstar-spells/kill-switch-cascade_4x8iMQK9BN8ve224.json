@@ -1,0 +1,85 @@
+{
+  "_id": "4x8iMQK9BN8ve224",
+  "_key": "!items!4x8iMQK9BN8ve224",
+  "name": "Kill-Switch Cascade",
+  "type": "spell",
+  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "system": {
+    "area": null,
+    "cost": {
+      "value": ""
+    },
+    "counteraction": false,
+    "damage": {
+      "killSwitch": {
+        "applyMod": false,
+        "category": null,
+        "formula": "6d6",
+        "kinds": [
+          "damage"
+        ],
+        "materials": [],
+        "type": "electricity"
+      }
+    },
+    "defense": {
+      "save": {
+        "basic": true,
+        "statistic": "fortitude"
+      }
+    },
+    "description": {
+      "value": "<p>You inject hostile code and electromagnetic force through a technological target.</p>\n<p>If you target a creature wearing tech armor, wielding a tech weapon or containing cybernetics, it takes 6d6 electricity damage with a basic Fortitude save. On a failed save, one worn or wielded tech item of your choice is @UUID[Compendium.sf2e.conditions.Item.enA7BxAjBb7ns1iF]{suppressed} until the end of its next turn.</p>\n<p>If you target a device, it attempts a Reflex save using its listed modifier, or your spell DC – 10 if none is given. On a failure, it's disabled for 1 round; on a critical failure, it's disabled for 1 minute.</p>\n<hr />\n<strong>Heightened (+1)</strong> The damage increases by 2d6."
+    },
+    "duration": {
+      "sustained": false,
+      "value": ""
+    },
+    "level": {
+      "value": 5
+    },
+    "range": {
+      "value": "60 feet"
+    },
+    "requirements": "",
+    "rules": [],
+    "target": {
+      "value": "1 creature wearing or wielding tech, or 1 technological device"
+    },
+    "time": {
+      "value": "2"
+    },
+    "traits": {
+      "rarity": "rare",
+      "traditions": [
+        "arcane"
+      ],
+      "value": [
+        "concentrate",
+        "electricity",
+        "manipulate",
+        "technomancer"
+      ]
+    },
+    "heightening": {
+      "type": "interval",
+      "interval": 1,
+      "damage": {
+        "killSwitch": "2d6"
+      }
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "kill-switch-cascade"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

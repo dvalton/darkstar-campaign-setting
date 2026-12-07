@@ -1,0 +1,41 @@
+{
+  "_id": "pNQHbJWmm1LvrVrB",
+  "_key": "!items!pNQHbJWmm1LvrVrB",
+  "name": "Void Mysticism",
+  "type": "deity",
+  "img": "systems/sf2e/icons/default-icons/deity.svg",
+  "system": {
+    "attribute": [],
+    "category": "philosophy",
+    "description": {
+      "value": "<p>Space is sacred and the void teaches truth; weightlessness is humanity's natural spiritual state. Born at the Void Monastery in 2267, the movement counts about 300 million adherents who meditate in microgravity and study cosmic phenomena as teachings.</p>\n<strong>Edicts</strong> meditate in zero gravity, welcome seekers, accept the vastness of space with humility\n<strong>Anathema</strong> treat gravity's comfort as a home you'll never leave, mock a seeker, destroy a place of void meditation\n<strong>Note</strong> Philosophies grant no divine font or domains; they guide a character's edicts and anathema."
+    },
+    "domains": {
+      "alternate": [],
+      "primary": []
+    },
+    "font": [],
+    "sanctification": null,
+    "skill": [
+      "occultism",
+      "acrobatics"
+    ],
+    "spells": {},
+    "traits": {},
+    "weapons": [],
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "void-mysticism"
+  },
+  "effects": [],
+  "folder": "WZgL2tShm5ZePRHx",
+  "flags": {}
+}

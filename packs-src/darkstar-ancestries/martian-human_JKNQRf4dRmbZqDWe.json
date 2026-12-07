@@ -1,0 +1,108 @@
+{
+  "_id": "JKNQRf4dRmbZqDWe",
+  "_key": "!items!JKNQRf4dRmbZqDWe",
+  "name": "Martian Human",
+  "type": "ancestry",
+  "img": "systems/sf2e/icons/ancestries/human.webp",
+  "system": {
+    "additionalLanguages": {
+      "count": 1,
+      "custom": "",
+      "value": [
+        "huoxinghua",
+        "jamaa-lugha",
+        "ummah-rim",
+        "beltere",
+        "orbitali",
+        "hindiri"
+      ]
+    },
+    "boosts": {
+      "0": {
+        "value": [
+          "cha"
+        ]
+      },
+      "1": {
+        "value": [
+          "int"
+        ]
+      },
+      "2": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "flaws": {
+      "0": {
+        "value": [
+          "con"
+        ]
+      }
+    },
+    "description": {
+      "value": "<em>Born under Mars' 0.38 g, Martians grow tall and lean, and they carry the pride of a world that turned a dead desert into oceans. Increasingly, they ask why Earth still governs them.</em>\n<p>The Player's Guide built Martian humans on the lashunta because both are tall, culturally proud and scholarly, and their bodies reflect the world that shaped them. Here, that world is low gravity.</p>\n<strong>Attributes</strong> Charisma, Intelligence, one free boost; flaw in Constitution. <strong>Hit Points</strong> 8. <strong>Speed</strong> 30 feet (25 feet in standard or high gravity). <strong>Languages</strong> Kesuun and one more common language of 2526 (typically Huǒxīnghuà or Ummah'Rim).\n<strong>Character concepts</strong> Martian settler, independence advocate, terraformation specialist, someone bridging Martian and Solar identity."
+    },
+    "hands": 2,
+    "hp": 8,
+    "items": {
+      "xbXFT": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Low-Gravity Frame",
+        "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.Fe7lkAIIgbZorazF"
+      }
+    },
+    "languages": {
+      "custom": "",
+      "value": [
+        "common"
+      ]
+    },
+    "reach": 5,
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "path": "flags.system.standardizedAncestryFeats",
+        "priority": 10,
+        "value": {
+          "ancestralSkills": {
+            "skillOne": "diplomacy",
+            "skillTwo": "society"
+          }
+        }
+      }
+    ],
+    "size": "med",
+    "speed": 30,
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "humanoid",
+        "human",
+        "martian"
+      ]
+    },
+    "vision": "normal",
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "martian-human"
+  },
+  "effects": [],
+  "folder": "eh22yzYocTnKr7hU",
+  "flags": {}
+}

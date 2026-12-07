@@ -1,0 +1,67 @@
+{
+  "_id": "vPuKMwTtEsQKSLe3",
+  "_key": "!items!vPuKMwTtEsQKSLe3",
+  "name": "Augment Lore",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You know your own hardware and the people who build it. You become trained in Athletics and Medicine; if you would automatically become trained in one of them, you instead become trained in a skill of your choice. You also gain the @UUID[Compendium.sf2e.feats.Item.BocFD2KV0qgUC76x] general feat for Augmentation Lore.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.athletics.rank",
+        "value": 1
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.medicine.rank",
+        "value": 1
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.sf2e.feats.Item.BocFD2KV0qgUC76x"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "enhanced"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "augment-lore"
+  },
+  "effects": [],
+  "folder": "Hpp7tnPAG4u8NWbh",
+  "flags": {}
+}

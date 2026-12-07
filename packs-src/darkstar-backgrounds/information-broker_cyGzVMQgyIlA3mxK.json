@@ -1,0 +1,64 @@
+{
+  "_id": "cyGzVMQgyIlA3mxK",
+  "_key": "!items!cyGzVMQgyIlA3mxK",
+  "name": "Information Broker",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "int",
+          "cha"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You buy and sell intelligence on Port Ceres, Luna One or New Shanghai. Discretion is your survival, and you know how to leave no trail.</p>\n<p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Deception skill and the Underworld Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.oVSrZDRpHZUoiXIy] skill feat.</p>"
+    },
+    "items": {
+      "1fFgc": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Without a Trace",
+        "uuid": "Compendium.sf2e.feats.Item.oVSrZDRpHZUoiXIy"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Underworld Lore"
+      ],
+      "value": [
+        "deception"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "information-broker"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

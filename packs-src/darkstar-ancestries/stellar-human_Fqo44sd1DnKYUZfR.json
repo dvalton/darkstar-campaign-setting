@@ -1,0 +1,108 @@
+{
+  "_id": "Fqo44sd1DnKYUZfR",
+  "_key": "!items!Fqo44sd1DnKYUZfR",
+  "name": "Stellar Human",
+  "type": "ancestry",
+  "img": "systems/sf2e/icons/ancestries/human.webp",
+  "system": {
+    "additionalLanguages": {
+      "count": 1,
+      "custom": "",
+      "value": [
+        "huoxinghua",
+        "jamaa-lugha",
+        "ummah-rim",
+        "beltere",
+        "orbitali",
+        "hindiri"
+      ]
+    },
+    "boosts": {
+      "0": {
+        "value": [
+          "con"
+        ]
+      },
+      "1": {
+        "value": [
+          "wis"
+        ]
+      },
+      "2": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "flaws": {
+      "0": {
+        "value": [
+          "str"
+        ]
+      }
+    },
+    "description": {
+      "value": "<em>Born in an O'Neill cylinder or a station ring, many stellar humans have never stood under a planet's sky. Generations in spin gravity and free fall produced lighter bones, sharper senses and an instinct for moving where there is no up.</em>\n<p>The Player's Guide built stellar humans on the shirren because both are born to space, live in tight communal habitats and survive through acute awareness of their surroundings. This ancestry keeps those reasons and makes them human.</p>\n<strong>Attributes</strong> Constitution, Wisdom, one free boost; flaw in Strength. <strong>Hit Points</strong> 8. <strong>Speed</strong> 25 feet. <strong>Languages</strong> Kesuun and one more common language of 2526 (typically Orbitali, Jama'a Lugha or Belteré).\n<strong>Character concepts</strong> habitat worker, spacer, pilot, zero-g engineer, someone who finds planets oppressive."
+    },
+    "hands": 2,
+    "hp": 8,
+    "items": {
+      "jsxAR": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Void-Adapted",
+        "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.VtkeR5zzWyYKEBaX"
+      }
+    },
+    "languages": {
+      "custom": "",
+      "value": [
+        "common"
+      ]
+    },
+    "reach": 5,
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "path": "flags.system.standardizedAncestryFeats",
+        "priority": 10,
+        "value": {
+          "ancestralSkills": {
+            "skillOne": "acrobatics",
+            "skillTwo": "piloting"
+          }
+        }
+      }
+    ],
+    "size": "med",
+    "speed": 25,
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "humanoid",
+        "human",
+        "stellar"
+      ]
+    },
+    "vision": "normal",
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "stellar-human"
+  },
+  "effects": [],
+  "folder": "eh22yzYocTnKr7hU",
+  "flags": {}
+}

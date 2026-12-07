@@ -1,0 +1,14 @@
+{
+  "_id": "9J5IYNOgcPPRcMnU",
+  "_key": "!macros!9J5IYNOgcPPRcMnU",
+  "name": "Darkstar Setup",
+  "type": "script",
+  "command": "game.modules.get('darkstar-campaign-setting')?.api?.setup();",
+  "img": "icons/sundries/documents/document-sealed-signatures-red.webp",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "ownership": {
+    "default": 2
+  }
+}

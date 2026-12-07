@@ -1,0 +1,79 @@
+{
+  "_id": "EMAbbbpHocVDtO6W",
+  "_key": "!items!EMAbbbpHocVDtO6W",
+  "name": "Vanguard Interdictor Dedication",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<em>Vanguard Interdictors are front-line combat agents trained to hold extraction lanes, dominate confined ground and force hostile movement into bad choices.</em>\n<p>When you're adjacent to a creature, that creature takes a –5-foot circumstance penalty to Speeds it uses to move away from you. This penalty doesn't stack with other penalties to movement from the same trigger.</p>\n<p>You also gain a +1 circumstance bonus to checks to @UUID[Compendium.sf2e.actions.Item.PMbdMWc2QroouFGD], @UUID[Compendium.sf2e.actions.Item.7blmbDrQFNfdT731] or @UUID[Compendium.sf2e.actions.Item.SjmKHgI7a5Z9JzBx] in enclosed spaces such as corridors, lifts, airlocks, catwalks, or rooms no larger than a 20-foot burst.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Vanguard Interdictor archetype."
+    },
+    "level": {
+      "value": 2
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "trained in Athletics or Intimidation"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "enclosed-space",
+        "toggleable": true,
+        "label": "In an enclosed space (corridor, lift, airlock, catwalk, small room)"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "athletics",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "enclosed-space",
+          {
+            "or": [
+              "action:grapple",
+              "action:shove",
+              "action:force-open"
+            ]
+          }
+        ],
+        "label": "Vanguard Interdictor"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype",
+        "dedication"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "vanguard-interdictor-dedication"
+  },
+  "effects": [],
+  "folder": "8BGoK4c8AIqq7TjQ",
+  "flags": {}
+}

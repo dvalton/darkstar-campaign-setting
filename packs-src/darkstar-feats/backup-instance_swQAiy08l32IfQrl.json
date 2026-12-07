@@ -1,0 +1,55 @@
+{
+  "_id": "swQAiy08l32IfQrl",
+  "_key": "!items!swQAiy08l32IfQrl",
+  "name": "Backup Instance",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "free"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> You fail a saving throw against an effect that would make you confused, controlled or stupefied.</p><hr /><p>A recent backup of your mind keeps you anchored. Once per day, when you fail a saving throw against an effect that would make you confused, controlled or stupefied, you can reroll the saving throw and use the second result. This is a fortune effect.</p>"
+    },
+    "level": {
+      "value": 9
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cyber-augmented",
+        "fortune"
+      ]
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT24H"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "backup-instance"
+  },
+  "effects": [],
+  "folder": "OXRI1DeGrOv1S7MB",
+  "flags": {}
+}

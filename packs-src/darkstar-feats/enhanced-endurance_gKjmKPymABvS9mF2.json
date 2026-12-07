@@ -1,0 +1,55 @@
+{
+  "_id": "gKjmKPymABvS9mF2",
+  "_key": "!items!gKjmKPymABvS9mF2",
+  "name": "Enhanced Endurance",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>Your augments shrug off strain. You gain the Diehard feat. When you would become fatigued, you can attempt a DC 11 flat check; on a success, you aren't fatigued.</p>"
+    },
+    "level": {
+      "value": 9
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.sf2e.feats.Item.I0BhPWqYf1bbzEYg"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "enhanced"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "enhanced-endurance"
+  },
+  "effects": [],
+  "folder": "Hpp7tnPAG4u8NWbh",
+  "flags": {}
+}

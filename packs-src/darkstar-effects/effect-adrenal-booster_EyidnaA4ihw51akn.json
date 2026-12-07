@@ -1,0 +1,58 @@
+{
+  "_id": "EyidnaA4ihw51akn",
+  "_key": "!items!EyidnaA4ihw51akn",
+  "name": "Effect: Adrenal Booster",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.4uT0MRcl2c2oc80b].</p>"
+    },
+    "duration": {
+      "expiry": "turn-end",
+      "sustained": false,
+      "unit": "rounds",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "land-speed",
+        "type": "status",
+        "value": 10,
+        "label": "Adrenal Booster"
+      },
+      {
+        "key": "TempHP",
+        "value": "@actor.level"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-adrenal-booster"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

@@ -1,0 +1,64 @@
+{
+  "_id": "zg7HSWxOKZjD642a",
+  "_key": "!items!zg7HSWxOKZjD642a",
+  "name": "Martian Organizer",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "cha",
+          "wis"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You built coalitions in the domes of Mars, speaking to crowds, negotiating with authorities and keeping movements together under pressure.</p>\n<p>Choose two attribute boosts. One must be to <strong>Charisma</strong> or <strong>Wisdom</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Diplomacy skill and the Mars Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.KpFetnUqTiweypZk] skill feat.</p>"
+    },
+    "items": {
+      "JVfcT": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Group Impression",
+        "uuid": "Compendium.sf2e.feats.Item.KpFetnUqTiweypZk"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Mars Lore"
+      ],
+      "value": [
+        "diplomacy"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "martian-organizer"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

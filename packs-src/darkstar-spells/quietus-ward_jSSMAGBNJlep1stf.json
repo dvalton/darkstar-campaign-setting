@@ -1,0 +1,63 @@
+{
+  "_id": "jSSMAGBNJlep1stf",
+  "_key": "!items!jSSMAGBNJlep1stf",
+  "name": "Quietus Ward",
+  "type": "spell",
+  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "system": {
+    "area": null,
+    "cost": {
+      "value": ""
+    },
+    "counteraction": false,
+    "damage": {},
+    "defense": null,
+    "description": {
+      "value": "<p>You wrap the target in disciplined stillness. The target gains resistance 5 to mental damage and a +1 status bonus to saving throws against emotion, fear and mental effects. If the target succeeds at one such save, it gets a critical success instead. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.8IsKMfcm4DFbW1re]</p>\n<hr />\n<strong>Heightened (6th)</strong> The resistance increases to 10."
+    },
+    "duration": {
+      "sustained": false,
+      "value": "1 minute"
+    },
+    "level": {
+      "value": 4
+    },
+    "range": {
+      "value": "30 feet"
+    },
+    "requirements": "",
+    "rules": [],
+    "target": {
+      "value": "1 creature"
+    },
+    "time": {
+      "value": "2"
+    },
+    "traits": {
+      "rarity": "rare",
+      "traditions": [
+        "divine",
+        "occult",
+        "primal"
+      ],
+      "value": [
+        "concentrate",
+        "manipulate",
+        "mystic"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "quietus-ward"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "Tjc83oJNsnB2VjVw",
+  "_key": "!items!Tjc83oJNsnB2VjVw",
+  "name": "Cutout Network",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian route that bypasses one obvious checkpoint.</p>"
+    },
+    "level": {
+      "value": 8
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Black File Courier Dedication"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT24H"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "cutout-network"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

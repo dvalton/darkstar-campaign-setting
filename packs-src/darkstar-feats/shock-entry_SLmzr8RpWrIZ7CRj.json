@@ -1,0 +1,72 @@
+{
+  "_id": "SLmzr8RpWrIZ7CRj",
+  "_key": "!items!SLmzr8RpWrIZ7CRj",
+  "name": "Shock Entry",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>If you move at least 10 feet and then Strike a creature in the same turn, that creature is @UUID[Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg]{off-guard} against the Strike. If the Strike hits, the target also takes a –1 circumstance penalty to attack rolls until the start of its next turn. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.huluznfZXYhTn9fy]</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Vanguard Interdictor Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "shock-entry",
+        "toggleable": true,
+        "label": "Moved at least 10 feet this turn"
+      },
+      {
+        "key": "EphemeralEffect",
+        "selectors": [
+          "strike-attack-roll"
+        ],
+        "uuid": "Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg",
+        "affects": "target",
+        "predicate": [
+          "shock-entry"
+        ]
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "shock-entry"
+  },
+  "effects": [],
+  "folder": "8BGoK4c8AIqq7TjQ",
+  "flags": {}
+}

@@ -1,0 +1,66 @@
+{
+  "_id": "KL01Aam9XF3YN1sR",
+  "_key": "!items!KL01Aam9XF3YN1sR",
+  "name": "Neural Uplink",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestryfeature",
+    "description": {
+      "value": "<p>You interface with technology by thought. You gain a +1 circumstance bonus to Computers checks to @UUID[Compendium.sf2e.actions.Item.RF8xNJ8QsMwogerB] and to @UUID[Compendium.sf2e.actions.Item.Yn4jLPVWVE1vtAaF], and you can Interact with a networked device within 30 feet as if you were touching it.</p>"
+    },
+    "level": {
+      "value": 0
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "computers",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "action:hack",
+              "action:access-infosphere"
+            ]
+          }
+        ],
+        "label": "Neural Uplink"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cyber-augmented"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "neural-uplink"
+  },
+  "effects": [],
+  "folder": "eFZl7cYB379fWhkR",
+  "flags": {}
+}

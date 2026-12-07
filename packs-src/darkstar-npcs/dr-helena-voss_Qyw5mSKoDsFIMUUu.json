@@ -1,0 +1,330 @@
+{
+  "_id": "Qyw5mSKoDsFIMUUu",
+  "_key": "!actors!Qyw5mSKoDsFIMUUu",
+  "name": "Dr. Helena Voss",
+  "type": "npc",
+  "folder": "kZD63PndicegG5ZD",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Sidearm",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 25
+        },
+        "damageRolls": {
+          "z2Q1cWegEuXwrkDC": {
+            "damage": "4d8+5",
+            "damageType": "piercing"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": {
+          "increment": 60,
+          "max": 600
+        },
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "tech",
+            "range-increment-60"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "sidearm",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "H6asWli0fiXw6vG0",
+      "_key": "!actors.items!Qyw5mSKoDsFIMUUu.H6asWli0fiXw6vG0",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Gatekeeper",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Voss can Delay or redirect any request to the President's office. Creatures that try to bypass her take a –4 circumstance penalty to Society and Diplomacy checks within the government until they gain her favour.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "gatekeeper",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "tmi3HxjLHKaAbNPo",
+      "_key": "!actors.items!Qyw5mSKoDsFIMUUu.tmi3HxjLHKaAbNPo",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Classified",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> A creature attempts to Recall Knowledge, Gather Information or Access Infosphere about Voss or a programme she protects.<hr />The creature must succeed at a @Check[will|dc:40] save or the check critically fails, returning a plausible falsehood."
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "classified",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "9uAk3fxvBxZco33S",
+      "_key": "!actors.items!Qyw5mSKoDsFIMUUu.9uAk3fxvBxZco33S",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Cold Assessment",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Voss Senses Motive with a +4 circumstance bonus; on a success she learns the target's current goal and one thing it fears losing.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "cold-assessment",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "TEVCUSZ883x9paBM",
+      "_key": "!actors.items!Qyw5mSKoDsFIMUUu.TEVCUSZ883x9paBM",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Solar Federation Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 34
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "solar-federation-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "4Sygbgh25Xh4EI8H",
+      "_key": "!actors.items!Qyw5mSKoDsFIMUUu.4Sygbgh25Xh4EI8H",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Dr. Helena Voss",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 1
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 7
+      },
+      "wis": {
+        "mod": 6
+      },
+      "cha": {
+        "mod": 7
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 36
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 230,
+        "temp": 0,
+        "value": 230
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Presidential Chief of Staff",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "huoxinghua",
+          "francite-orbite",
+          "deutech"
+        ]
+      },
+      "level": {
+        "value": 17
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Age 167 (biological 39). Controls what President Wu sees, hears and decides. Ruthlessly efficient; rumoured to have a military background and to be Admiral Chen's closest ally inside the civilian government.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 31,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 24
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 27
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 33
+      }
+    },
+    "skills": {
+      "deception": {
+        "base": 34,
+        "special": []
+      },
+      "diplomacy": {
+        "base": 34,
+        "special": []
+      },
+      "society": {
+        "base": 34,
+        "special": []
+      },
+      "intimidation": {
+        "base": 30,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

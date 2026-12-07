@@ -1,0 +1,48 @@
+{
+  "_id": "dDyLtROUYJaQFZ6U",
+  "_key": "!items!dDyLtROUYJaQFZ6U",
+  "name": "Station-Born Stellar Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Stellar Human",
+      "slug": "stellar-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.Fqo44sd1DnKYUZfR"
+    },
+    "description": {
+      "value": "<p>Your family worked the docks, the shuttles and the transfer rings. You become trained in Piloting and in Spacers Union Lore. If you would automatically become trained in Piloting from your background or class, you instead become trained in a skill of your choice.</p>"
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.piloting.rank",
+        "value": 1
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.spacers-union-lore.rank",
+        "value": 1
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "station-born-stellar-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

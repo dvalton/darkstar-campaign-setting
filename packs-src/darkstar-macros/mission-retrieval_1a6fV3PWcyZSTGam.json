@@ -1,0 +1,14 @@
+{
+  "_id": "1a6fV3PWcyZSTGam",
+  "_key": "!macros!1a6fV3PWcyZSTGam",
+  "name": "Mission Retrieval",
+  "type": "script",
+  "command": "game.modules.get('darkstar-campaign-setting')?.api?.retrieval();",
+  "img": "icons/containers/boxes/crate-reinforced-grey.webp",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "ownership": {
+    "default": 2
+  }
+}

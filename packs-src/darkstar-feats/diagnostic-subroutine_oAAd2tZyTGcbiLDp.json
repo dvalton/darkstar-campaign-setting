@@ -1,0 +1,69 @@
+{
+  "_id": "oAAd2tZyTGcbiLDp",
+  "_key": "!items!oAAd2tZyTGcbiLDp",
+  "name": "Diagnostic Subroutine",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>Your interface monitors your vitals and repairs. You gain a +1 circumstance bonus to Medicine checks to Treat Wounds on yourself and to Crafting checks to Repair your own gear.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "medicine",
+          "crafting"
+        ],
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "action:treat-wounds",
+              "action:repair"
+            ]
+          }
+        ],
+        "label": "Diagnostic Subroutine"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cyber-augmented"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "diagnostic-subroutine"
+  },
+  "effects": [],
+  "folder": "OXRI1DeGrOv1S7MB",
+  "flags": {}
+}

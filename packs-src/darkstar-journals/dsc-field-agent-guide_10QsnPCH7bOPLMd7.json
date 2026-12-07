@@ -1,0 +1,193 @@
+{
+  "_id": "10QsnPCH7bOPLMd7",
+  "_key": "!journal!10QsnPCH7bOPLMd7",
+  "name": "DSC Field Agent Guide",
+  "pages": [
+    {
+      "_id": "2SeuqEAdGaHrjM9u",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.2SeuqEAdGaHrjM9u",
+      "name": "Entry Fragment",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>Recovered from Orientation Buffer 03 / Authorized for Provisional Cell Use</em>\n<p>The first sign that your life has changed is not fear. It is admin. A door that opens because it should not know your name. A transit flag that turns green while everyone else waits. A blank message that means report now. Then, one day, you look up at a starfield you have seen all your life and realize it no longer means distance. It means attention.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "o6psny6vOuOdzIDS",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.o6psny6vOuOdzIDS",
+      "name": "The Darkstar Collective",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A covert interplanetary network built to identify, interpret and manage threats that exceed the response speed of ordinary institutions. It works with governments, militaries, science and private infrastructure when interests align, and through compartmented channels, cutouts, black budgets and deniable assets when they don't. It is organized around continuity, preparation and decisive action under incomplete information.</p>\n<ul><li>Humanity has entered a new strategic era.</li><li>The largest dangers ahead are real, but not fully understood.</li><li>Delay compounds risk faster than controlled error.</li></ul>\n<em>The Collective does not promise certainty. It promises preparation.</em>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "6NpBZXegI8mLJ5EC",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.6NpBZXegI8mLJ5EC",
+      "name": "What You Know",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Humanity has drawn the attention of at least one advanced non-human civilization.</li><li>That fact has already altered covert planning, secured infrastructure and long-range policy.</li><li>The DSC prepares for observation, coercion, infiltration, indirect conflict, technological asymmetry and controlled contact.</li><li>Senior personnel know more than newly cleared agents.</li><li>Information is released according to need, reliability and survivability.</li></ul>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "bw2MTiqrwc6a844Y",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.bw2MTiqrwc6a844Y",
+      "name": "Cells and Structure",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Small, compartmented teams with an objective, limits, support and reporting requirements — and the expectation to think without waiting for permission.</p>\n<strong>Assigned Mandate.</strong> Command defines the objective, restrictions and escalation conditions. <strong>Local Discretion.</strong> Once deployed, the cell makes real decisions. <strong>Debrief Accountability.</strong> Autonomy never cancels review. <strong>Relationship Capital.</strong> Cells gain latitude by being correct, discreet and survivable.\n<em>Inside the Collective, trust behaves like oxygen. You only notice it when the room runs short.</em>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "FlXIPS88e2z4DK9E",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.FlXIPS88e2z4DK9E",
+      "name": "Divisions",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>Operations:</strong> Tasking, deployment, extraction planning, tactical support.</p>\n<p><strong>Analysis:</strong> Telemetry, signal traffic, recovered drives, witness records, anomaly patterns.</p>\n<p><strong>Research:</strong> Restricted prototypes, anomalous materials, advanced sciences.</p>\n<p><strong>Logistics:</strong> People, gear, cover identities, caches, safehouses.</p>\n<p><strong>Continuity:</strong> Archives, protected personnel, survival infrastructure, long-horizon assets.</p>\n<p><strong>Internal Security:</strong> Leaks, infiltration, procedural breach, information drift.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "0uIviesVrcPw8mge",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.0uIviesVrcPw8mge",
+      "name": "Callsigns in Circulation",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>@UUID[Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.BqWriVqYIrJlhlpO]{Doc} — strategic briefer, Arecibo HQ</li><li>@UUID[Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.yhpCELkoRmbw8CF0]{Holt} — transport and extraction planner, Andromeda Station</li><li>@UUID[Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.hTRhOlVknOTSu3eI]{Vale} — signal and anomaly analyst, Lab Nine</li><li>@UUID[Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.0MEAOb2ZI5dwbQBo]{Orsik} — counselor and chaplain, Arecibo HQ</li><li>@UUID[Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.BPuxhtqvRceMPAOj]{Rook} — Internal Security officer, Arecibo HQ</li></ul>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "ti2EUQa4bsCPBVfk",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.ti2EUQa4bsCPBVfk",
+      "name": "Standard Field Support",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Encrypted communicators</li><li>Temporary credentials and identity overlays</li><li>Standard field medkits and trauma patches</li><li>Secure evidence containers</li><li>Sensor packages and breaching tools</li><li>Emergency extraction tags</li><li>Safehouse access tied to mission need</li><li>Requisition through handler approval</li></ul>",
+        "format": 1
+      },
+      "sort": 700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "H7pmCfCiXzKDwhMk",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.H7pmCfCiXzKDwhMk",
+      "name": "Redacted Field Files",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>MAC:</strong> Primary negotiation and command-facing asset; converts uncertain situations into an actionable plan.</p>\n<p><strong>DUCHESS:</strong> Mobility-forward field operative with strong transport and ranged-response value.</p>\n<p><strong>DOC:</strong> Stabilizing scientific and medical presence when people are frightened or need interpretation.</p>\n<p><strong>NOVA:</strong> Adaptable support operator who keeps the structure moving when lanes collapse.</p>\n<p><strong>GLITCH:</strong> Primary anomaly-linked technical specialist with nonstandard observations.</p>\n<p><strong>PATCH:</strong> Systems access, records work, quiet intrusion and procedural control.</p>",
+        "format": 1
+      },
+      "sort": 800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "eaRTK9ZF0hxbyRkS",
+      "_key": "!journal.pages!10QsnPCH7bOPLMd7.eaRTK9ZF0hxbyRkS",
+      "name": "Closing Note",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A DSC field agent is measured by whether they can carry partial truth without distorting it, protect the cell without abandoning the objective, and return with something the rest of the organization can still use.</p>",
+        "format": 1
+      },
+      "sort": 900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "88OJIZyapLbqMFy4",
+  "sort": 1,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

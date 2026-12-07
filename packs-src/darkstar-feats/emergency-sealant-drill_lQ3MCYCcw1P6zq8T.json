@@ -1,0 +1,58 @@
+{
+  "_id": "lQ3MCYCcw1P6zq8T",
+  "_key": "!items!lQ3MCYCcw1P6zq8T",
+  "name": "Emergency Sealant Drill",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p>You seal or stabilize a damaged door, panel, breach, hatch or console adjacent to you. Until the end of the encounter, that object gains a +2 circumstance bonus to AC and saving throws, and ongoing environmental harm from its current failure mode is paused unless the GM determines the damage is too large-scale.</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Null-Breach Specialist Dedication"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT10M"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "emergency-sealant-drill"
+  },
+  "effects": [],
+  "folder": "l8T8yLfB0pwvsfcn",
+  "flags": {}
+}

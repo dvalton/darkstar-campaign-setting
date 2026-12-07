@@ -1,0 +1,64 @@
+{
+  "_id": "uLbGMbugbq0B5gyn",
+  "_key": "!items!uLbGMbugbq0B5gyn",
+  "name": "Spacers Union Hand",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "dex",
+          "con"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You crewed haulers, shuttles and tugs as a card-carrying member of the Spacers Union. You've noticed military movements and unusual cargo that the government would prefer nobody saw.</p>\n<p>Choose two attribute boosts. One must be to <strong>Dexterity</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Piloting skill and the Spacers Union Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.EQ0LOA1TTAv82qsJ] skill feat.</p>"
+    },
+    "items": {
+      "OfHEa": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Quick Starter",
+        "uuid": "Compendium.sf2e.feats.Item.EQ0LOA1TTAv82qsJ"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Spacers Union Lore"
+      ],
+      "value": [
+        "piloting"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "spacers-union-hand"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

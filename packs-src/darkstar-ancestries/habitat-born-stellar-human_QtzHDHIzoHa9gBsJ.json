@@ -1,0 +1,59 @@
+{
+  "_id": "QtzHDHIzoHa9gBsJ",
+  "_key": "!items!QtzHDHIzoHa9gBsJ",
+  "name": "Habitat-Born Stellar Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Stellar Human",
+      "slug": "stellar-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.Fqo44sd1DnKYUZfR"
+    },
+    "description": {
+      "value": "<p>You grew up in a habitat where a pressure alarm is a matter of life and death, and your attention never fully rests. You gain a +1 circumstance bonus to initiative rolls and to Perception checks to notice hazards, malfunctions and environmental warnings.</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "initiative",
+        "type": "circumstance",
+        "value": 1,
+        "label": "Habitat-Born"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "perception",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "item:type:hazard",
+              "check:type:hazard",
+              "action:seek"
+            ]
+          }
+        ],
+        "label": "Habitat-Born (hazards)"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "habitat-born-stellar-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

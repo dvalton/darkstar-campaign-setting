@@ -1,0 +1,54 @@
+{
+  "_id": "HbOrz1lGXV6j94V4",
+  "_key": "!items!HbOrz1lGXV6j94V4",
+  "name": "Labor-Frame Enhanced Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Enhanced Human",
+      "slug": "enhanced-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.oruLmhubzErNuzfK"
+    },
+    "description": {
+      "value": "<p>You were engineered for heavy work in the Belt or the canyons of Mars. You gain 12 Hit Points from your ancestry instead of 10, and your maximum and encumbered Bulk limits increase by 1.</p>"
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "override",
+        "path": "system.attributes.ancestryhp",
+        "value": 12
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "inventory.bulk.encumberedAfterAddend",
+        "value": 1
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "inventory.bulk.maxAddend",
+        "value": 1
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "labor-frame-enhanced-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

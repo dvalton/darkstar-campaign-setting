@@ -1,0 +1,113 @@
+{
+  "_id": "o6wtRifbQufWPMTV",
+  "_key": "!journal!o6wtRifbQufWPMTV",
+  "name": "Major Curiosities",
+  "pages": [
+    {
+      "_id": "rmc7vuZ1Xwt9ZlX6",
+      "_key": "!journal.pages!o6wtRifbQufWPMTV.rmc7vuZ1Xwt9ZlX6",
+      "name": "The Missing Research Program",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A classified consciousness research programme ended suddenly in 2520: budgets stopped, researchers scattered, facilities repurposed. Rumours: full upload achieved; consciousness proven non-transferable; something went terribly wrong; the military took it over.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "GIv7m2FyZauuS5Rl",
+      "_key": "!journal.pages!o6wtRifbQufWPMTV.GIv7m2FyZauuS5Rl",
+      "name": "The Void Creatures",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Spacers' late-night stories of things in the void: barely corporeal, possibly sentient, easy to dismiss as hallucinations of long zero-g. The military denies investigating.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "QqJQQCZnpWHjRhXe",
+      "_key": "!journal.pages!o6wtRifbQufWPMTV.QqJQQCZnpWHjRhXe",
+      "name": "The Mars Silences",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Radio blackouts of 2–4 hours across Martian settlements, rising from 2 per year in 2523 to 12 in 2526. Officially random technical failures.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "gq0mK9SByATJL4XY",
+      "_key": "!journal.pages!o6wtRifbQufWPMTV.gq0mK9SByATJL4XY",
+      "name": "The Longevity Plateau",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Around 250–300 biological years, regeneration treatments stop working and ageing resumes.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "QHKrMaLvvBCOaU86",
+      "_key": "!journal.pages!o6wtRifbQufWPMTV.QHKrMaLvvBCOaU86",
+      "name": "The Consciousness Persistence Question",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Restored consciousnesses feel subtly different. Are you the same person after a backup and restore, or a copy? Is restoration death plus replacement?</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "OYoSzokrb2cJd9dm",
+  "sort": 7,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

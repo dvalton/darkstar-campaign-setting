@@ -1,0 +1,54 @@
+{
+  "_id": "Hkrk3WuAlqZ3qmXH",
+  "_key": "!items!Hkrk3WuAlqZ3qmXH",
+  "name": "Compartment Case",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Black File Courier Dedication"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "compartment-case"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

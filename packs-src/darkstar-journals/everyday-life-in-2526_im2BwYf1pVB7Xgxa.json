@@ -1,0 +1,233 @@
+{
+  "_id": "im2BwYf1pVB7Xgxa",
+  "_key": "!journal!im2BwYf1pVB7Xgxa",
+  "name": "Everyday Life in 2526",
+  "pages": [
+    {
+      "_id": "zFjeqPQSnO1tODQX",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.zFjeqPQSnO1tODQX",
+      "name": "Spacecraft & Gravity",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<strong>Thrust gravity:</strong> ships accelerate at 1 g for half the trip, flip 180° and decelerate; \"down\" is toward the engines. Engines off means zero-g (\"on the float\").\n<strong>Spin gravity:</strong> stations and O'Neill habitats rotate.\n<strong>In play:</strong> 3 g at launch and re-entry; high-g manoeuvres cause blackout or red-out; crews strap into crash couches and loose objects become projectiles. Use the scene Gravity selector and the High-G Burn hazard.",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "PNraXhggMu7WRY7L",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.PNraXhggMu7WRY7L",
+      "name": "Personal Gear & Daily Carry",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Neural interface (universal), wrist or subdermal comm device (Earth–Mars light-lag 3–22 minutes), void-fashion clothing with magnetic soles, pressure suits for EVA, and for spacers a survival kit: 30-minute rebreather, patch kit, tether, magnetic gloves and boots, emergency beacon. See the Darkstar Equipment compendium.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "YfuY9wD2eRSHD9Hm",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.YfuY9wD2eRSHD9Hm",
+      "name": "Food & Eating",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Synthesized food is free and nutritionally complete but tastes synthetic. Real food from Mars, Earth or hydroponics is a luxury. Spacer rations come in pouches and tubes; zero-g eating uses straws, crumbless bites, magnetic trays and foot loops.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "FBgRQWaeFlHcFbh6",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.FBgRQWaeFlHcFbh6",
+      "name": "Daily Routines & Hygiene",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Sleep under thrust feels like Earth; in zero-g, sleeping pods with restraints. Zero-g showers and toilets use suction; all water is recycled. Spacers exercise 2.5 hours a day to prevent bone and muscle loss.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "aPHGAIeCqODfpyt2",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.aPHGAIeCqODfpyt2",
+      "name": "Communications & Media",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Laser comm (tight-beam, secure) is primary; radio for broadcast and distress. Light-lag: Earth–Mars 3–22 minutes, Earth–Jupiter 35–52 minutes one way. The Net caches local data; remote queries lag. The government monitors traffic. Use the Light-Lag Calculator.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "WSUThKOHrZvJHzIw",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.WSUThKOHrZvJHzIw",
+      "name": "Economy & Shopping",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>UBI of ₡3,000/month covers housing, synthesized food, healthcare and local transport, not luxury, real food, travel or experiences. Synthesis kiosks print common goods; real-goods markets sell Martian food, Belt metals and artisan crafts; black markets sell illegal tech, stolen prototypes, unregulated genetic mods and combat drugs (mark these with the <em>Illegal</em> trait).</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "x44bYOycs6LiFpi8",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.x44bYOycs6LiFpi8",
+      "name": "Work & Professions",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>People work for meaning, status or luxury. High prestige: scientists, artists, journalists, advocates. High pay: Belt miners, deep-space explorers, security, void construction.</p>",
+        "format": 1
+      },
+      "sort": 700000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "k8fGXkj4Tp8je56s",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.k8fGXkj4Tp8je56s",
+      "name": "Culture & Social Life",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Spacer bars with low-g sections; Martian independence-themed venues; habitats shaped by identity. Relationships span centuries; spacers form crew families.</p>",
+        "format": 1
+      },
+      "sort": 800000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "9uN75gSlwIHd2vCk",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.9uN75gSlwIHd2vCk",
+      "name": "Health & Medicine",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Average lifespan 150 years; the longevity plateau at 250–300; bioprinted organs; memory backup for restoration after fatal injury. Space hazards: radiation, bone loss, isolation stress, decompression (see the Darkstar Hazards compendium).</p>",
+        "format": 1
+      },
+      "sort": 900000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "qkFEU59RhFbWH1mU",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.qkFEU59RhFbWH1mU",
+      "name": "Security & Emergencies",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Neural-interface access control and IACA-compliant surveillance. Decompression: bulkheads seal, pressure suits in lockers, evacuation to safe zones. Fire: CO₂ suppression in sealed sections. Medical bays on every ship and station.</p>",
+        "format": 1
+      },
+      "sort": 1000000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "pB702Al8Q2VPrjm5",
+      "_key": "!journal.pages!im2BwYf1pVB7Xgxa.pB702Al8Q2VPrjm5",
+      "name": "Timekeeping & Details",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Earth Standard Time coordinates the system; a Mars day is 24 h 37 m; ships keep 24-hour cycles. Everything is recycled. Pets are rare on ships. Void-fashion and real materials mark status.</p>",
+        "format": 1
+      },
+      "sort": 1100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "aXoLRhFN2dxMXF0Q",
+  "sort": 1,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

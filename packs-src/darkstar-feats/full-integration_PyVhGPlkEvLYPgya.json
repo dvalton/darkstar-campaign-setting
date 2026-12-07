@@ -1,0 +1,58 @@
+{
+  "_id": "PyVhGPlkEvLYPgya",
+  "_key": "!items!PyVhGPlkEvLYPgya",
+  "name": "Full Integration",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>The line between you and your systems is gone. You're permanently quickened while you're in a networked environment; you can use the extra action only to Interact with a device, Hack or Access Infosphere.</p>"
+    },
+    "level": {
+      "value": 17
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "networked-environment",
+        "toggleable": true,
+        "label": "In a networked environment",
+        "value": true
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cyber-augmented"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "full-integration"
+  },
+  "effects": [],
+  "folder": "OXRI1DeGrOv1S7MB",
+  "flags": {}
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "MVVqco2YfbpYyW0k",
+  "_key": "!items!MVVqco2YfbpYyW0k",
+  "name": "Narrative Collapse",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>Once per day, after using Correlate Evidence, the GM also tells you one exploitable weakness, fear or dependency of the subject. Your next check to Sense Motive, Recall Knowledge or Influence against the subject that day gains a +2 circumstance bonus.</p>"
+    },
+    "level": {
+      "value": 12
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Correlate Evidence"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT24H"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "narrative-collapse"
+  },
+  "effects": [],
+  "folder": "JdbBSFEQua2jkYFe",
+  "flags": {}
+}

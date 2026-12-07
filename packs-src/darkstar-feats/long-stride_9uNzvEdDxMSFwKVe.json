@@ -1,0 +1,50 @@
+{
+  "_id": "9uNzvEdDxMSFwKVe",
+  "_key": "!items!9uNzvEdDxMSFwKVe",
+  "name": "Long Stride",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You learned to move efficiently in any gravity. You ignore the –5-foot penalty from Low-Gravity Frame when you Stride or Step as your first action on your turn.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "martian"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "long-stride"
+  },
+  "effects": [],
+  "folder": "euDGH0iJP3AC8nmR",
+  "flags": {}
+}

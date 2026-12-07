@@ -1,0 +1,81 @@
+{
+  "_id": "Fe7lkAIIgbZorazF",
+  "_key": "!items!Fe7lkAIIgbZorazF",
+  "name": "Low-Gravity Frame",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestryfeature",
+    "description": {
+      "value": "<p>Your long-limbed body evolved for Mars. Your Speed is 30 feet, but you take a –5-foot penalty to all Speeds in standard (1 g) or high gravity. You gain a +1 circumstance bonus to Athletics checks to High Jump and Long Jump, and in low gravity you can Leap 5 feet farther.</p>"
+    },
+    "level": {
+      "value": 0
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "all-speeds",
+        "type": "untyped",
+        "value": -5,
+        "predicate": [
+          {
+            "or": [
+              "environment:gravity:standard",
+              "environment:gravity:high"
+            ]
+          }
+        ],
+        "label": "Low-Gravity Frame"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "athletics",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "action:high-jump",
+              "action:long-jump"
+            ]
+          }
+        ],
+        "label": "Low-Gravity Frame"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "martian"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "low-gravity-frame"
+  },
+  "effects": [],
+  "folder": "eFZl7cYB379fWhkR",
+  "flags": {}
+}

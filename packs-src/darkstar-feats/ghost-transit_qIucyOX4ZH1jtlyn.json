@@ -1,0 +1,71 @@
+{
+  "_id": "qIucyOX4ZH1jtlyn",
+  "_key": "!items!qIucyOX4ZH1jtlyn",
+  "name": "Ghost Transit",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>When you roll Stealth or Deception for initiative during a transport, escort, retrieval or hand-off mission, you gain a +1 circumstance bonus. If you act before all enemies in the first round, you can Stride or Step once as a free action, but only if the movement ends closer to cover, an exit or a designated transfer point.</p>"
+    },
+    "level": {
+      "value": 6
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Black File Courier Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "ghost-transit",
+        "toggleable": true,
+        "label": "Transport, escort, retrieval or hand-off mission (Stealth/Deception initiative)"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "initiative",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "ghost-transit"
+        ],
+        "label": "Ghost Transit"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "ghost-transit"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

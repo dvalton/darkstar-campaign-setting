@@ -1,0 +1,54 @@
+{
+  "_id": "kMgYXtUFIloB6MDa",
+  "_key": "!items!kMgYXtUFIloB6MDa",
+  "name": "Independence Network",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>You have friends in the Mars Independence Network. Once per day while on Mars or in a Martian community elsewhere, you can call on a contact for a safehouse for one night, a forged pass or a rumour; the GM determines what is available.</p>"
+    },
+    "level": {
+      "value": 5
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "martian"
+      ]
+    },
+    "frequency": {
+      "max": 1,
+      "per": "PT24H"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "independence-network"
+  },
+  "effects": [],
+  "folder": "euDGH0iJP3AC8nmR",
+  "flags": {}
+}

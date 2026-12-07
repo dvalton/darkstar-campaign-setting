@@ -1,0 +1,64 @@
+{
+  "_id": "kC67T7BdIYhwgJPS",
+  "_key": "!items!kC67T7BdIYhwgJPS",
+  "name": "Investigative Journalist",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "int",
+          "cha"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You belong to the Investigative Reporters Association, tracking budget anomalies and classified projects through the Net. Your clearance may have been revoked; your sources have not.</p>\n<p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Computers skill and the Journalism Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.6ijYGQdQHCdFaDmL] skill feat.</p>"
+    },
+    "items": {
+      "qwfC1": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Open-Source Research",
+        "uuid": "Compendium.sf2e.feats.Item.6ijYGQdQHCdFaDmL"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Journalism Lore"
+      ],
+      "value": [
+        "computers"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "investigative-journalist"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

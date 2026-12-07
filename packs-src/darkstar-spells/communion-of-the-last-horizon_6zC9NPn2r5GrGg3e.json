@@ -1,0 +1,62 @@
+{
+  "_id": "6zC9NPn2r5GrGg3e",
+  "_key": "!items!6zC9NPn2r5GrGg3e",
+  "name": "Communion of the Last Horizon",
+  "type": "spell",
+  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "system": {
+    "area": null,
+    "cost": {
+      "value": ""
+    },
+    "counteraction": false,
+    "damage": {},
+    "defense": null,
+    "description": {
+      "value": "<p>You extend your awareness toward nearby minds and the emotional residue of recent violence. You gain imprecise lifesense 30 feet and a +2 status bonus to @UUID[Compendium.sf2e.actions.Item.1xRFPTFtWtGJ9ELw] checks. The first time each round you successfully Sense Motive or @UUID[Compendium.sf2e.actions.Item.1OagaWtBpVXExToo] to identify a creature, you also learn whether its immediate intent is driven primarily by fear, duty, greed or desperation. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.oFZzICWKzU2M6zbG]</p>"
+    },
+    "duration": {
+      "sustained": true,
+      "value": "up to 1 minute"
+    },
+    "level": {
+      "value": 5
+    },
+    "range": {
+      "value": "self"
+    },
+    "requirements": "",
+    "rules": [],
+    "target": {
+      "value": ""
+    },
+    "time": {
+      "value": "3"
+    },
+    "traits": {
+      "rarity": "rare",
+      "traditions": [
+        "divine",
+        "occult"
+      ],
+      "value": [
+        "concentrate",
+        "manipulate",
+        "mystic"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "communion-of-the-last-horizon"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

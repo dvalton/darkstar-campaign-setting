@@ -1,0 +1,41 @@
+{
+  "_id": "D1bzFQ9sn4W9PpNu",
+  "_key": "!items!D1bzFQ9sn4W9PpNu",
+  "name": "Dataism",
+  "type": "deity",
+  "img": "systems/sf2e/icons/default-icons/deity.svg",
+  "system": {
+    "attribute": [],
+    "category": "philosophy",
+    "description": {
+      "value": "<p>Information and consciousness are sacred; the universe is fundamentally informational, consciousness is pattern, and pattern persists. Uploading is a spiritual act. Some 800 million people practice Dataism, shaped by Dr. Priya Mohan's work.</p>\n<strong>Edicts</strong> preserve knowledge, respect digital persons as persons, practise information fasting to regain clarity\n<strong>Anathema</strong> destroy irreplaceable information, deny the personhood of a digital consciousness, corrupt a record to deceive\n<strong>Note</strong> Philosophies grant no divine font or domains; they guide a character's edicts and anathema."
+    },
+    "domains": {
+      "alternate": [],
+      "primary": []
+    },
+    "font": [],
+    "sanctification": null,
+    "skill": [
+      "computers",
+      "occultism"
+    ],
+    "spells": {},
+    "traits": {},
+    "weapons": [],
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "dataism"
+  },
+  "effects": [],
+  "folder": "WZgL2tShm5ZePRHx",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "MPH4dZCx91gsm2x9",
+  "_key": "!items!MPH4dZCx91gsm2x9",
+  "name": "Correlate Evidence",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>After 10 minutes studying two or more clues, witness accounts or data fragments tied to the same subject, ask the GM one of the following questions. The GM answers truthfully, though the answer can be brief or incomplete.</p>\n<ul><li>Which of these is the deliberate lie?</li><li>What important connection are we overlooking?</li><li>What kind of event best explains all of this?</li></ul>"
+    },
+    "level": {
+      "value": 8
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Pattern Analyst Dedication"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "correlate-evidence"
+  },
+  "effects": [],
+  "folder": "JdbBSFEQua2jkYFe",
+  "flags": {}
+}

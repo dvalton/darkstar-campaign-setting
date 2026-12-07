@@ -1,0 +1,77 @@
+{
+  "_id": "Z1LoRNjBxElU3JUf",
+  "_key": "!actors!Z1LoRNjBxElU3JUf",
+  "name": "Sealed-Compartment Fire (16)",
+  "type": "hazard",
+  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "folder": null,
+  "flags": {},
+  "effects": [],
+  "items": [],
+  "prototypeToken": {
+    "name": "Sealed-Compartment Fire (16)",
+    "actorLink": false
+  },
+  "system": {
+    "attributes": {
+      "ac": {
+        "value": null
+      },
+      "emitsSound": "encounter",
+      "hardness": 0,
+      "hp": {
+        "details": "",
+        "max": 0,
+        "temp": 0,
+        "value": 0
+      },
+      "immunities": [],
+      "resistances": [],
+      "weaknesses": [],
+      "stealth": {
+        "details": "",
+        "value": 28
+      }
+    },
+    "details": {
+      "description": "<p>A fire in a sealed section. It burns fast and consumes oxygen; the CO₂ suppression system will smother it in 1d4 rounds unless it has failed.</p>",
+      "disable": "<p>@Check[computers|dc:36] to trigger the CO₂ suppression immediately, or @Check[athletics|dc:34] to seal and starve the compartment; evacuation ends exposure.</p>",
+      "isComplex": true,
+      "level": {
+        "value": 16
+      },
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      },
+      "reset": "",
+      "routine": "<p>(1 action) The fire deals @Damage[(8d6+16)[fire]] damage to each creature in the compartment (@Check[reflex|dc:36|basic] save). Creatures that breathe attempt a @Check[fortitude|dc:32] save against smoke or become sickened 1.</p>"
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0
+      },
+      "reflex": {
+        "value": 0
+      },
+      "will": {
+        "value": 0
+      }
+    },
+    "traits": {
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "environmental",
+        "fire"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

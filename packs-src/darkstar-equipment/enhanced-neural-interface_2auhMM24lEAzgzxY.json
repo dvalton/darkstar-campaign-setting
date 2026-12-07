@@ -1,0 +1,73 @@
+{
+  "_id": "2auhMM24lEAzgzxY",
+  "_key": "!items!2auhMM24lEAzgzxY",
+  "name": "Enhanced Neural Interface",
+  "type": "equipment",
+  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 0
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>A premium interface with micro-expression reading and empathy detection. You gain a +1 item bonus to Sense Motive checks against creatures you can see.</p>"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 4
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 600
+      }
+    },
+    "quantity": 1,
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "perception",
+        "type": "item",
+        "value": 1,
+        "predicate": [
+          "action:sense-motive"
+        ],
+        "label": "Enhanced Neural Interface"
+      }
+    ],
+    "size": "med",
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "enhanced-neural-interface"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

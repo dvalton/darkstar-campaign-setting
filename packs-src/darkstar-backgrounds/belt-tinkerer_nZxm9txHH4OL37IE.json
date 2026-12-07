@@ -1,0 +1,64 @@
+{
+  "_id": "nZxm9txHH4OL37IE",
+  "_key": "!items!nZxm9txHH4OL37IE",
+  "name": "Belt Tinkerer",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "int",
+          "con"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You grew up on a Belt outpost where every broken part was a resource. You keep equipment running through improvisation, salvage and stubbornness.</p>\n<p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Crafting skill and the Mining Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.yWXeUnosRKOKkPLU] skill feat.</p>"
+    },
+    "items": {
+      "loCX9": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Junk Cobbler",
+        "uuid": "Compendium.sf2e.feats.Item.yWXeUnosRKOKkPLU"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Mining Lore"
+      ],
+      "value": [
+        "crafting"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "belt-tinkerer"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

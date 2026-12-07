@@ -1,0 +1,88 @@
+{
+  "_id": "9BjyC5o8Vusm5dVn",
+  "_key": "!items!9BjyC5o8Vusm5dVn",
+  "name": "Void-Fashion Clothing",
+  "type": "equipment",
+  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 0.1
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>Zero-g and high-g functional clothing with integrated heating and cooling and magnetic soles. Mild and severe cold or heat are one step less extreme for you, and you gain a +1 item bonus to Fortitude and Reflex DCs against attempts to Shove or Trip you while standing on a metal deck.</p>"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 1
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 25
+      }
+    },
+    "quantity": 1,
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "metal-deck",
+        "toggleable": true,
+        "label": "Standing on a metal deck"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "fortitude-dc",
+          "reflex-dc"
+        ],
+        "type": "item",
+        "value": 1,
+        "predicate": [
+          "metal-deck",
+          {
+            "or": [
+              "action:shove",
+              "action:trip"
+            ]
+          }
+        ],
+        "label": "Void-Fashion Clothing"
+      }
+    ],
+    "size": "med",
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "void-fashion-clothing"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

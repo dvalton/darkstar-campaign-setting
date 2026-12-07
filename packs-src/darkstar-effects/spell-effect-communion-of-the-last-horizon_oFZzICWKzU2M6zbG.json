@@ -1,0 +1,63 @@
+{
+  "_id": "oFZzICWKzU2M6zbG",
+  "_key": "!items!oFZzICWKzU2M6zbG",
+  "name": "Spell Effect: Communion of the Last Horizon",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-spells.Item.6zC9NPn2r5GrGg3e]. Imprecise lifesense 30 feet and +2 status bonus to Sense Motive checks.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "minutes",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "Sense",
+        "selector": "lifesense",
+        "acuity": "imprecise",
+        "range": 30
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "perception",
+        "type": "status",
+        "value": 2,
+        "predicate": [
+          "action:sense-motive"
+        ],
+        "label": "Communion of the Last Horizon"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "spell-effect-communion-of-the-last-horizon"
+  },
+  "effects": [],
+  "folder": "qPeVA43ltfbpW4xh",
+  "flags": {}
+}

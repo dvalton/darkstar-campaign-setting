@@ -1,0 +1,67 @@
+{
+  "_id": "RSV7UFaEKexMaiH8",
+  "_key": "!items!RSV7UFaEKexMaiH8",
+  "name": "Martian Lore",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You know Mars, its domes and its politics. You become trained in Diplomacy and Society; if you would automatically become trained in one of them, you instead become trained in a skill of your choice. You also gain the @UUID[Compendium.sf2e.feats.Item.BocFD2KV0qgUC76x] general feat for Mars Lore.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.diplomacy.rank",
+        "value": 1
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.society.rank",
+        "value": 1
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.sf2e.feats.Item.BocFD2KV0qgUC76x"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "martian"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "martian-lore"
+  },
+  "effects": [],
+  "folder": "euDGH0iJP3AC8nmR",
+  "flags": {}
+}

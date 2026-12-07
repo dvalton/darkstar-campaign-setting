@@ -1,0 +1,61 @@
+{
+  "_id": "hciq6LosEEBq9YPO",
+  "_key": "!items!hciq6LosEEBq9YPO",
+  "name": "Flat Affect",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestryfeature",
+    "description": {
+      "value": "<p>Your emotions pass through a filter before they reach your face. You gain a +1 circumstance bonus to saving throws against emotion effects, and creatures take a –2 circumstance penalty to Sense Motive checks against you.</p>"
+    },
+    "level": {
+      "value": 0
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "item:trait:emotion"
+        ],
+        "label": "Flat Affect"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "cyber-augmented"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "flat-affect"
+  },
+  "effects": [],
+  "folder": "eFZl7cYB379fWhkR",
+  "flags": {}
+}

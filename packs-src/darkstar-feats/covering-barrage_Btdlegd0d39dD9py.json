@@ -1,0 +1,54 @@
+{
+  "_id": "Btdlegd0d39dD9py",
+  "_key": "!items!Btdlegd0d39dD9py",
+  "name": "Covering Barrage",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "class",
+    "description": {
+      "value": "<p><strong>Requirements</strong> You're wielding a weapon with the automatic trait or an Area Fire mode.</p><hr /><p>Make a ranged Strike with the weapon against one target in range. On a hit, you deal normal damage. Until the start of your next turn, choose one 10-foot-square area adjacent to the target; that area is difficult terrain for your enemies. This is a suppression effect.</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "wielding a weapon with automatic fire or an area-fire mode"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "soldier"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "covering-barrage"
+  },
+  "effects": [],
+  "folder": "cen4aQ4ivuX3ozYU",
+  "flags": {}
+}

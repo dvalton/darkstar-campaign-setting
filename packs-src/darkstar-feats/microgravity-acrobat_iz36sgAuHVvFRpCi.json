@@ -1,0 +1,61 @@
+{
+  "_id": "iz36sgAuHVvFRpCi",
+  "_key": "!items!iz36sgAuHVvFRpCi",
+  "name": "Microgravity Acrobat",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You move through free fall the way others walk. In zero gravity, you gain a +1 circumstance bonus to Acrobatics checks and to checks to Maneuver in Flight, and you can Push Off as part of a Stride.</p>"
+    },
+    "level": {
+      "value": 1
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "acrobatics",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "environment:gravity:zero"
+        ],
+        "label": "Microgravity Acrobat"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "stellar"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "microgravity-acrobat"
+  },
+  "effects": [],
+  "folder": "3F7gWouVy5zEjSYO",
+  "flags": {}
+}

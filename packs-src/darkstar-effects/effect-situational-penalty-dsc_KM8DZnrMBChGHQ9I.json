@@ -1,0 +1,82 @@
+{
+  "_id": "KM8DZnrMBChGHQ9I",
+  "_key": "!items!KM8DZnrMBChGHQ9I",
+  "name": "Effect: Situational Penalty (DSC)",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>A generic penalty for the GM to represent the DSC's condition: choose –1 or –2 and describe it in the effect name or in chat.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "unlimited",
+      "value": -1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "penalty",
+        "prompt": "Penalty",
+        "choices": [
+          {
+            "label": "–1 circumstance",
+            "value": -1
+          },
+          {
+            "label": "–2 circumstance",
+            "value": -2
+          }
+        ]
+      },
+      {
+        "key": "RollOption",
+        "option": "dsc-interaction",
+        "toggleable": true,
+        "label": "Interacting with DSC personnel",
+        "value": true
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "diplomacy",
+          "society"
+        ],
+        "type": "circumstance",
+        "value": "{item|flags.system.rulesSelections.penalty}",
+        "predicate": [
+          "dsc-interaction"
+        ],
+        "label": "DSC condition"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-situational-penalty-dsc"
+  },
+  "effects": [],
+  "folder": "9f8vhseuag9hlwaH",
+  "flags": {}
+}

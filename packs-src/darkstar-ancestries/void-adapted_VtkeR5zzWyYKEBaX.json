@@ -1,0 +1,71 @@
+{
+  "_id": "VtkeR5zzWyYKEBaX",
+  "_key": "!items!VtkeR5zzWyYKEBaX",
+  "name": "Void-Adapted",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestryfeature",
+    "description": {
+      "value": "<p>Your body expects free fall. In zero gravity you don't gain the clumsy and off-guard conditions that normally accompany @UUID[Compendium.sf2e.conditions.Item.z1ucw4CLwLqHoAp3]{untethered}, and when you @UUID[Compendium.sf2e.actions.Item.FF5KgZHj345s2moq] you can move up to your Speed instead of the normal distance.</p>\n<p>You were raised behind thin hulls. You gain a +1 circumstance bonus to saving throws against radiation, and cold resistance equal to half your level (minimum 1).</p>"
+    },
+    "level": {
+      "value": 0
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "item:trait:radiation"
+        ],
+        "label": "Void-Adapted"
+      },
+      {
+        "key": "Resistance",
+        "type": "cold",
+        "value": "max(1,floor(@actor.level/2))"
+      },
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "self:void-adapted"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "stellar"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "void-adapted"
+  },
+  "effects": [],
+  "folder": "eFZl7cYB379fWhkR",
+  "flags": {}
+}

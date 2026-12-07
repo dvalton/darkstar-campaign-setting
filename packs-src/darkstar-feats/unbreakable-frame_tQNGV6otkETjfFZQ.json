@@ -1,0 +1,66 @@
+{
+  "_id": "tQNGV6otkETjfFZQ",
+  "_key": "!items!tQNGV6otkETjfFZQ",
+  "name": "Unbreakable Frame",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You gain resistance to physical damage equal to half your level against the first Strike that hits you each round.</p>"
+    },
+    "level": {
+      "value": 13
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "Resistance",
+        "type": "physical",
+        "value": "floor(@actor.level/2)",
+        "predicate": [
+          "first-hit-this-round"
+        ]
+      },
+      {
+        "key": "RollOption",
+        "option": "first-hit-this-round",
+        "toggleable": true,
+        "label": "First Strike against you this round",
+        "value": true
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "enhanced"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "unbreakable-frame"
+  },
+  "effects": [],
+  "folder": "Hpp7tnPAG4u8NWbh",
+  "flags": {}
+}

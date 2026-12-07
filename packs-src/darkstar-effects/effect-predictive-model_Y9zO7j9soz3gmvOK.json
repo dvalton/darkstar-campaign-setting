@@ -1,0 +1,64 @@
+{
+  "_id": "Y9zO7j9soz3gmvOK",
+  "_key": "!items!Y9zO7j9soz3gmvOK",
+  "name": "Effect: Predictive Model",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.7pL8rBZFfIJclxLp]. You gain a +1 circumstance bonus to AC against the forecast target until the end of the analyst's next turn.</p>"
+    },
+    "duration": {
+      "expiry": "turn-end",
+      "sustained": false,
+      "unit": "rounds",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "ac",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "predictive-model-target"
+        ],
+        "label": "Predictive Model"
+      },
+      {
+        "key": "RollOption",
+        "option": "predictive-model-target",
+        "toggleable": true,
+        "label": "Attacked by the forecast target",
+        "value": true
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-predictive-model"
+  },
+  "effects": [],
+  "folder": "eFx6WJUKLHhW0FKg",
+  "flags": {}
+}

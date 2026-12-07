@@ -1,0 +1,62 @@
+{
+  "_id": "tujuykWZaCq8Ys8w",
+  "_key": "!items!tujuykWZaCq8Ys8w",
+  "name": "Divergence Window",
+  "type": "spell",
+  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "system": {
+    "area": null,
+    "cost": {
+      "value": ""
+    },
+    "counteraction": false,
+    "damage": {},
+    "defense": null,
+    "description": {
+      "value": "<p>You open a narrow corridor of favorable possibility. The first time each round a target would critically fail a check or saving throw, it gets a failure instead. In addition, once during the spell's duration, when a target fails a check or saving throw, it can attempt a DC 11 flat check; on a success, it gets a success instead. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.gc8YwOYjAHlscZr4]</p>"
+    },
+    "duration": {
+      "sustained": false,
+      "value": "1 minute"
+    },
+    "level": {
+      "value": 5
+    },
+    "range": {
+      "value": "30 feet"
+    },
+    "requirements": "",
+    "rules": [],
+    "target": {
+      "value": "you and up to 2 willing creatures"
+    },
+    "time": {
+      "value": "2"
+    },
+    "traits": {
+      "rarity": "rare",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "value": [
+        "concentrate",
+        "fortune",
+        "witchwarper"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "divergence-window"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

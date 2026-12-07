@@ -1,0 +1,54 @@
+{
+  "_id": "R2ijRiiGrS72kyyE",
+  "_key": "!items!R2ijRiiGrS72kyyE",
+  "name": "Baseline Deviation",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p>"
+    },
+    "level": {
+      "value": 4
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Pattern Analyst Dedication"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "baseline-deviation"
+  },
+  "effects": [],
+  "folder": "JdbBSFEQua2jkYFe",
+  "flags": {}
+}

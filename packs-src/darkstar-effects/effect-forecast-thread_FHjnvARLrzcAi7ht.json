@@ -1,0 +1,64 @@
+{
+  "_id": "FHjnvARLrzcAi7ht",
+  "_key": "!items!FHjnvARLrzcAi7ht",
+  "name": "Effect: Forecast Thread",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.DqABEbM7V5q70vun]. The first time you attempt a saving throw against the chosen enemy or hazard's effect before this ends, you gain a +1 status bonus to the save.</p>"
+    },
+    "duration": {
+      "expiry": "turn-end",
+      "sustained": false,
+      "unit": "rounds",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "forecast-thread-source",
+        "toggleable": true,
+        "label": "The save is against the forecast target",
+        "value": true
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "status",
+        "value": 1,
+        "predicate": [
+          "forecast-thread-source"
+        ],
+        "label": "Forecast Thread"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-forecast-thread"
+  },
+  "effects": [],
+  "folder": "eFx6WJUKLHhW0FKg",
+  "flags": {}
+}

@@ -1,0 +1,14 @@
+{
+  "_id": "wkGFHDvxKDGfyie1",
+  "_key": "!macros!wkGFHDvxKDGfyie1",
+  "name": "Ancestry Migration",
+  "type": "script",
+  "command": "game.modules.get('darkstar-campaign-setting')?.api?.migration();",
+  "img": "icons/magic/life/heart-cross-strong-flame-purple-orange.webp",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "ownership": {
+    "default": 2
+  }
+}

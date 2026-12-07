@@ -1,0 +1,73 @@
+{
+  "_id": "gsfPc6Zg9til30KO",
+  "_key": "!journal!gsfPc6Zg9til30KO",
+  "name": "Mission Retrieval",
+  "pages": [
+    {
+      "_id": "HuygK1JHEAgWfi8F",
+      "_key": "!journal.pages!gsfPc6Zg9til30KO.HuygK1JHEAgWfi8F",
+      "name": "Retrieval Budget",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Each mission grants the cell a Retrieval Budget in credits: stock, salvage, caches or black-site materiel the cell can keep without disrupting expected wealth. <strong>Per-PC budget</strong> = 10% of the level's lump-sum wealth; <strong>cell budget</strong> = per-PC budget × number of PCs. Levels 11–20 extend the guide's table with the same rule.</p>\n<table><thead><tr><th>Party level</th><th>Lump sum</th><th>Per PC</th><th>Cell (4 PCs)</th></tr></thead><tbody><tr><td>1</td><td>150</td><td>15</td><td>60</td></tr><tr><td>2</td><td>300</td><td>30</td><td>120</td></tr><tr><td>3</td><td>750</td><td>75</td><td>300</td></tr><tr><td>4</td><td>1,400</td><td>140</td><td>560</td></tr><tr><td>5</td><td>2,700</td><td>270</td><td>1,080</td></tr><tr><td>6</td><td>4,500</td><td>450</td><td>1,800</td></tr><tr><td>7</td><td>7,200</td><td>720</td><td>2,880</td></tr><tr><td>8</td><td>11,000</td><td>1,100</td><td>4,400</td></tr><tr><td>9</td><td>16,000</td><td>1,600</td><td>6,400</td></tr><tr><td>10</td><td>23,000</td><td>2,300</td><td>9,200</td></tr><tr><td>11</td><td>32,000</td><td>3,200</td><td>12,800</td></tr><tr><td>12</td><td>45,000</td><td>4,500</td><td>18,000</td></tr><tr><td>13</td><td>64,000</td><td>6,400</td><td>25,600</td></tr><tr><td>14</td><td>93,000</td><td>9,300</td><td>37,200</td></tr><tr><td>15</td><td>135,000</td><td>13,500</td><td>54,000</td></tr><tr><td>16</td><td>200,000</td><td>20,000</td><td>80,000</td></tr><tr><td>17</td><td>300,000</td><td>30,000</td><td>120,000</td></tr><tr><td>18</td><td>450,000</td><td>45,000</td><td>180,000</td></tr><tr><td>19</td><td>690,000</td><td>69,000</td><td>276,000</td></tr><tr><td>20</td><td>1,120,000</td><td>112,000</td><td>448,000</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "yGep0BqK2CU6yeO9",
+      "_key": "!journal.pages!gsfPc6Zg9til30KO.yGep0BqK2CU6yeO9",
+      "name": "Eligibility",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>The item is on the SF2e item list or another GM-approved source.</li><li>Common, unless the mission grants uncommon access.</li><li>Consumables up to the party's level.</li><li>Permanent items no higher than party level – 1.</li><li>It makes physical sense for the site.</li><li>The cell has enough budget left.</li></ul>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "GTpWu6AeMVII7XUi",
+      "_key": "!journal.pages!gsfPc6Zg9til30KO.GTpWu6AeMVII7XUi",
+      "name": "Soft Limits",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>No more than 1 permanent item per PC per mission.</li><li>No more than 2 items of the highest allowed level across the cell per mission.</li><li>Consumables at most half the budget, unless it's a resupply operation.</li><li>One item can be a <strong>mission-critical find</strong>: free, but turned in at debrief unless command releases it.</li></ul>\n<em>Finding equipment feels good. Escaping with it feels earned.</em>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "88OJIZyapLbqMFy4",
+  "sort": 2,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

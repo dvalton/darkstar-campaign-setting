@@ -1,0 +1,64 @@
+{
+  "_id": "jskho9J4S79bc4z1",
+  "_key": "!items!jskho9J4S79bc4z1",
+  "name": "Academy Consciousness Researcher",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "int",
+          "wis"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You studied at the Mind Academy of Earth: neural interfaces, backups and the nature of identity. The consciousness persistence question is not abstract to you.</p>\n<p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Wisdom</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Medicine skill and the Consciousness Technology Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.cP4Z99D13zYZICaC] skill feat.</p>"
+    },
+    "items": {
+      "6r6XQ": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Nanomedical Safeguards",
+        "uuid": "Compendium.sf2e.feats.Item.cP4Z99D13zYZICaC"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Consciousness Technology Lore"
+      ],
+      "value": [
+        "medicine"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "academy-consciousness-researcher"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

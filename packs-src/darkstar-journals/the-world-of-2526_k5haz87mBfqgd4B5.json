@@ -1,0 +1,133 @@
+{
+  "_id": "k5haz87mBfqgd4B5",
+  "_key": "!journal!k5haz87mBfqgd4B5",
+  "name": "The World of 2526",
+  "pages": [
+    {
+      "_id": "HzLIg9u2b0aZ6fZ0",
+      "_key": "!journal.pages!k5haz87mBfqgd4B5.HzLIg9u2b0aZ6fZ0",
+      "name": "Welcome to 2526",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<em>This is a story about darkness.</em>\n<p>Humanity spans the Solar System. Twenty-six billion people live across multiple worlds and habitats. Disease is conquered, human life is extended, and civilization is a marvel of technology.</p>\n<h2>Population and Settlement</h2>\n<p><strong>Earth:</strong> About 6 billion. Restored after centuries of damage; the cultural and historical centre, home of most Solar Federation administration.</p>\n<p><strong>Mars:</strong> About 3 billion. Four centuries of terraformation produced breathable air, oceans and vast farmland. Young, ambitious and increasingly assertive about autonomy.</p>\n<p><strong>O'Neill Habitats:</strong> 25 major rotating cylinders, 10–30 km long, housing about 12 billion people, each with its own culture and governance.</p>\n<p><strong>The Moon:</strong> About 1.2 billion in underground cities: mining, research and low-gravity manufacturing.</p>\n<p><strong>The Asteroid Belt:</strong> About 1.8 billion across thousands of settlements: humanity's economic engine.</p>\n<p><strong>Jupiter and Saturn:</strong> About 2 billion: research stations, exploration bases and zero-g manufacturing in Saturn's rings.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "awxy9yFvDHc2yQ38",
+      "_key": "!journal.pages!k5haz87mBfqgd4B5.awxy9yFvDHc2yQ38",
+      "name": "Technology",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>Fusion Energy:</strong> Practical since the 2040s; energy is abundant and essentially unlimited.</p>\n<p><strong>Longevity Medicine:</strong> Average lifespan 150 years; biological age can be reversed.</p>\n<p><strong>Consciousness Technology:</strong> Memories can be recorded and backed up and recent backups restored after fatal injury. Not true upload: you can't move your whole mind into a machine and remain yourself.</p>\n<p><strong>Neural Interfaces:</strong> Standard. Database access, silent communication and direct system control by thought.</p>\n<p><strong>Matter Synthesis:</strong> Common goods are synthesized on demand; rare materials and historical items stay scarce.</p>\n<p><strong>Bioprinting:</strong> Organs and limbs are printed for transplant; death from injury or disease is rare.</p>\n<p><strong>Spacecraft:</strong> Earth to Mars takes 2–4 weeks; the outer system takes months.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "eWp6KSBijD4McYYw",
+      "_key": "!journal.pages!k5haz87mBfqgd4B5.eWp6KSBijD4McYYw",
+      "name": "Economics and Society",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>Universal Basic Income:</strong> About ₡3,000 per month covers food, housing, basic healthcare and transport.</p>\n<p><strong>Work is Optional:</strong> People work for meaning, status or luxury. Dangerous work is highly paid.</p>\n<p><strong>Status:</strong> Comes from attention and influence rather than wealth. Experience is the luxury commodity.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "mPcQ4asnd0bbvyXI",
+      "_key": "!journal.pages!k5haz87mBfqgd4B5.mPcQ4asnd0bbvyXI",
+      "name": "Government",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The Solar Federation was established in 2340: a President elected by Solar-wide vote and a Parliament representing settlements. Settlements keep local autonomy. In recent decades the government has centralized, military presence in civilian areas has grown, and budgets have shifted toward classified projects — officially for generation ships and long-term expansion.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "kZS36ZTBjmAWMif6",
+      "_key": "!journal.pages!k5haz87mBfqgd4B5.kZS36ZTBjmAWMif6",
+      "name": "Religion and Philosophy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Islam (~30%), Christianity (~28%), Hinduism (~15%), Buddhism (~7%), secular or unaffiliated (~12%). New movements include Cosmism (1.3 billion), Dataism (800 million) and Void Mysticism (300 million); see the Philosophies compendium. Religious views on expansion, enhancement and consciousness technology are active, unresolved debates.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "rKuC1PT8I6gfNySU",
+      "_key": "!journal.pages!k5haz87mBfqgd4B5.rKuC1PT8I6gfNySU",
+      "name": "Recent Developments",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Over the past twenty years the Interstellar Expansion Initiative has built generation ships for nearby stars. The first, the <em>Odyssey</em>, is nearing completion and will carry about 10,000 people on a sixty-year voyage to Alpha Centauri. Over fifty more are under construction, and budgets, military training and education have reorganized around the programme.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "OYoSzokrb2cJd9dm",
+  "sort": 1,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

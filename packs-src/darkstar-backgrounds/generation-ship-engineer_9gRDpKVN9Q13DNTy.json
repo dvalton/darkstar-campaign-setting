@@ -1,0 +1,64 @@
+{
+  "_id": "9gRDpKVN9Q13DNTy",
+  "_key": "!items!9gRDpKVN9Q13DNTy",
+  "name": "Generation Ship Engineer",
+  "type": "background",
+  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "system": {
+    "boosts": {
+      "0": {
+        "value": [
+          "int",
+          "str"
+        ]
+      },
+      "1": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "description": {
+      "value": "<p>You helped build the Odyssey or one of the fifty ships that follow it. Some design specifications never matched the stated purpose, and you noticed.</p>\n<p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Strength</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Crafting skill and the Expansion Initiative Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.pQOZBfwofLcFdZwx] skill feat.</p>"
+    },
+    "items": {
+      "9q24B": {
+        "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+        "level": 1,
+        "name": "Repair Expert",
+        "uuid": "Compendium.sf2e.feats.Item.pQOZBfwofLcFdZwx"
+      }
+    },
+    "trainedSkills": {
+      "lore": [
+        "Expansion Initiative Lore"
+      ],
+      "value": [
+        "crafting"
+      ]
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "rules": [],
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "generation-ship-engineer"
+  },
+  "effects": [],
+  "folder": "glkfBLVCtHxqYQtj",
+  "flags": {}
+}

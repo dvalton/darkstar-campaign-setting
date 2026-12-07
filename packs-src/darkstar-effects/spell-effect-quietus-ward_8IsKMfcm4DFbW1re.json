@@ -1,0 +1,92 @@
+{
+  "_id": "8IsKMfcm4DFbW1re",
+  "_key": "!items!8IsKMfcm4DFbW1re",
+  "name": "Spell Effect: Quietus Ward",
+  "type": "effect",
+  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-spells.Item.jSSMAGBNJlep1stf]. Resistance to mental damage, a +1 status bonus to saving throws against emotion, fear and mental effects, and a success on one such save becomes a critical success.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "minutes",
+      "value": 1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "Resistance",
+        "type": "mental",
+        "value": "ternary(gte(@item.level,6),10,5)"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "status",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "item:trait:emotion",
+              "item:trait:fear",
+              "item:trait:mental"
+            ]
+          }
+        ],
+        "label": "Quietus Ward"
+      },
+      {
+        "key": "RollOption",
+        "option": "quietus-upgrade",
+        "toggleable": true,
+        "label": "Quietus Ward success upgrade unused",
+        "value": true
+      },
+      {
+        "key": "AdjustDegreeOfSuccess",
+        "selector": "saving-throw",
+        "adjustment": {
+          "success": "one-degree-better"
+        },
+        "predicate": [
+          "quietus-upgrade",
+          {
+            "or": [
+              "item:trait:emotion",
+              "item:trait:fear",
+              "item:trait:mental"
+            ]
+          }
+        ]
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "spell-effect-quietus-ward"
+  },
+  "effects": [],
+  "folder": "qPeVA43ltfbpW4xh",
+  "flags": {}
+}

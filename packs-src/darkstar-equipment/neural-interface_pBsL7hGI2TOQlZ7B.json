@@ -1,0 +1,62 @@
+{
+  "_id": "pBsL7hGI2TOQlZ7B",
+  "_key": "!items!pBsL7hGI2TOQlZ7B",
+  "name": "Neural Interface",
+  "type": "equipment",
+  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 0
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>A brain-computer implant that almost every adult in 2526 carries. It lets you access databases, communicate silently and control compatible systems by thought. It counts as a comm unit for Access Infosphere and messaging, with light-lag at interplanetary distances.</p>\n<p>Mechanically it works like a @UUID[Compendium.sf2e.equipment.Item.fClhrG92Zi4k14Hq]{comm unit} that can't be dropped or disarmed.</p>"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 0
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 0
+      }
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "neural-interface"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

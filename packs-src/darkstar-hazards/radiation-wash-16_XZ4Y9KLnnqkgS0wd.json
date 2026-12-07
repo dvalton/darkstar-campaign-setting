@@ -1,0 +1,77 @@
+{
+  "_id": "XZ4Y9KLnnqkgS0wd",
+  "_key": "!actors!XZ4Y9KLnnqkgS0wd",
+  "name": "Radiation Wash (16)",
+  "type": "hazard",
+  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "folder": null,
+  "flags": {},
+  "effects": [],
+  "items": [],
+  "prototypeToken": {
+    "name": "Radiation Wash (16)",
+    "actorLink": false
+  },
+  "system": {
+    "attributes": {
+      "ac": {
+        "value": null
+      },
+      "emitsSound": "encounter",
+      "hardness": 0,
+      "hp": {
+        "details": "",
+        "max": 0,
+        "temp": 0,
+        "value": 0
+      },
+      "immunities": [],
+      "resistances": [],
+      "weaknesses": [],
+      "stealth": {
+        "details": "",
+        "value": 28
+      }
+    },
+    "details": {
+      "description": "<p>A solar storm or a shielding failure floods an area with ionizing radiation.</p>",
+      "disable": "<p>Reach shielding (a storm shelter, reactor shadow or deep hull section); @Check[crafting|dc:36] to restore shielding (three successes).</p>",
+      "isComplex": true,
+      "level": {
+        "value": 16
+      },
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      },
+      "reset": "",
+      "routine": "<p>(1 action) Each creature in the area attempts a @Check[fortitude|dc:36] save against radiation. On a failure it becomes drained 1 (drained 2 on a critical failure); the drained value can't exceed 4 from this hazard.</p>"
+    },
+    "saves": {
+      "fortitude": {
+        "value": 0
+      },
+      "reflex": {
+        "value": 0
+      },
+      "will": {
+        "value": 0
+      }
+    },
+    "traits": {
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "environmental",
+        "radiation"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "MYzR5ViJw8uTLGfw",
+  "_key": "!items!MYzR5ViJw8uTLGfw",
+  "name": "Hull Sense",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You feel the life of a ship through its decks. While you're in contact with the floor, walls or hull of a vessel or station, you gain imprecise tremorsense with a range of 30 feet.</p>"
+    },
+    "level": {
+      "value": 9
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "hull-sense",
+        "toggleable": true,
+        "label": "Touching a hull, deck or bulkhead",
+        "value": true
+      },
+      {
+        "key": "Sense",
+        "selector": "tremorsense",
+        "acuity": "imprecise",
+        "range": 30,
+        "predicate": [
+          "hull-sense"
+        ]
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "stellar"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "hull-sense"
+  },
+  "effects": [],
+  "folder": "3F7gWouVy5zEjSYO",
+  "flags": {}
+}

@@ -1,0 +1,377 @@
+{
+  "_id": "6hQAPxyikSEMBne3",
+  "_key": "!actors!6hQAPxyikSEMBne3",
+  "name": "Colonel James Hwang",
+  "type": "npc",
+  "folder": "kZD63PndicegG5ZD",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Suppressed Carbine",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 31
+        },
+        "damageRolls": {
+          "XHzsMcxYtr4j6Yui": {
+            "damage": "4d8+15",
+            "damageType": "piercing"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": {
+          "increment": 90,
+          "max": 900
+        },
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "tech",
+            "range-increment-90"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "suppressed-carbine",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "HbTOkLQZ0DJGDDPB",
+      "_key": "!actors.items!6hQAPxyikSEMBne3.HbTOkLQZ0DJGDDPB",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Combat Knife",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 32
+        },
+        "damageRolls": {
+          "Nzy0wMNbHLtfmojw": {
+            "damage": "4d10+11",
+            "damageType": "slashing"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": null,
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "agile",
+            "finesse"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "combat-knife",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "xeznabifQITEiPYX",
+      "_key": "!actors.items!6hQAPxyikSEMBne3.xeznabifQITEiPYX",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Black Site",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>While Hwang is on ground he has prepared, enemies are off-guard to him during the first round of combat, and he can't be detected by automated sensors.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "black-site",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "6j0ti0J3g3sWNrxn",
+      "_key": "!actors.items!6hQAPxyikSEMBne3.6j0ti0J3g3sWNrxn",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Silent Kill",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Hwang Strikes an off-guard creature twice; both Strikes count as one attack for his multiple attack penalty. If both hit, the target must succeed at a @Check[fortitude|dc:40] save or be unable to speak or call for help for 1 round.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "silent-kill",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "l3eZ3zfCgv8Tqv29",
+      "_key": "!actors.items!6hQAPxyikSEMBne3.l3eZ3zfCgv8Tqv29",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Exfiltrate",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> Hwang is reduced below half his Hit Points.<hr />He Strides twice; this movement doesn't trigger reactions. Once per encounter."
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "exfiltrate",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "0nbCQcnWmqpEqJP1",
+      "_key": "!actors.items!6hQAPxyikSEMBne3.0nbCQcnWmqpEqJP1",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Military Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 34
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "military-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "8A5Dqjzg36oFoR5d",
+      "_key": "!actors.items!6hQAPxyikSEMBne3.8A5Dqjzg36oFoR5d",
+      "sort": 500000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Colonel James Hwang",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 5
+      },
+      "dex": {
+        "mod": 6
+      },
+      "con": {
+        "mod": 5
+      },
+      "int": {
+        "mod": 5
+      },
+      "wis": {
+        "mod": 5
+      },
+      "cha": {
+        "mod": 4
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 40
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 295,
+        "temp": 0,
+        "value": 295
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Commander of a programme that doesn't exist",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "hanguk-void"
+        ]
+      },
+      "level": {
+        "value": 17
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Age 91 (biological 54). Runs a covert military installation and recruits elite soldiers for an unknown purpose. Officially denied; rumoured to report directly to Admiral Chen.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 31,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 30
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 27
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 33
+      }
+    },
+    "skills": {
+      "stealth": {
+        "base": 34,
+        "special": []
+      },
+      "intimidation": {
+        "base": 30,
+        "special": []
+      },
+      "athletics": {
+        "base": 30,
+        "special": []
+      },
+      "computers": {
+        "base": 30,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

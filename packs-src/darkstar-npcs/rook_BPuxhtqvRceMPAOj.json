@@ -1,0 +1,334 @@
+{
+  "_id": "BPuxhtqvRceMPAOj",
+  "_key": "!actors!BPuxhtqvRceMPAOj",
+  "name": "Rook",
+  "type": "npc",
+  "folder": "LIWq6YZDOH3wwKp7",
+  "flags": {},
+  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "effects": [],
+  "items": [
+    {
+      "name": "Sidearm",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 26
+        },
+        "damageRolls": {
+          "WBv8MXUOmsfB3rjt": {
+            "damage": "4d8+13",
+            "damageType": "piercing"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": {
+          "increment": 60,
+          "max": 600
+        },
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "tech",
+            "agile",
+            "range-increment-60"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "sidearm",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "7PAbpOPE7p1ZWKig",
+      "_key": "!actors.items!BPuxhtqvRceMPAOj.7PAbpOPE7p1ZWKig",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Debrief",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>When Rook debriefs a creature, it must attempt a Deception or Diplomacy check against Rook's Perception DC (42). On a failure, Rook notes an inconsistency; on a critical failure, he learns the creature is concealing something specific.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "debrief",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "WLKXkfVflQAfv8It",
+      "_key": "!actors.items!BPuxhtqvRceMPAOj.WLKXkfVflQAfv8It",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Total Recall",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Rook never forgets a face, a voice or a statement. He can't be fooled twice by the same lie, disguise or cover identity.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "total-recall",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "ni4OdGI14e1KyLEU",
+      "_key": "!actors.items!BPuxhtqvRceMPAOj.ni4OdGI14e1KyLEU",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Inconvenient Timing",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> A creature Rook can see attempts to Lie, Hide or Conceal an Object.<hr />The creature takes a –2 circumstance penalty to the check. Once per round."
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "inconvenient-timing",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "K6bD4CSc2S1SEt6H",
+      "_key": "!actors.items!BPuxhtqvRceMPAOj.K6bD4CSc2S1SEt6H",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Dsc Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 33
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "dsc-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "8O0fR1w5j9pTMV3C",
+      "_key": "!actors.items!BPuxhtqvRceMPAOj.8O0fR1w5j9pTMV3C",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Rook",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 2
+      },
+      "dex": {
+        "mod": 4
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 6
+      },
+      "wis": {
+        "mod": 7
+      },
+      "cha": {
+        "mod": 3
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 37
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 275,
+        "temp": 0,
+        "value": 275
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "DSC Internal Security officer",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun",
+          "deutech",
+          "rus-kas"
+        ]
+      },
+      "level": {
+        "value": 16
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Internal Security officer known for discretion, detail retention and inconvenient timing. Every debrief with Rook goes into the file.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 32,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 25
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 28
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 28
+      }
+    },
+    "skills": {
+      "society": {
+        "base": 33,
+        "special": []
+      },
+      "deception": {
+        "base": 29,
+        "special": []
+      },
+      "intimidation": {
+        "base": 29,
+        "special": []
+      },
+      "computers": {
+        "base": 29,
+        "special": []
+      },
+      "stealth": {
+        "base": 29,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "8X962dW08PEGiznT",
+  "_key": "!items!8X962dW08PEGiznT",
+  "name": "Arcology Baseline Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Baseline Human",
+      "slug": "baseline-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.lfzOkGtCR4fmceym"
+    },
+    "description": {
+      "value": "<p>You grew up in a dense arcology, a megaplex or a crowded station deck. You ignore difficult terrain and lesser cover caused by crowds. You become trained in a Lore skill for one specific settlement of your choice (for example, New Shanghai Lore or Geneva Arcology Lore).</p>"
+    },
+    "rules": [],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Starfinder Player Core"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "arcology-baseline-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

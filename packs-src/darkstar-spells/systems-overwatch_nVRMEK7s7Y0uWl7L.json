@@ -1,0 +1,65 @@
+{
+  "_id": "nVRMEK7s7Y0uWl7L",
+  "_key": "!items!nVRMEK7s7Y0uWl7L",
+  "name": "Systems Overwatch",
+  "type": "spell",
+  "img": "systems/sf2e/icons/default-icons/spell.svg",
+  "system": {
+    "area": {
+      "type": "burst",
+      "value": 20
+    },
+    "cost": {
+      "value": ""
+    },
+    "counteraction": false,
+    "damage": {},
+    "defense": null,
+    "description": {
+      "value": "<p>You flood the area with predictive telemetry. For the duration, you know the location of active electronics, powered weapons, open comm channels, drones and security nodes in the area, though not necessarily their exact function. Allies in the area gain a +1 status bonus to checks to @UUID[Compendium.sf2e.actions.Item.cYdz2grcOcRt4jk6], @UUID[Compendium.sf2e.actions.Item.1OagaWtBpVXExToo] about technology, or @UUID[Compendium.sf2e.actions.Item.BlAOM2X92SI6HMtJ] hidden technological threats. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.T3hBWy8SpQ0EGgxa]</p>"
+    },
+    "duration": {
+      "sustained": false,
+      "value": "1 minute"
+    },
+    "level": {
+      "value": 4
+    },
+    "range": {
+      "value": "60 feet"
+    },
+    "requirements": "",
+    "rules": [],
+    "target": {
+      "value": ""
+    },
+    "time": {
+      "value": "2"
+    },
+    "traits": {
+      "rarity": "rare",
+      "traditions": [
+        "arcane"
+      ],
+      "value": [
+        "concentrate",
+        "detection",
+        "manipulate",
+        "technomancer"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "systems-overwatch"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

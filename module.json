@@ -1,0 +1,240 @@
+{
+  "id": "darkstar-campaign-setting",
+  "title": "Darkstar Campaign Setting",
+  "description": "Turns a Starfinder Second Edition world into the Darkstar setting of 2526: human ancestries, the 28 languages of 2526, DSC archetypes, class feats, spells and gear, backgrounds, NPCs, space hazards, scene gravity, a light-lag calculator, mission retrieval and setting journals.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "dvalton"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "sf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.7.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "darkstar-solar-line",
+        "type": "module"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/darkstar.css"
+  ],
+  "packs": [
+    {
+      "name": "darkstar-ancestries",
+      "label": "Darkstar Ancestries",
+      "type": "Item",
+      "system": "sf2e",
+      "path": "packs/darkstar-ancestries",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-feats",
+      "label": "Darkstar Feats",
+      "type": "Item",
+      "system": "sf2e",
+      "path": "packs/darkstar-feats",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-spells",
+      "label": "Darkstar Spells",
+      "type": "Item",
+      "system": "sf2e",
+      "path": "packs/darkstar-spells",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-equipment",
+      "label": "Darkstar Equipment",
+      "type": "Item",
+      "system": "sf2e",
+      "path": "packs/darkstar-equipment",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-effects",
+      "label": "Darkstar Effects",
+      "type": "Item",
+      "system": "sf2e",
+      "path": "packs/darkstar-effects",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-backgrounds",
+      "label": "Darkstar Backgrounds",
+      "type": "Item",
+      "system": "sf2e",
+      "path": "packs/darkstar-backgrounds",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-philosophies",
+      "label": "Darkstar Philosophies",
+      "type": "Item",
+      "system": "sf2e",
+      "path": "packs/darkstar-philosophies",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-npcs",
+      "label": "Darkstar NPCs",
+      "type": "Actor",
+      "system": "sf2e",
+      "path": "packs/darkstar-npcs",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-hazards",
+      "label": "Darkstar Hazards",
+      "type": "Actor",
+      "system": "sf2e",
+      "path": "packs/darkstar-hazards",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-journals",
+      "label": "Darkstar Journals",
+      "type": "JournalEntry",
+      "system": "sf2e",
+      "path": "packs/darkstar-journals",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "darkstar-macros",
+      "label": "Darkstar Macros",
+      "type": "Macro",
+      "system": "sf2e",
+      "path": "packs/darkstar-macros",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Darkstar",
+      "sorting": "m",
+      "color": "#1b1430",
+      "packs": [
+        "darkstar-ancestries",
+        "darkstar-feats",
+        "darkstar-spells",
+        "darkstar-equipment",
+        "darkstar-effects",
+        "darkstar-backgrounds",
+        "darkstar-philosophies",
+        "darkstar-npcs",
+        "darkstar-hazards",
+        "darkstar-journals",
+        "darkstar-macros"
+      ]
+    }
+  ],
+  "flags": {
+    "darkstar-campaign-setting": {
+      "pf2e-homebrew": {
+        "languages": {
+          "kesuun": "Kesuun",
+          "huoxinghua": "Huǒxīnghuà",
+          "jamaa-lugha": "Jama'a Lugha",
+          "ummah-rim": "Ummah'Rim",
+          "beltere": "Belteré",
+          "orbitali": "Orbitali",
+          "hindiri": "Hindiri",
+          "nusantara-lingua": "Nusantara Lingua",
+          "turkaz": "Turkaz",
+          "lusofonia-nova": "Lusofonia Nova",
+          "rus-kas": "Rus'Kas",
+          "maghrebiyya": "Maghrebiyya",
+          "swahili-plus": "Swahili+",
+          "nihongo-sora": "Nihongo-Sora",
+          "hausa-net": "Hausa'Net",
+          "francite-orbite": "Francité Orbite",
+          "tagluma": "TagLuma",
+          "voidkesh": "Voidkesh",
+          "kulshaan": "Kulshaan",
+          "sabihaat": "Sabihaat",
+          "lingua-swadesh": "Lingua Swadesh",
+          "ulnaari-len": "Ulnaari Len",
+          "deutech": "DeuTech",
+          "hanguk-void": "Hanguk'Void",
+          "polarny-jezyk": "Polarny Język",
+          "viet-luu": "Viet Luu",
+          "helenikos-neo": "Helénikos Neo",
+          "finnvoid": "FinnVoid"
+        },
+        "creatureTraits": {
+          "stellar": "Stellar",
+          "enhanced": "Enhanced",
+          "cyber-augmented": "Cyber-Augmented",
+          "martian": "Martian"
+        },
+        "featTraits": {
+          "stellar": "Stellar",
+          "enhanced": "Enhanced",
+          "cyber-augmented": "Cyber-Augmented",
+          "martian": "Martian"
+        },
+        "equipmentTraits": {
+          "illegal": {
+            "label": "Illegal",
+            "description": "Black-market goods: illegal technology, stolen prototypes, unregulated genetic mods or combat drugs. Possession is a crime in most jurisdictions of the Solar Federation."
+          }
+        }
+      }
+    }
+  },
+  "url": "https://github.com/dvalton/darkstar-campaign-setting",
+  "bugs": "https://github.com/dvalton/darkstar-campaign-setting/issues",
+  "readme": "https://github.com/dvalton/darkstar-campaign-setting/blob/main/README.md",
+  "license": "LICENSE",
+  "manifest": "https://github.com/dvalton/darkstar-campaign-setting/releases/latest/download/module.json",
+  "download": "https://github.com/dvalton/darkstar-campaign-setting/releases/download/v1.0.0/darkstar-campaign-setting.zip"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "darkstar-campaign-setting",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 content/build.py && node tools/compile-packs.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.0.0",
+    "jsdom": "^24.1.3"
+  }
+}

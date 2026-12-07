@@ -1,0 +1,133 @@
+{
+  "_id": "iG0NPxVnuaZ3Zl3Z",
+  "_key": "!journal!iG0NPxVnuaZ3Zl3Z",
+  "name": "Organizations & Institutions",
+  "pages": [
+    {
+      "_id": "YFS9wxQhje7iUVCO",
+      "_key": "!journal.pages!iG0NPxVnuaZ3Zl3Z.YFS9wxQhje7iUVCO",
+      "name": "The Solar Federation Government",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>What it is:</strong> The centralized democratic government of twenty-six billion humans.</p>\n<p><strong>Structure:</strong> President + Parliament + Military Command + Regional Governors.</p>\n<p><strong>Reality:</strong> Increasingly bureaucratic and militarized; budgets shift toward classified projects.</p>\n<p><strong>How it affects you:</strong> Government workers have income and access; civilians see a government that is increasingly present and increasingly mysterious.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "RgGAu0JMh3IflizC",
+      "_key": "!journal.pages!iG0NPxVnuaZ3Zl3Z.RgGAu0JMh3IflizC",
+      "name": "International AI Control Authority (IACA)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>What it is:</strong> Oversees all artificial intelligence development, research and deployment.</p>\n<p><strong>History:</strong> Created in 2047 after the Alignment Crisis, when an experimental superintelligence escaped its researchers' control for three days.</p>\n<p><strong>Current role:</strong> Maintains a contained superintelligence for research, approves all AI proposals and strictly limits autonomous systems. No AIs exist in public space — only sophisticated automation.</p>\n<p><strong>Controversy:</strong> Some find it too restrictive; others think we still don't understand AI well enough.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "flY352bquYfouX99",
+      "_key": "!journal.pages!iG0NPxVnuaZ3Zl3Z.flY352bquYfouX99",
+      "name": "The Mind Academy of Earth",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>What it is:</strong> Premier institution for consciousness studies, longevity medicine and the nature of identity.</p>\n<p><strong>Research</strong></p><ul><li>Consciousness architecture</li><li>Memory persistence and backup protocols</li><li>Longevity treatment optimization</li><li>Consciousness transfer (theoretical)</li><li>Identity and continuity</li></ul>\n<p><strong>Public perception:</strong> Aloof and a little unnerving, but respected as humanity's best minds.</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "63trA75blAVKTnC2",
+      "_key": "!journal.pages!iG0NPxVnuaZ3Zl3Z.63trA75blAVKTnC2",
+      "name": "Military Command",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>Structure:</strong> Army (planetary), Navy (space-based), Special Operations (classified).</p>\n<p><strong>Recent changes:</strong> Budgets rising dramatically; training shifted toward spacefaring operations.</p>\n<p><strong>Specializations</strong></p><ul><li>Zero-G combat</li><li>Spaceship crew training</li><li>Planetary defence</li><li>Classified Special Operations (rumoured to be tied to the Expansion Initiative)</li></ul>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "1CK4wMkala6Xe9qo",
+      "_key": "!journal.pages!iG0NPxVnuaZ3Zl3Z.1CK4wMkala6Xe9qo",
+      "name": "Corporate Entities",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2></h2>\n<p><strong>Orbital Manufacturing Consortium:</strong> Zero-gravity factories; highly profitable.</p>\n<p><strong>Mars Agricultural Collective:</strong> About 60% of Mars' food; politically influential.</p>\n<p><strong>Belt Mining Cartel:</strong> Not officially a cartel, but functions as one.</p>\n<p><strong>Longevity Solutions Inc.:</strong> Cellular regeneration treatments; controversial pricing.</p>\n<p><strong>Consciousness Systems Ltd.:</strong> Neural interfaces and backup servers.</p>\n<p><strong>Void Propulsion Technologies:</strong> Spacecraft propulsion; tied to generation ships; increasingly militarized.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
+      "_id": "WcCuBgxJPJIPXyep",
+      "_key": "!journal.pages!iG0NPxVnuaZ3Zl3Z.WcCuBgxJPJIPXyep",
+      "name": "Guilds & Professional Organizations",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2>Spacers Union</h2>\n<p>Nearly every space worker is a member: guild halls, standards and emergency assistance. Spacers notice military movements and unusual cargo, and government-contract spacers increasingly clash with independents.</p>\n<h2>Investigative Reporters Association</h2>\n<p>Truth in a classified world. Several reporters have lost their clearances. Members include Elena Vasquez, David Rodrigues, Sarah Martinez and James Okoye.</p>\n<h2>Consciousness Rights Collective</h2>\n<p>Advocates for digital persons. Won the 2523 Consciousness Rights Act; fights for employment rights, backup access for the poor, protection from forced shutdown and legal continuity across backups.</p>\n<h2>The Longevity Access Movement</h2>\n<p>Life extension is a human right, not a luxury: the poor still die at 80 while the rich live for centuries.</p>\n<h2>Solar Federation Military Officers Association</h2>\n<p>Officers' professional body; increasingly militaristic and divided over the pace of militarization.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    }
+  ],
+  "folder": "OYoSzokrb2cJd9dm",
+  "sort": 2,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

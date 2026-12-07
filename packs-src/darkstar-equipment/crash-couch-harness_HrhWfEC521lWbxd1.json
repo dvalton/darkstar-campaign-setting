@@ -1,0 +1,62 @@
+{
+  "_id": "HrhWfEC521lWbxd1",
+  "_key": "!items!HrhWfEC521lWbxd1",
+  "name": "Crash Couch Harness",
+  "type": "equipment",
+  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "system": {
+    "baseItem": null,
+    "bulk": {
+      "value": 1
+    },
+    "containerId": null,
+    "description": {
+      "value": "<p>A portable harness that clips into any standard acceleration couch. While strapped in, you gain the @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.LtCZEpTB2TYVVwQX] benefits against High-G Burns.</p>"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "level": {
+      "value": 2
+    },
+    "material": {
+      "grade": null,
+      "type": null
+    },
+    "price": {
+      "value": {
+        "sp": 40
+      }
+    },
+    "quantity": 1,
+    "rules": [],
+    "size": "med",
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "tech"
+      ]
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "crash-couch-harness"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {}
+}

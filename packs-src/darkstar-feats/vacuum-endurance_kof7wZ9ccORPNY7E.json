@@ -1,0 +1,66 @@
+{
+  "_id": "kof7wZ9ccORPNY7E",
+  "_key": "!items!kof7wZ9ccORPNY7E",
+  "name": "Vacuum Endurance",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestry",
+    "description": {
+      "value": "<p>You trained to survive a breach. You can hold your breath for up to 10 minutes, and when exposed to vacuum without environmental protection, you can act normally for 1 round per level before suffering its effects. You gain a +2 circumstance bonus to saving throws against decompression.</p>"
+    },
+    "level": {
+      "value": 9
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "circumstance",
+        "value": 2,
+        "predicate": [
+          {
+            "or": [
+              "item:slug:decompression",
+              "item:tag:decompression"
+            ]
+          }
+        ],
+        "label": "Vacuum Endurance"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "stellar"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "vacuum-endurance"
+  },
+  "effects": [],
+  "folder": "3F7gWouVy5zEjSYO",
+  "flags": {}
+}

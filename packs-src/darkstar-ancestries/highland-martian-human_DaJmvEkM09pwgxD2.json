@@ -1,0 +1,57 @@
+{
+  "_id": "DaJmvEkM09pwgxD2",
+  "_key": "!items!DaJmvEkM09pwgxD2",
+  "name": "Highland Martian Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Martian Human",
+      "slug": "martian-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.JKNQRf4dRmbZqDWe"
+    },
+    "description": {
+      "value": "<p>You were raised on Tharsis or near the Spire, under a thin sky and an immense horizon. You gain low-light vision and a +1 circumstance bonus to Perception checks to Seek creatures or objects more than 30 feet away.</p>"
+    },
+    "rules": [
+      {
+        "key": "Sense",
+        "selector": "low-light-vision"
+      },
+      {
+        "key": "RollOption",
+        "option": "highland-far-seek",
+        "toggleable": true,
+        "label": "Seeking something more than 30 feet away"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "perception",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "action:seek",
+          "highland-far-seek"
+        ],
+        "label": "Highland"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "highland-martian-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}

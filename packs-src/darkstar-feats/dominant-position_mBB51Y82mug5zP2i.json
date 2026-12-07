@@ -1,0 +1,69 @@
+{
+  "_id": "mBB51Y82mug5zP2i",
+  "_key": "!items!mBB51Y82mug5zP2i",
+  "name": "Dominant Position",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>While you're adjacent to at least one enemy and at least one ally is behind you relative to that enemy, you gain resistance equal to half your level against physical damage from that enemy's first successful Strike each round.</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Vanguard Interdictor Dedication"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "dominant-position",
+        "toggleable": true,
+        "label": "Adjacent enemy with an ally behind you"
+      },
+      {
+        "key": "Resistance",
+        "type": "physical",
+        "value": "floor(@actor.level/2)",
+        "predicate": [
+          "dominant-position"
+        ]
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "dominant-position"
+  },
+  "effects": [],
+  "folder": "8BGoK4c8AIqq7TjQ",
+  "flags": {}
+}

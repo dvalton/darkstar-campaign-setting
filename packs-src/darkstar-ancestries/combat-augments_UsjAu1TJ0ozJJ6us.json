@@ -1,0 +1,85 @@
+{
+  "_id": "UsjAu1TJ0ozJJ6us",
+  "_key": "!items!UsjAu1TJ0ozJJ6us",
+  "name": "Combat Augments",
+  "type": "feat",
+  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "ancestryfeature",
+    "description": {
+      "value": "<p>Subdermal plating and reinforced bones turn your body into a weapon. You gain an implant strike unarmed attack that deals 1d6 bludgeoning damage; it's in the brawling group and has the shove and unarmed traits.</p>\n<p>Your augments resist breakdown: you gain a +1 circumstance bonus to saving throws against effects that would make you fatigued or enfeebled.</p>"
+    },
+    "level": {
+      "value": 0
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "rules": [
+      {
+        "key": "Strike",
+        "category": "unarmed",
+        "damage": {
+          "base": {
+            "damageType": "bludgeoning",
+            "dice": 1,
+            "die": "d6"
+          }
+        },
+        "group": "brawling",
+        "label": "Implant Strike",
+        "slug": "implant-strike",
+        "traits": [
+          "shove",
+          "unarmed"
+        ],
+        "img": "icons/skills/melee/unarmed-punch-fist.webp"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": "saving-throw",
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          {
+            "or": [
+              "inflicts:fatigued",
+              "inflicts:enfeebled"
+            ]
+          }
+        ],
+        "label": "Combat Augments"
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "enhanced"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "combat-augments"
+  },
+  "effects": [],
+  "folder": "eFZl7cYB379fWhkR",
+  "flags": {}
+}

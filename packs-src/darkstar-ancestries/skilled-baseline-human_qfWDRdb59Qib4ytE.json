@@ -1,0 +1,50 @@
+{
+  "_id": "qfWDRdb59Qib4ytE",
+  "_key": "!items!qfWDRdb59Qib4ytE",
+  "name": "Skilled Baseline Human",
+  "type": "heritage",
+  "img": "systems/sf2e/icons/default-icons/heritage.svg",
+  "system": {
+    "ancestry": {
+      "name": "Baseline Human",
+      "slug": "baseline-human",
+      "uuid": "Compendium.darkstar-campaign-setting.darkstar-ancestries.Item.lfzOkGtCR4fmceym"
+    },
+    "description": {
+      "value": "<p>Your ingenuity lets you train in a wide variety of skills. You become trained in one skill of your choice. At 5th level, you become an expert in the chosen skill.</p>"
+    },
+    "rules": [
+      {
+        "choices": {
+          "config": "skills"
+        },
+        "flag": "skill",
+        "key": "ChoiceSet",
+        "prompt": "PF2E.SpecificRule.Prompt.Skill"
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.{item|flags.system.rulesSelections.skill}.rank",
+        "value": "ternary(gte(@actor.level,5),2,1)"
+      }
+    ],
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Starfinder Player Core"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "skilled-baseline-human"
+  },
+  "effects": [],
+  "folder": "jC9kbjnbkhRceRV0",
+  "flags": {}
+}
