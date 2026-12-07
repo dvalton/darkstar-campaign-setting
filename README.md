@@ -46,3 +46,9 @@ The DSC Field Agent Guide used some Starfinder First Edition terms; they were co
 ## License
 
 Code MIT. Game mechanics under the ORC License (see `LICENSE`). The Darkstar setting is Reserved Material.
+
+## Pathbuilder / Starbuilder
+
+`pathbuilder/darkstar-pathbuilder-pack.json` is a Pathbuilder custom pack with the Darkstar character options: the four new human ancestries and their heritages, all ancestry feats, the DSC archetypes and class feats, the DSC spells and weapons, and the twelve backgrounds. Import it in Pathbuilder (Starbuilder) under *Menu → Custom Packs → Import*. Regenerate it with `python3 tools/build_pathbuilder.py`.
+
+Pathbuilder can't hold Darkstar's languages, scene gravity, conditional bonuses or toggles; those stay in the descriptions. Baseline humans use Starbuilder's own Human.

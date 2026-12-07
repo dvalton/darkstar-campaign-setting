@@ -1,0 +1,1463 @@
+{
+ "customPackID": "99fc37a7-7c16-58b2-9768-335751cc139b",
+ "customPackName": "Darkstar Campaign Setting",
+ "listCustomAncestries": [
+  {
+   "name": "Stellar Human",
+   "id": "5880faf8-57d0-5f60-a8eb-c93978164092",
+   "traits": "Stellar Human, Human, Humanoid",
+   "abilityBoosts": [
+    2,
+    4
+   ],
+   "abilityFlaws": [
+    0
+   ],
+   "description": "<em>Born in an O'Neill cylinder or a station ring, many stellar humans have never stood under a planet's sky. Generations in spin gravity and free fall produced lighter bones, sharper senses and an instinct for moving where there is no up.</em><p>The Player's Guide built stellar humans on the shirren because both are born to space, live in tight communal habitats and survive through acute awareness of their surroundings. This ancestry keeps those reasons and makes them human.</p><strong>Attributes</strong> Constitution, Wisdom, one free boost; flaw in Strength. <strong>Hit Points</strong> 8. <strong>Speed</strong> 25 feet. <strong>Languages</strong> Kesuun and one more common language of 2526 (typically Orbitali, Jama'a Lugha or Belteré).<strong>Character concepts</strong> habitat worker, spacer, pilot, zero-g engineer, someone who finds planets oppressive.",
+   "languages": "Kesuun (common), plus one common language of 2526 and more equal to your Intelligence modifier",
+   "special": "<p><strong>Void-Adapted</strong><br><p>Your body expects free fall. In zero gravity you don't gain the clumsy and off-guard conditions that normally accompany untethered, and when you Push Off you can move up to your Speed instead of the normal distance.</p><p>You were raised behind thin hulls. You gain a +1 circumstance bonus to saving throws against radiation, and cold resistance equal to half your level (minimum 1).</p></p>",
+   "hp": 8,
+   "speed": 25,
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Cold",
+     "effectType": 12,
+     "bonusType": 1
+    }
+   ]
+  },
+  {
+   "name": "Enhanced Human",
+   "id": "69fc1cc1-b8fc-5da3-9223-3b901d0234ed",
+   "traits": "Enhanced Human, Human, Humanoid",
+   "abilityBoosts": [
+    0,
+    2
+   ],
+   "abilityFlaws": [
+    4
+   ],
+   "description": "<em>Genetic packages and implants built bodies for war, for heavy labour and for places that kill the unmodified. Many enhanced humans were made for a purpose before they were old enough to choose it.</em><p>The Player's Guide built enhanced humans on the vesk for their strength, their durability, a natural weapon and their military conditioning. Here the natural weapon is an implant and the ferocity is training.</p><strong>Attributes</strong> Strength, Constitution, one free boost; flaw in Wisdom. <strong>Hit Points</strong> 10. <strong>Speed</strong> 25 feet. <strong>Languages</strong> Kesuun and one more common language of 2526.<strong>Character concepts</strong> military professional, security specialist, worker in a lethal environment, someone examining their own origin.",
+   "languages": "Kesuun (common), plus one common language of 2526 and more equal to your Intelligence modifier",
+   "special": "<p><strong>Combat Augments</strong><br><p>Subdermal plating and reinforced bones turn your body into a weapon. You gain an implant strike unarmed attack that deals 1d6 bludgeoning damage; it's in the brawling group and has the shove and unarmed traits.</p><p>Your augments resist breakdown: you gain a +1 circumstance bonus to saving throws against effects that would make you fatigued or enfeebled.</p></p>",
+   "hp": 10,
+   "speed": 25,
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "name": "Cyber-Augmented Human",
+   "id": "ced003b1-cda4-5732-9b1a-dc4922b9f614",
+   "traits": "Cyber-Augmented Human, Human, Humanoid",
+   "abilityBoosts": [
+    3,
+    1
+   ],
+   "abilityFlaws": [
+    5
+   ],
+   "description": "<em>After an injury, an illness or a choice, much of your body was rebuilt in alloy and code. Your neural interface is not an accessory: it is the way you think.</em><p>The Player's Guide built cyber-augmented humans on the android because both are reconstructed bodies with direct digital connection, a talent for technology and emotions processed through systems. This ancestry keeps those reasons and stays human.</p><strong>Attributes</strong> Intelligence, Dexterity, one free boost; flaw in Charisma. <strong>Hit Points</strong> 8. <strong>Speed</strong> 25 feet. <strong>Low-light vision</strong>. <strong>Languages</strong> Kesuun and one more common language of 2526.<strong>Character concepts</strong> systems specialist, hacker, someone rebuilt after an accident, deep-cover operative.",
+   "languages": "Kesuun (common), plus one common language of 2526 and more equal to your Intelligence modifier",
+   "special": "<p><strong>Low-Light Vision</strong><br>You can see in dim light as though it were bright light.</p><p><strong>Neural Uplink</strong><br><p>You interface with technology by thought. You gain a +1 circumstance bonus to Computers checks to Hack and to Access Infosphere, and you can Interact with a networked device within 30 feet as if you were touching it.</p></p><p><strong>Augmented Body</strong><br><p>Your rebuilt body is resistant to biological threats. You gain a +1 circumstance bonus to saving throws against diseases and poisons.</p></p><p><strong>Flat Affect</strong><br><p>Your emotions pass through a filter before they reach your face. You gain a +1 circumstance bonus to saving throws against emotion effects, and creatures take a –2 circumstance penalty to Sense Motive checks against you.</p></p>",
+   "hp": 8,
+   "speed": 25,
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "name": "Martian Human",
+   "id": "f4354338-6989-583d-be14-109a0ae16107",
+   "traits": "Martian Human, Human, Humanoid",
+   "abilityBoosts": [
+    5,
+    3
+   ],
+   "abilityFlaws": [
+    2
+   ],
+   "description": "<em>Born under Mars' 0.38 g, Martians grow tall and lean, and they carry the pride of a world that turned a dead desert into oceans. Increasingly, they ask why Earth still governs them.</em><p>The Player's Guide built Martian humans on the lashunta because both are tall, culturally proud and scholarly, and their bodies reflect the world that shaped them. Here, that world is low gravity.</p><strong>Attributes</strong> Charisma, Intelligence, one free boost; flaw in Constitution. <strong>Hit Points</strong> 8. <strong>Speed</strong> 30 feet (25 feet in standard or high gravity). <strong>Languages</strong> Kesuun and one more common language of 2526 (typically Huǒxīnghuà or Ummah'Rim).<strong>Character concepts</strong> Martian settler, independence advocate, terraformation specialist, someone bridging Martian and Solar identity.",
+   "languages": "Kesuun (common), plus one common language of 2526 and more equal to your Intelligence modifier",
+   "special": "<p><strong>Low-Gravity Frame</strong><br><p>Your long-limbed body evolved for Mars. Your Speed is 30 feet, but you take a –5-foot penalty to all Speeds in standard (1 g) or high gravity. You gain a +1 circumstance bonus to Athletics checks to High Jump and Long Jump, and in low gravity you can Leap 5 feet farther.</p></p>",
+   "hp": 8,
+   "speed": 30,
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  }
+ ],
+ "listCustomHeritages": [
+  {
+   "id": "00646c23-52c7-5eb7-bb1a-67797c43cfd8",
+   "name": "Habitat-Born Stellar Human",
+   "textDescription": "<p>You grew up in a habitat where a pressure alarm is a matter of life and death, and your attention never fully rests. You gain a +1 circumstance bonus to initiative rolls and to Perception checks to notice hazards, malfunctions and environmental warnings.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "effectType": 20,
+     "bonusType": 2,
+     "bonusAmount": 1
+    }
+   ]
+  },
+  {
+   "id": "5c909150-f869-5c4c-8905-9e806f58c99c",
+   "name": "Station-Born Stellar Human",
+   "textDescription": "<p>Your family worked the docks, the shuttles and the transfer rings. You become trained in Piloting and in Spacers Union Lore. If you would automatically become trained in Piloting from your background or class, you instead become trained in a skill of your choice.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Piloting",
+     "effectType": 11,
+     "bonusAmount": 2
+    }
+   ]
+  },
+  {
+   "id": "74c436dc-7ffb-5172-bee0-0a69be474686",
+   "name": "Void-Touched Stellar Human",
+   "textDescription": "<p>You were born on a remote station or a long-haul vessel, far from any star's comfort. You gain low-light vision, and the cold resistance from Void-Adapted increases to your level.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Cold",
+     "effectType": 12,
+     "bonusType": 1
+    }
+   ]
+  },
+  {
+   "id": "f29993e0-9bb9-53e1-a74f-0f79ed30b578",
+   "name": "Military-Grade Enhanced Human",
+   "textDescription": "<p>Your augments came from a defence programme. Your implant strike deals 1d8 damage instead of 1d6 and gains the deadly d8 trait; you can choose slashing or bludgeoning damage each time you Strike with it.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "535a0f98-07a1-5ca7-a7d0-30772ab0bf88",
+   "name": "Labor-Frame Enhanced Human",
+   "textDescription": "<p>You were engineered for heavy work in the Belt or the canyons of Mars. You gain 12 Hit Points from your ancestry instead of 10, and your maximum and encumbered Bulk limits increase by 1.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "effectType": 5,
+     "bonusAmount": 2,
+     "int0": 0
+    }
+   ]
+  },
+  {
+   "id": "ff35706c-5050-57ec-a932-e86a0e5f2730",
+   "name": "Weapon-Mount Enhanced Human",
+   "textDescription": "<p>One of your forearms houses a hardpoint. During your daily preparations, you can mount one one-handed weapon of 1 Bulk or less on it. While mounted, the weapon can't be disarmed, you can draw or stow it as a free action, and it doesn't occupy your hand when stowed.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "a6bcfd95-8a7f-5ee3-8eab-f8a271ef71db",
+   "name": "Reconstructed Cyber-Augmented Human",
+   "textDescription": "<p>Most of your body was replaced after catastrophic trauma. You gain 10 Hit Points from your ancestry instead of 8 and the Diehard feat.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "effectType": 5,
+     "bonusAmount": 2,
+     "int0": 0
+    },
+    {
+     "effectType": 14,
+     "string0": "GENERAL_Diehard",
+     "reference": "bb104752-0936-591c-aa28-d05e8845c0f2"
+    }
+   ]
+  },
+  {
+   "id": "c1237e65-66a6-5355-9c04-e403b9f8233c",
+   "name": "Deep-Interface Cyber-Augmented Human",
+   "textDescription": "<p>Your interface runs deep into your cortex. You become trained in Computers (or a skill of your choice if you already were). At 5th level, you become an expert in Computers.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Computers",
+     "effectType": 11,
+     "bonusAmount": 2
+    }
+   ]
+  },
+  {
+   "id": "dcd858a5-570b-5fd4-8374-687916f8a3c1",
+   "name": "Firewalled Cyber-Augmented Human",
+   "textDescription": "<p>Hardened partitions protect your mind. You gain mental resistance equal to half your level (minimum 1), and a +1 circumstance bonus to saving throws against effects with the linguistic or mental trait that would control your actions.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Mental",
+     "effectType": 12,
+     "bonusType": 1
+    }
+   ]
+  },
+  {
+   "id": "366d80dc-0fa0-5314-8028-ccd171ed0a0d",
+   "name": "Dome-Born Martian Human",
+   "textDescription": "<p>You grew up in a pressurized dome where politics happens in the corridors. You become trained in Society and gain the Group Impression skill feat.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Society",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "effectType": 14,
+     "string0": "GENERAL_Group Impression",
+     "reference": "08ec66d4-9ab1-51c9-8b69-606db6991331"
+    }
+   ]
+  },
+  {
+   "id": "2ed2de8c-4674-522f-a83a-d46c6e102577",
+   "name": "Canyon-Born Martian Human",
+   "textDescription": "<p>You come from the mining towns of Valles Marineris, where bodies are built by work. You gain 10 Hit Points from your ancestry instead of 8, and a +1 circumstance bonus to Athletics checks to Force Open, Shove or Trip.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "effectType": 5,
+     "bonusAmount": 2,
+     "int0": 0
+    }
+   ]
+  },
+  {
+   "id": "2fd2f86f-a5e6-5c9e-988b-0345f2c68cb5",
+   "name": "Highland Martian Human",
+   "textDescription": "<p>You were raised on Tharsis or near the Spire, under a thin sky and an immense horizon. You gain low-light vision and a +1 circumstance bonus to Perception checks to Seek creatures or objects more than 30 feet away.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  }
+ ],
+ "listCustomFeats": [
+  {
+   "id": "22e1d758-93cc-5926-a889-31ba198ce125",
+   "name": "Stellar Lore",
+   "level": 1,
+   "textDescription": "<p>You know the habitats, the docks and the unwritten rules of life in space. You become trained in Acrobatics and Piloting; if you would automatically become trained in one of them, you instead become trained in a skill of your choice. You also gain the Additional Lore general feat for Spacer Lore.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Acrobatics",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "proficiencyName": "Piloting",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "effectType": 14,
+     "string0": "GENERAL_Additional Lore",
+     "reference": "5ba202c4-767b-5be2-a6f0-d6ef8705811b"
+    }
+   ]
+  },
+  {
+   "id": "fb398201-24e4-56ba-bd27-0a1f33c062bd",
+   "name": "Microgravity Acrobat",
+   "level": 1,
+   "textDescription": "<p>You move through free fall the way others walk. In zero gravity, you gain a +1 circumstance bonus to Acrobatics checks and to checks to Maneuver in Flight, and you can Push Off as part of a Stride.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "33d26792-2c91-5c22-a8b8-da9199119073",
+   "name": "Crew Bond",
+   "level": 1,
+   "textDescription": "<p>Habitat life taught you that nobody survives alone. When you critically succeed at Aiding an ally, that ally also gains a +1 circumstance bonus to AC until the start of your next turn.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "68a64e4f-3750-5560-b4b9-792aae4c7e0b",
+   "name": "Float Fighter",
+   "level": 5,
+   "textDescription": "<p>You fight as naturally in free fall as on a deck. In zero gravity, you gain a fly Speed equal to your land Speed (you push, drift and kick off surfaces), and you're never untethered while you can touch a surface or creature within your reach.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "fb398201-24e4-56ba-bd27-0a1f33c062bd"
+   ]
+  },
+  {
+   "id": "5a36ad3b-2399-5e0f-9f8d-9927ddcb8611",
+   "name": "Radiation-Hardened",
+   "level": 5,
+   "textDescription": "<p>Long exposure has toughened your cells. Your bonus to saving throws against radiation from Void-Adapted increases to +2, and when you would become drained by a radiation effect, reduce the drained value by 1.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "0fc86173-59e3-503a-8372-fd32e26cbe05",
+   "name": "Hull Sense",
+   "level": 9,
+   "textDescription": "<p>You feel the life of a ship through its decks. While you're in contact with the floor, walls or hull of a vessel or station, you gain imprecise tremorsense with a range of 30 feet.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "94b9356c-717d-5fbd-9af8-78d11dde7574",
+   "name": "Vacuum Endurance",
+   "level": 9,
+   "textDescription": "<p>You trained to survive a breach. You can hold your breath for up to 10 minutes, and when exposed to vacuum without environmental protection, you can act normally for 1 round per level before suffering its effects. You gain a +2 circumstance bonus to saving throws against decompression.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "868c7f74-970b-5a37-b4d9-2bd563f01464",
+   "name": "Void Ballet",
+   "level": 13,
+   "textDescription": "<p><strong>Frequency</strong> once per round</p><br><hr><br><p>Once per round, when you Push Off or Fly in zero gravity, that movement doesn't trigger reactions.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "68a64e4f-3750-5560-b4b9-792aae4c7e0b"
+   ]
+  },
+  {
+   "id": "21a40bab-9f9b-55c4-b5c0-d681e822988d",
+   "name": "Child of the Void",
+   "level": 17,
+   "textDescription": "<p>The void is your home. You always have basic environmental protections. In zero gravity your fly Speed from Float Fighter increases by 10 feet and you can't become untethered.</p>",
+   "traits": "Stellar Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "68a64e4f-3750-5560-b4b9-792aae4c7e0b"
+   ]
+  },
+  {
+   "id": "13107069-899f-5d2c-91c6-543a92021654",
+   "name": "Augment Lore",
+   "level": 1,
+   "textDescription": "<p>You know your own hardware and the people who build it. You become trained in Athletics and Medicine; if you would automatically become trained in one of them, you instead become trained in a skill of your choice. You also gain the Additional Lore general feat for Augmentation Lore.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Athletics",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "proficiencyName": "Medicine",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "effectType": 14,
+     "string0": "GENERAL_Additional Lore",
+     "reference": "5ba202c4-767b-5be2-a6f0-d6ef8705811b"
+    }
+   ]
+  },
+  {
+   "id": "a3af5417-eb25-53a6-a993-9f8b360cbc62",
+   "name": "Combat Conditioning",
+   "level": 1,
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> You would be reduced to 0 Hit Points but not immediately killed.</p><br><hr><br><p>You were drilled to keep fighting. You avoid being knocked out and remain at 1 Hit Point, and your wounded condition increases by 1.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": 0
+  },
+  {
+   "id": "9126badc-3d45-5476-9a31-d4708e82926c",
+   "name": "Reinforced Skeleton",
+   "level": 1,
+   "textDescription": "<p>Your bones are laced with polymer. You gain a +1 circumstance bonus to Fortitude and Reflex DCs against attempts to Shove or Trip you, and you take no damage from falling 20 feet or less.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "c1830ddd-31f3-5855-8924-6a1ed7224a5c",
+   "name": "Targeting Overlay",
+   "level": 5,
+   "textDescription": "<p><strong>Frequency</strong> once per round</p><br><hr><br><p>An ocular implant tags threats for you. Once per round, when you Seek, you can designate one creature you detect; your first Strike against it before the end of your turn ignores the target's lesser cover.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "49050960-681f-5726-85e4-1af306d53364",
+   "name": "Adrenal Booster",
+   "level": 5,
+   "textDescription": "<p><strong>Frequency</strong> once per hour</p><br><hr><br><p>A gland implant floods you with stimulants. You gain temporary Hit Points equal to your level and a +10-foot status bonus to your Speed until the end of your next turn.</p>",
+   "traits": "Enhanced Human, Concentrate",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": 1
+  },
+  {
+   "id": "1bf80c8e-d8e3-5e96-a8ce-ca0db96980a1",
+   "name": "Enhanced Endurance",
+   "level": 9,
+   "textDescription": "<p>Your augments shrug off strain. You gain the Diehard feat. When you would become fatigued, you can attempt a DC 11 flat check; on a success, you aren't fatigued.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "effectType": 14,
+     "string0": "GENERAL_Diehard",
+     "reference": "bb104752-0936-591c-aa28-d05e8845c0f2"
+    }
+   ]
+  },
+  {
+   "id": "2538936d-949b-5155-98df-dc45293614de",
+   "name": "Overclocked Reflexes",
+   "level": 9,
+   "textDescription": "<p>Your nervous system was rebuilt for speed. You gain a +1 circumstance bonus to initiative rolls, and once per encounter you can Step as a free action when you roll initiative.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "effectType": 20,
+     "bonusType": 2,
+     "bonusAmount": 1
+    }
+   ]
+  },
+  {
+   "id": "f4d5b2c2-92b8-5395-b8e3-4189cd6b1429",
+   "name": "Unbreakable Frame",
+   "level": 13,
+   "textDescription": "<p>You gain resistance to physical damage equal to half your level against the first Strike that hits you each round.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "7a55f562-7669-5af1-9361-7aefa69b42de",
+   "name": "Apex Augmentation",
+   "level": 17,
+   "textDescription": "<p>You represent the most advanced enhancement programme ever approved. Your implant strike gains the reach 10 feet property when you choose (extending a telescoping limb), and Combat Conditioning can be used once per hour instead of once per day.</p>",
+   "traits": "Enhanced Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "a3af5417-eb25-53a6-a993-9f8b360cbc62"
+   ]
+  },
+  {
+   "id": "b2880ef5-ad93-50ea-9601-67550a0bab79",
+   "name": "Augmented Lore",
+   "level": 1,
+   "textDescription": "<p>You know your hardware and the industry that builds it. You become trained in Computers and Crafting; if you would automatically become trained in one of them, you instead become trained in a skill of your choice. You also gain the Additional Lore general feat for Consciousness Technology Lore.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Computers",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "proficiencyName": "Crafting",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "effectType": 14,
+     "string0": "GENERAL_Additional Lore",
+     "reference": "5ba202c4-767b-5be2-a6f0-d6ef8705811b"
+    }
+   ]
+  },
+  {
+   "id": "77adc4eb-43a2-569d-bd15-1f61708ffa33",
+   "name": "Silent Channel",
+   "level": 1,
+   "textDescription": "<p>You can send text to anyone with a neural interface or comm unit within 1 mile without making a sound. This communication has the subtle trait for you.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "ff7afc29-52ee-5bb8-8759-2fbf812d2005",
+   "name": "Diagnostic Subroutine",
+   "level": 1,
+   "textDescription": "<p>Your interface monitors your vitals and repairs. You gain a +1 circumstance bonus to Medicine checks to Treat Wounds on yourself and to Crafting checks to Repair your own gear.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "a53bf6c8-3d05-5565-937a-c534e7e85e06",
+   "name": "Predictive Processing",
+   "level": 5,
+   "textDescription": "<p><strong>Frequency</strong> once per hour</p><br><hr><br><p>Your co-processor models the next few seconds. When you roll initiative, you can roll twice and take the higher result. This is a fortune effect.</p>",
+   "traits": "Cyber-Augmented Human, Fortune",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "ed70145e-4c9c-555c-af0e-c501bdc8815b",
+   "name": "Neural Firewall",
+   "level": 5,
+   "textDescription": "<p>You gain a +2 circumstance bonus to saving throws against effects that would make you glitching or that target your implants and cybernetics.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "7ccc5c71-03dc-525b-9516-3ac67ce8ae2c",
+   "name": "Remote Override",
+   "level": 9,
+   "textDescription": "<p>You reach into a device through your interface. You attempt to Hack a device within 60 feet without needing to touch it or have a hacking toolkit, though a critical failure also makes you stupefied 1 for 1 minute.</p>",
+   "traits": "Cyber-Augmented Human, Concentrate",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": 2,
+   "hashMapRequiredProficiences": {
+    "Computers": 2
+   }
+  },
+  {
+   "id": "644dde67-5b6c-5475-baec-5e05e6a7b8c1",
+   "name": "Backup Instance",
+   "level": 9,
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> You fail a saving throw against an effect that would make you confused, controlled or stupefied.</p><br><hr><br><p>A recent backup of your mind keeps you anchored. Once per day, when you fail a saving throw against an effect that would make you confused, controlled or stupefied, you can reroll the saving throw and use the second result. This is a fortune effect.</p>",
+   "traits": "Cyber-Augmented Human, Fortune",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": -1
+  },
+  {
+   "id": "8d7bddc4-35e9-596b-b8a6-746c036e5be4",
+   "name": "Distributed Mind",
+   "level": 13,
+   "textDescription": "<p><strong>Frequency</strong> once per round</p><br><hr><br><p>Parts of your cognition run on external nodes. You can Sustain one effect each turn as a free action, once per round.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "56cdb967-b9dc-56d1-8c8b-8dae248242ae",
+   "name": "Full Integration",
+   "level": 17,
+   "textDescription": "<p>The line between you and your systems is gone. You're permanently quickened while you're in a networked environment; you can use the extra action only to Interact with a device, Hack or Access Infosphere.</p>",
+   "traits": "Cyber-Augmented Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "5920009e-dcbf-5292-80a2-780808b030f9",
+   "name": "Martian Lore",
+   "level": 1,
+   "textDescription": "<p>You know Mars, its domes and its politics. You become trained in Diplomacy and Society; if you would automatically become trained in one of them, you instead become trained in a skill of your choice. You also gain the Additional Lore general feat for Mars Lore.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "listCustomEffects": [
+    {
+     "proficiencyName": "Diplomacy",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "proficiencyName": "Society",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
+     "effectType": 14,
+     "string0": "GENERAL_Additional Lore",
+     "reference": "5ba202c4-767b-5be2-a6f0-d6ef8705811b"
+    }
+   ]
+  },
+  {
+   "id": "65a07455-10e1-54f7-a548-29f7720abd44",
+   "name": "Red Planet Pride",
+   "level": 1,
+   "textDescription": "<p>Your conviction steadies you. You gain a +1 circumstance bonus to saving throws against fear effects, and to Will DC against attempts to Coerce or Demoralize you.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "7ca0b2c4-3bab-56bf-8556-567351bab812",
+   "name": "Long Stride",
+   "level": 1,
+   "textDescription": "<p>You learned to move efficiently in any gravity. You ignore the –5-foot penalty from Low-Gravity Frame when you Stride or Step as your first action on your turn.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "fbc95eaa-66e7-56d7-a8d3-35e73940ee28",
+   "name": "Dust-Storm Survivor",
+   "level": 5,
+   "textDescription": "<p>You crossed the surface during the great storms. You gain a +1 circumstance bonus to saving throws against inhaled and environmental effects, and you ignore concealment caused by dust, smoke or fog for creatures within 10 feet.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "55faafa8-0f65-514c-bc97-9800c8a5a9d2",
+   "name": "Independence Network",
+   "level": 5,
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>You have friends in the Mars Independence Network. Once per day while on Mars or in a Martian community elsewhere, you can call on a contact for a safehouse for one night, a forged pass or a rumour; the GM determines what is available.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "edd16ace-4b5a-5c4c-985d-7f1612214961",
+   "name": "Thin-Air Lungs",
+   "level": 9,
+   "textDescription": "<p>You can breathe thin atmospheres that would suffocate others, and you can hold your breath for 5 minutes. You aren't fatigued by high altitude.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "9f152c5a-ec6a-54a1-9a49-ad6c29a7a76a",
+   "name": "Gravity Shift",
+   "level": 9,
+   "textDescription": "<p>You adapt quickly to changes in gravity. You no longer take the speed penalty from Low-Gravity Frame, and you don't become untethered in zero gravity as long as you have one free hand.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "7ca0b2c4-3bab-56bf-8556-567351bab812"
+   ]
+  },
+  {
+   "id": "c88d8803-5940-5a76-a7cd-d0b72c0ccd39",
+   "name": "Voice of Mars",
+   "level": 13,
+   "textDescription": "<p>When you speak for Mars, others listen. You can Make an Impression on up to 10 creatures at once in 1 minute, and creatures that share your cause are at least indifferent to you.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "5920009e-dcbf-5292-80a2-780808b030f9"
+   ]
+  },
+  {
+   "id": "268fe971-2eae-56c6-b7fa-05647ebe92fd",
+   "name": "Spire Walker",
+   "level": 17,
+   "textDescription": "<p>You have stood on the apex of the Spire. You gain a fly Speed equal to your land Speed in low gravity, and you can't be frightened while you can see the sky.</p>",
+   "traits": "Martian Human",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "ca444223-6e96-5563-a25a-16d194c72266",
+   "name": "Black File Courier Dedication",
+   "level": 2,
+   "textDescription": "<em>Black File Couriers move sensitive data, biological samples, restricted devices and living witnesses through unstable environments, trained in chain of custody, low-signature movement and denial of hostile interpretation.</em><p>You gain the Courier's Seal reaction.</p><p>While carrying 1 Bulk or less of mission-critical gear, you gain a +1 circumstance bonus to checks to Conceal an Object, to Create a Diversion involving carried cargo, and to Sneak.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Black File Courier archetype.",
+   "traits": "Archetype, Dedication",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "hashMapRequiredProficiences": {
+    "Computers||Thievery": 2
+   },
+   "listCustomEffects": [
+    {
+     "effectType": 13,
+     "string0": "965510c3-1e86-5620-ad39-05a5e9b71378",
+     "int0": 1
+    }
+   ]
+  },
+  {
+   "id": "2c4b9547-9e7c-5533-9cc6-7267d1e724ff",
+   "name": "Compartment Case",
+   "level": 4,
+   "textDescription": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "ca444223-6e96-5563-a25a-16d194c72266"
+   ]
+  },
+  {
+   "id": "8c91a4fa-e889-5522-bdeb-e76647e61ba9",
+   "name": "Ghost Transit",
+   "level": 6,
+   "textDescription": "<p>When you roll Stealth or Deception for initiative during a transport, escort, retrieval or hand-off mission, you gain a +1 circumstance bonus. If you act before all enemies in the first round, you can Stride or Step once as a free action, but only if the movement ends closer to cover, an exit or a designated transfer point.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "ca444223-6e96-5563-a25a-16d194c72266"
+   ]
+  },
+  {
+   "id": "28ec0294-70ae-550d-a842-9fb181b05f53",
+   "name": "Cutout Network",
+   "level": 8,
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian route that bypasses one obvious checkpoint.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "ca444223-6e96-5563-a25a-16d194c72266"
+   ]
+  },
+  {
+   "id": "023a4a31-a8d8-5a64-9297-2c9fa80e6cbf",
+   "name": "Seal the Record",
+   "level": 10,
+   "textDescription": "<p>When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your current mission, you get a critical success instead. If you already critically succeeded, the time required is halved.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "ca444223-6e96-5563-a25a-16d194c72266"
+   ]
+  },
+  {
+   "id": "d9e4e0f0-5534-5688-a6af-40b7d8a6a7bd",
+   "name": "Dead Drop Mastery",
+   "level": 12,
+   "textDescription": "<p>Your cutout chains run deep. You can use Cutout Network twice per day, the package it holds can be Medium or smaller, and the civilian route can bypass up to two obvious checkpoints.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "28ec0294-70ae-550d-a842-9fb181b05f53"
+   ]
+  },
+  {
+   "id": "1165ad30-37c1-56cb-9d5d-4cf7a034d31a",
+   "name": "Ghost Protocol",
+   "level": 14,
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>Once per day, you scrub a team from the system. For 1 hour, you and up to five allies don't appear on automated surveillance, sensors or logs that aren't actively operated by a creature, and creatures take a –2 circumstance penalty to checks to find you through records, cameras or transit data.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "023a4a31-a8d8-5a64-9297-2c9fa80e6cbf"
+   ]
+  },
+  {
+   "id": "3a5b11be-c8ed-5230-98fc-a35751f03e12",
+   "name": "Black File",
+   "level": 18,
+   "textDescription": "<p>Your Compartment Case can hold 4 Bulk. Non-specialized scans can't detect its contents at all, and a specialized scan reveals them only if its check result meets or exceeds your class DC.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "2c4b9547-9e7c-5533-9cc6-7267d1e724ff"
+   ]
+  },
+  {
+   "id": "acf6eb3a-33cd-518a-ba55-eb7d8abd6322",
+   "name": "Null-Breach Specialist Dedication",
+   "level": 2,
+   "textDescription": "<em>Null-Breach Specialists are trained for shipboard entries, failed habitats, decompression zones, radiation wash and collapsed infrastructure, where the environment is as dangerous as the opposition.</em><p>You gain a +1 circumstance bonus to checks and saving throws against environmental hazards caused by vacuum, decompression, failing gravity, radiation leaks or unstable architecture. You also reduce forced movement caused by such hazards by 5 feet.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Null-Breach Specialist archetype.",
+   "traits": "Archetype, Dedication",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "hashMapRequiredProficiences": {
+    "Athletics||Piloting": 2
+   }
+  },
+  {
+   "id": "3807afae-ead3-5d54-b38c-7fd82eed591e",
+   "name": "Hull-Walker",
+   "level": 4,
+   "textDescription": "<p>You gain a climb Speed equal to half your Speed while in zero gravity, on compromised surfaces or on a vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "acf6eb3a-33cd-518a-ba55-eb7d8abd6322"
+   ]
+  },
+  {
+   "id": "8949b817-a852-5296-941e-6a72b448a7a5",
+   "name": "Emergency Sealant Drill",
+   "level": 6,
+   "textDescription": "<p><strong>Frequency</strong> once per 10 minutes</p><br><hr><br><p>You seal or stabilize a damaged door, panel, breach, hatch or console adjacent to you. Until the end of the encounter, that object gains a +2 circumstance bonus to AC and saving throws, and ongoing environmental harm from its current failure mode is paused unless the GM determines the damage is too large-scale.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": 2,
+   "reqFeats": [
+    "acf6eb3a-33cd-518a-ba55-eb7d8abd6322"
+   ]
+  },
+  {
+   "id": "84e2f498-2662-5108-b6db-dbe5044e5b5f",
+   "name": "Ignore the Sirens",
+   "level": 8,
+   "textDescription": "<p>While in an area affected by alarms, emergency lighting, smoke, decompression, low gravity or lockdown warnings, you gain a +1 status bonus to Perception and initiative. Flat checks to target you because of concealment from those effects are DC 3 instead of DC 5.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "acf6eb3a-33cd-518a-ba55-eb7d8abd6322"
+   ]
+  },
+  {
+   "id": "569a33d5-7e88-519d-8554-9e0ffd4c1ed9",
+   "name": "Hard Insertion",
+   "level": 10,
+   "textDescription": "<p>When you Force Open, Leap, Fly or Pilot through hazardous entry conditions as part of the first round of an encounter, you gain a +2 circumstance bonus to the relevant check. On a success, one ally within 30 feet can Step or Stride up to half their Speed as a reaction.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "acf6eb3a-33cd-518a-ba55-eb7d8abd6322"
+   ]
+  },
+  {
+   "id": "d06ce002-502f-5af5-8793-71254b70c103",
+   "name": "Breach Anchor",
+   "level": 12,
+   "textDescription": "<p>You and allies adjacent to you can't be moved by decompression, explosive venting or failing gravity unless you choose to be, and you can attach or release a tether as a free action once per round.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "3807afae-ead3-5d54-b38c-7fd82eed591e"
+   ]
+  },
+  {
+   "id": "b17a1185-f4fc-5cc8-bee4-c3130814600f",
+   "name": "Vacuum Combatant",
+   "level": 14,
+   "textDescription": "<p>You have fought in more breaches than most soldiers have seen. In zero gravity you don't become clumsy or off-guard from being untethered, and you gain a +1 circumstance bonus to attack rolls in zero gravity and in areas with failing atmosphere.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "acf6eb3a-33cd-518a-ba55-eb7d8abd6322"
+   ]
+  },
+  {
+   "id": "0a834488-d1ae-52b1-9158-4be72078c158",
+   "name": "Last Seal",
+   "level": 18,
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>Once per day, you can use Emergency Sealant Drill as a single action, and it can seal a breach of any size up to a 20-foot square. Ongoing environmental harm from that breach stops for 1 minute regardless of its scale.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "8949b817-a852-5296-941e-6a72b448a7a5"
+   ]
+  },
+  {
+   "id": "0df0412c-3d56-5d95-8a36-7805fa6ccaf0",
+   "name": "Pattern Analyst Dedication",
+   "level": 2,
+   "textDescription": "<em>Pattern Analysts bridge field work and signal review. They correlate fragments, identify false narratives and produce action from partial evidence before a room has reached consensus.</em><p>Once per hour, when you attempt to Recall Knowledge, Seek or Access Infosphere related to a clue, transmission, scene or device, you gain a +1 circumstance bonus to the roll. On a success, you also gain one additional narrow but useful inference chosen by the GM.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Pattern Analyst archetype.",
+   "traits": "Archetype, Dedication",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "hashMapRequiredProficiences": {
+    "Computers||Occultism||Crafting": 2
+   }
+  },
+  {
+   "id": "1052f570-317c-55a2-8b3e-a1cd5898cb43",
+   "name": "Baseline Deviation",
+   "level": 4,
+   "textDescription": "<p>You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "0df0412c-3d56-5d95-8a36-7805fa6ccaf0"
+   ]
+  },
+  {
+   "id": "c15473d4-bc25-5286-899b-6ddd82c890a0",
+   "name": "Forecast Thread",
+   "level": 6,
+   "textDescription": "<p><strong>Frequency</strong> once per round</p><p><strong>Trigger</strong> You roll initiative.</p><br><hr><br><p>Choose one enemy or hazard you can observe. The first ally who attempts a saving throw against that target's effect before the end of your next turn gains a +1 status bonus to the save. Effect: Forecast Thread</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": -1,
+   "reqFeats": [
+    "0df0412c-3d56-5d95-8a36-7805fa6ccaf0"
+   ]
+  },
+  {
+   "id": "52f78bed-903e-5609-bda7-13a881393854",
+   "name": "Correlate Evidence",
+   "level": 8,
+   "textDescription": "<p>After 10 minutes studying two or more clues, witness accounts or data fragments tied to the same subject, ask the GM one of the following questions. The GM answers truthfully, though the answer can be brief or incomplete.</p><ul><li>Which of these is the deliberate lie?</li><li>What important connection are we overlooking?</li><li>What kind of event best explains all of this?</li></ul>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "0df0412c-3d56-5d95-8a36-7805fa6ccaf0"
+   ]
+  },
+  {
+   "id": "28ecc9c7-b7dd-52e4-b166-8d12c06f449a",
+   "name": "Controlled Briefing",
+   "level": 10,
+   "textDescription": "<p>You spend 1 minute briefing allies on a target, scene or mission. Choose up to four willing creatures. The next time each chosen creature rolls initiative or Recall Knowledge about that subject before the end of the day, it gains a +1 status bonus. Effect: Controlled Briefing</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "0df0412c-3d56-5d95-8a36-7805fa6ccaf0"
+   ]
+  },
+  {
+   "id": "6be6b23d-c82e-51b3-840b-d8960c7931db",
+   "name": "Narrative Collapse",
+   "level": 12,
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>Once per day, after using Correlate Evidence, the GM also tells you one exploitable weakness, fear or dependency of the subject. Your next check to Sense Motive, Recall Knowledge or Influence against the subject that day gains a +2 circumstance bonus.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "52f78bed-903e-5609-bda7-13a881393854"
+   ]
+  },
+  {
+   "id": "44494367-e558-5338-a430-06976a5acd35",
+   "name": "Predictive Model",
+   "level": 14,
+   "textDescription": "<p>When you use Forecast Thread, allies within 30 feet also gain a +1 circumstance bonus to AC against the chosen target until the end of your next turn. Effect: Predictive Model</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "c15473d4-bc25-5286-899b-6ddd82c890a0"
+   ]
+  },
+  {
+   "id": "a7f259dd-0ade-59f1-ad9f-61bbe2fdc689",
+   "name": "Total Picture",
+   "level": 18,
+   "textDescription": "<p>Correlate Evidence takes you 1 minute instead of 10, and each time you use it you can ask two of its questions instead of one.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "52f78bed-903e-5609-bda7-13a881393854"
+   ]
+  },
+  {
+   "id": "25ac8fcc-a9c0-5186-bd2f-fefb73e5c2ec",
+   "name": "Vanguard Interdictor Dedication",
+   "level": 2,
+   "textDescription": "<em>Vanguard Interdictors are front-line combat agents trained to hold extraction lanes, dominate confined ground and force hostile movement into bad choices.</em><p>When you're adjacent to a creature, that creature takes a –5-foot circumstance penalty to Speeds it uses to move away from you. This penalty doesn't stack with other penalties to movement from the same trigger.</p><p>You also gain a +1 circumstance bonus to checks to Grapple, Shove or Force Open in enclosed spaces such as corridors, lifts, airlocks, catwalks, or rooms no larger than a 20-foot burst.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Vanguard Interdictor archetype.",
+   "traits": "Archetype, Dedication",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "hashMapRequiredProficiences": {
+    "Athletics||Intimidation": 2
+   }
+  },
+  {
+   "id": "db58ddf9-a78c-54b3-8b7a-aefc26d24ebf",
+   "name": "Hold the Threshold",
+   "level": 4,
+   "textDescription": "<p>When you Take Cover adjacent to a doorway, hatch, gantry rail or similar choke point, you gain a +1 circumstance bonus to AC against the first melee attack made against you before the start of your next turn. Effect: Hold the Threshold</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "25ac8fcc-a9c0-5186-bd2f-fefb73e5c2ec"
+   ]
+  },
+  {
+   "id": "53f61c8a-3382-5661-8def-b7d8064a0414",
+   "name": "Shock Entry",
+   "level": 6,
+   "textDescription": "<p>If you move at least 10 feet and then Strike a creature in the same turn, that creature is off-guard against the Strike. If the Strike hits, the target also takes a –1 circumstance penalty to attack rolls until the start of its next turn. Effect: Shock Entry</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "25ac8fcc-a9c0-5186-bd2f-fefb73e5c2ec"
+   ]
+  },
+  {
+   "id": "3f7b95e2-fe85-51e8-a057-c5e829d2c451",
+   "name": "Extraction Wall",
+   "level": 8,
+   "textDescription": "<p><strong>Trigger</strong> An ally within 15 feet uses a move action to leave an enemy's reach.</p><br><hr><br><p>You Step up to 10 feet toward that enemy. If you end adjacent to it, the enemy takes a –1 circumstance penalty to any reactive Strike it makes against your ally.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": 0,
+   "reqFeats": [
+    "25ac8fcc-a9c0-5186-bd2f-fefb73e5c2ec"
+   ]
+  },
+  {
+   "id": "02c48a4e-1cab-52fb-addf-75f8daf55b82",
+   "name": "Dominant Position",
+   "level": 10,
+   "textDescription": "<p>While you're adjacent to at least one enemy and at least one ally is behind you relative to that enemy, you gain resistance equal to half your level against physical damage from that enemy's first successful Strike each round.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "25ac8fcc-a9c0-5186-bd2f-fefb73e5c2ec"
+   ]
+  },
+  {
+   "id": "861355f2-cc38-5cca-bbfc-4c826afa939f",
+   "name": "Lane Keeper",
+   "level": 12,
+   "textDescription": "<p>Squares adjacent to you are difficult terrain for enemies, and an enemy that starts its turn adjacent to you can't Step away from you unless it first succeeds at an Acrobatics check against your class DC.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "db58ddf9-a78c-54b3-8b7a-aefc26d24ebf"
+   ]
+  },
+  {
+   "id": "1212b0f3-5e6c-5314-bf20-c3b68512aa16",
+   "name": "Breach Breaker",
+   "level": 14,
+   "textDescription": "<p>When you successfully Shove an enemy, you can push it up to 10 feet farther than normal; on a critical success it's also knocked prone. You can follow it as normal for the extra distance.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "25ac8fcc-a9c0-5186-bd2f-fefb73e5c2ec"
+   ]
+  },
+  {
+   "id": "728d4ac1-d7fa-50d3-a9c4-72e0822d09c7",
+   "name": "Immovable Interdictor",
+   "level": 18,
+   "textDescription": "<p>You can't be moved against your will unless the effect's counteract rank or level is higher than yours. Once per round, when an enemy adjacent to you leaves a square within your reach, you can Strike it as a reaction.</p>",
+   "traits": "Archetype",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "02c48a4e-1cab-52fb-addf-75f8daf55b82"
+   ]
+  },
+  {
+   "id": "244db059-9d33-5ed2-9852-c89cb0f3dace",
+   "name": "Corridor Sweep",
+   "level": 6,
+   "textDescription": "<p>If you make a ranged Strike against a creature in a corridor, doorway, catwalk, gangway, airlock or similarly constrained space, you gain a +1 circumstance bonus to the attack roll. On a hit, the target takes a –5-foot status penalty to all Speeds until the start of your next turn.</p>",
+   "traits": "Soldier",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "f76b58d1-b581-5a9a-8771-019085db18ca",
+   "name": "Covering Barrage",
+   "level": 10,
+   "textDescription": "<p><strong>Requirements</strong> You're wielding a weapon with the automatic trait or an Area Fire mode.</p><br><hr><br><p>Make a ranged Strike with the weapon against one target in range. On a hit, you deal normal damage. Until the start of your next turn, choose one 10-foot-square area adjacent to the target; that area is difficult terrain for your enemies. This is a suppression effect.</p>",
+   "traits": "Soldier",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": 2
+  },
+  {
+   "id": "c86b6367-e30d-525d-b7d2-de01463a9e4c",
+   "name": "Clean Channel",
+   "level": 6,
+   "textDescription": "<p>Choose one ally within 60 feet who can hear you. That ally can immediately attempt a new saving throw against a mental effect that would end on a success, gaining a +1 status bonus to the roll.</p>",
+   "traits": "Envoy, Auditory",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": 1
+  },
+  {
+   "id": "e7dce56f-1eb0-5818-bb94-3ae665337a2b",
+   "name": "Operational Read",
+   "level": 10,
+   "textDescription": "<p><strong>Trigger</strong> You roll initiative.</p><br><hr><br><p>Choose up to three allies who can see or hear you. Each chosen ally gains a +1 status bonus to either its first Strike, first skill check or first saving throw of the encounter. Each ally chooses which bonus applies the first time it would use the benefit. Effect: Operational Read</p>",
+   "traits": "Envoy",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "action": -1
+  },
+  {
+   "id": "02effde5-69f1-56c8-b3ad-3a1d6723cfb6",
+   "name": "Event-Horizon Step",
+   "level": 6,
+   "textDescription": "<p>If you begin your turn graviton-attuned or photon-attuned, you can Step 10 feet instead of 5 feet. If you began your turn graviton-attuned, this Step also ignores difficult terrain.</p>",
+   "traits": "Solarian",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  },
+  {
+   "id": "ed9a1187-de78-58be-81aa-792f798173f2",
+   "name": "Corona Interdiction",
+   "level": 10,
+   "textDescription": "<p>After you Attune or make a Strike with your solar weapon, until the start of your next turn enemies within your reach take a –1 status penalty to attack rolls against creatures other than you. An enemy that leaves a square within your reach during this time takes fire damage equal to half your level (floor(@actor.level/2)[fire]).</p>",
+   "traits": "Solarian",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1
+  }
+ ],
+ "listCustomSpells": [
+  {
+   "uniqueID": "ae671c1e-66a3-50a2-b0b1-6ae2e657ce7b",
+   "name": "Probability Scour",
+   "type": "Spell",
+   "level": 4,
+   "traits": "Rare, Concentrate, Manipulate, Mental, Witchwarper",
+   "arrayTraditions": [
+    0,
+    2
+   ],
+   "actions": 2,
+   "descriptionHeightened": "<b>Range</b> 60 feet<br><b>Targets</b> 1 creature<br><b>Saving Throw</b> Will<br><p>You drag the target through a burst of incompatible outcomes. The target takes 4d8 mental damage and attempts a Will save.</p><strong>Critical Success</strong> The target is unaffected.<br /><strong>Success</strong> The target takes half damage and is off-guard until the start of its next turn.<br /><strong>Failure</strong> The target takes full damage, is off-guard, and can't use reactions until the start of its next turn.<br /><strong>Critical Failure</strong> As failure, and the target is stupefied 1 until the end of its next turn.<br><hr><br><strong>Heightened (+1)</strong> The damage increases by 1d8.",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "range": "60 feet",
+   "target": "1 creature",
+   "save": "Will"
+  },
+  {
+   "uniqueID": "a68c9223-58f1-56c3-98e8-58df2169ee78",
+   "name": "Divergence Window",
+   "type": "Spell",
+   "level": 5,
+   "traits": "Rare, Concentrate, Fortune, Witchwarper",
+   "arrayTraditions": [
+    0,
+    2
+   ],
+   "actions": 2,
+   "descriptionHeightened": "<b>Range</b> 30 feet<br><b>Targets</b> you and up to 2 willing creatures<br><b>Duration</b> 1 minute<br><p>You open a narrow corridor of favorable possibility. The first time each round a target would critically fail a check or saving throw, it gets a failure instead. In addition, once during the spell's duration, when a target fails a check or saving throw, it can attempt a DC 11 flat check; on a success, it gets a success instead. Spell Effect: Divergence Window</p>",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "range": "30 feet",
+   "target": "you and up to 2 willing creatures",
+   "duration": "1 minute"
+  },
+  {
+   "uniqueID": "c33ef514-7e1a-5ed0-931b-d7e459e16371",
+   "name": "Quietus Ward",
+   "type": "Spell",
+   "level": 4,
+   "traits": "Rare, Concentrate, Manipulate, Mystic",
+   "arrayTraditions": [
+    1,
+    2,
+    3
+   ],
+   "actions": 2,
+   "descriptionHeightened": "<b>Range</b> 30 feet<br><b>Targets</b> 1 creature<br><b>Duration</b> 1 minute<br><p>You wrap the target in disciplined stillness. The target gains resistance 5 to mental damage and a +1 status bonus to saving throws against emotion, fear and mental effects. If the target succeeds at one such save, it gets a critical success instead. Spell Effect: Quietus Ward</p><br><hr><br><strong>Heightened (6th)</strong> The resistance increases to 10.",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "range": "30 feet",
+   "target": "1 creature",
+   "duration": "1 minute"
+  },
+  {
+   "uniqueID": "94ce512a-d055-5ac0-9ffd-a697b122a09a",
+   "name": "Communion of the Last Horizon",
+   "type": "Spell",
+   "level": 5,
+   "traits": "Rare, Concentrate, Manipulate, Mystic",
+   "arrayTraditions": [
+    1,
+    2
+   ],
+   "actions": 3,
+   "descriptionHeightened": "<b>Range</b> self<br><b>Duration</b> sustained up to 1 minute<br><p>You extend your awareness toward nearby minds and the emotional residue of recent violence. You gain imprecise lifesense 30 feet and a +2 status bonus to Sense Motive checks. The first time each round you successfully Sense Motive or Recall Knowledge to identify a creature, you also learn whether its immediate intent is driven primarily by fear, duty, greed or desperation. Spell Effect: Communion of the Last Horizon</p>",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "range": "self",
+   "duration": "up to 1 minute"
+  },
+  {
+   "uniqueID": "41223e35-be5e-5523-8efe-6cfd598b2801",
+   "name": "Systems Overwatch",
+   "type": "Spell",
+   "level": 4,
+   "traits": "Rare, Concentrate, Detection, Manipulate, Technomancer",
+   "arrayTraditions": [
+    0
+   ],
+   "actions": 2,
+   "descriptionHeightened": "<b>Range</b> 60 feet<br><b>Area</b> 20-foot burst<br><b>Duration</b> 1 minute<br><p>You flood the area with predictive telemetry. For the duration, you know the location of active electronics, powered weapons, open comm channels, drones and security nodes in the area, though not necessarily their exact function. Allies in the area gain a +1 status bonus to checks to Disable a Device, Recall Knowledge about technology, or Seek hidden technological threats. Spell Effect: Systems Overwatch</p>",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "range": "60 feet",
+   "duration": "1 minute"
+  },
+  {
+   "uniqueID": "74bc27ab-4f6d-567d-bcff-161f0a674df9",
+   "name": "Kill-Switch Cascade",
+   "type": "Spell",
+   "level": 5,
+   "traits": "Rare, Concentrate, Electricity, Manipulate, Technomancer",
+   "arrayTraditions": [
+    0
+   ],
+   "actions": 2,
+   "descriptionHeightened": "<b>Range</b> 60 feet<br><b>Targets</b> 1 creature wearing or wielding tech, or 1 technological device<br><b>Saving Throw</b> basic Fortitude<br><p>You inject hostile code and electromagnetic force through a technological target.</p><p>If you target a creature wearing tech armor, wielding a tech weapon or containing cybernetics, it takes 6d6 electricity damage with a basic Fortitude save. On a failed save, one worn or wielded tech item of your choice is suppressed until the end of its next turn.</p><p>If you target a device, it attempts a Reflex save using its listed modifier, or your spell DC – 10 if none is given. On a failure, it's disabled for 1 round; on a critical failure, it's disabled for 1 minute.</p><br><hr><br><strong>Heightened (+1)</strong> The damage increases by 2d6.",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "range": "60 feet",
+   "target": "1 creature wearing or wielding tech, or 1 technological device",
+   "save": "Fortitude"
+  }
+ ],
+ "listCustomBackgrounds": [
+  {
+   "databaseID": 1,
+   "id": "a646b74d-b47e-58cf-b889-c1c6d0c3eac2",
+   "name": "Government Operative",
+   "traits": "Darkstar",
+   "boost_ref_1": "3",
+   "boost_ref_2": "5",
+   "freeFeatID": "GENERAL_Management Material",
+   "skill": "Society",
+   "lore": "Solar Federation",
+   "description": "<p>You worked inside the Solar Federation's administration — a ministry, a governor's office or a classified programme. You know how forms, budgets and clearances really move, and you're increasingly troubled by what they hide.</p><p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p><p>You're trained in the Society skill and the Solar Federation Lore skill. You gain the Management Material skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "9e202bc2-69d6-5155-be2b-9ebffd16c5d3",
+   "name": "Corporate Enforcer",
+   "traits": "Darkstar",
+   "boost_ref_1": "0",
+   "boost_ref_2": "5",
+   "freeFeatID": "GENERAL_Quick Coercion",
+   "skill": "Intimidation",
+   "lore": "Corporate",
+   "description": "<p>You protected facilities, shipments and executives for one of the specialized corporations of 2526. You were well paid and seldom asked who benefited.</p><p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p><p>You're trained in the Intimidation skill and the Corporate Lore skill. You gain the Quick Coercion skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "f33708b8-52ee-5230-814f-1896b4f90d5a",
+   "name": "Mars Defense Veteran",
+   "traits": "Darkstar",
+   "boost_ref_1": "0",
+   "boost_ref_2": "2",
+   "freeFeatID": "GENERAL_Combat Climber",
+   "skill": "Athletics",
+   "lore": "Military",
+   "description": "<p>You served in Martian planetary defence, fighting across canyon walls, dome scaffolds and orbital platforms. You're skilled, experienced and quietly sympathetic to Martian independence.</p><p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p><p>You're trained in the Athletics skill and the Military Lore skill. You gain the Combat Climber skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "167c026d-dc54-531e-adbb-1e8bbe345b9e",
+   "name": "Spacers Union Hand",
+   "traits": "Darkstar",
+   "boost_ref_1": "1",
+   "boost_ref_2": "2",
+   "freeFeatID": "GENERAL_Quick Starter",
+   "skill": "Piloting",
+   "lore": "Spacers Union",
+   "description": "<p>You crewed haulers, shuttles and tugs as a card-carrying member of the Spacers Union. You've noticed military movements and unusual cargo that the government would prefer nobody saw.</p><p>Choose two attribute boosts. One must be to <strong>Dexterity</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p><p>You're trained in the Piloting skill and the Spacers Union Lore skill. You gain the Quick Starter skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "5bdec37f-618a-5c9c-96ad-8b9df789a1ea",
+   "name": "Belt Tinkerer",
+   "traits": "Darkstar",
+   "boost_ref_1": "3",
+   "boost_ref_2": "2",
+   "freeFeatID": "GENERAL_Junk Cobbler",
+   "skill": "Crafting",
+   "lore": "Mining",
+   "description": "<p>You grew up on a Belt outpost where every broken part was a resource. You keep equipment running through improvisation, salvage and stubbornness.</p><p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p><p>You're trained in the Crafting skill and the Mining Lore skill. You gain the Junk Cobbler skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "fe9c484b-1362-5201-bd89-d5c5948a0685",
+   "name": "Investigative Journalist",
+   "traits": "Darkstar",
+   "boost_ref_1": "3",
+   "boost_ref_2": "5",
+   "freeFeatID": "GENERAL_Open-Source Research",
+   "skill": "Computers",
+   "lore": "Journalism",
+   "description": "<p>You belong to the Investigative Reporters Association, tracking budget anomalies and classified projects through the Net. Your clearance may have been revoked; your sources have not.</p><p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p><p>You're trained in the Computers skill and the Journalism Lore skill. You gain the Open-Source Research skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "532161e7-db89-5b6f-8a07-8bc331f898ac",
+   "name": "Martian Organizer",
+   "traits": "Darkstar",
+   "boost_ref_1": "5",
+   "boost_ref_2": "4",
+   "freeFeatID": "GENERAL_Group Impression",
+   "skill": "Diplomacy",
+   "lore": "Mars",
+   "description": "<p>You built coalitions in the domes of Mars, speaking to crowds, negotiating with authorities and keeping movements together under pressure.</p><p>Choose two attribute boosts. One must be to <strong>Charisma</strong> or <strong>Wisdom</strong>, and one is a free attribute boost.</p><p>You're trained in the Diplomacy skill and the Mars Lore skill. You gain the Group Impression skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "07bfaeb8-655e-55c8-a7e3-d1a31cfca2d9",
+   "name": "Void Monastery Initiate",
+   "traits": "Darkstar",
+   "boost_ref_1": "4",
+   "boost_ref_2": "2",
+   "freeFeatID": "GENERAL_Oddity Identification",
+   "skill": "Occultism",
+   "lore": "Void Mysticism",
+   "description": "<p>You trained among the Void Mystics on a remote asteroid, meditating in microgravity and cosmic radiation. You returned to civilization with a cosmic perspective and difficult questions.</p><p>Choose two attribute boosts. One must be to <strong>Wisdom</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p><p>You're trained in the Occultism skill and the Void Mysticism Lore skill. You gain the Oddity Identification skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "84cfc470-baec-5ecf-bf37-41f451992651",
+   "name": "Academy Consciousness Researcher",
+   "traits": "Darkstar",
+   "boost_ref_1": "3",
+   "boost_ref_2": "4",
+   "freeFeatID": "GENERAL_Nanomedical Safeguards",
+   "skill": "Medicine",
+   "lore": "Consciousness Technology",
+   "description": "<p>You studied at the Mind Academy of Earth: neural interfaces, backups and the nature of identity. The consciousness persistence question is not abstract to you.</p><p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Wisdom</strong>, and one is a free attribute boost.</p><p>You're trained in the Medicine skill and the Consciousness Technology Lore skill. You gain the Nanomedical Safeguards skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "9722111e-6942-5272-a6bd-3fb76fd97711",
+   "name": "Generation Ship Engineer",
+   "traits": "Darkstar",
+   "boost_ref_1": "3",
+   "boost_ref_2": "0",
+   "freeFeatID": "GENERAL_Repair Expert",
+   "skill": "Crafting",
+   "lore": "Expansion Initiative",
+   "description": "<p>You helped build the Odyssey or one of the fifty ships that follow it. Some design specifications never matched the stated purpose, and you noticed.</p><p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Strength</strong>, and one is a free attribute boost.</p><p>You're trained in the Crafting skill and the Expansion Initiative Lore skill. You gain the Repair Expert skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "e81d82c3-483f-573e-82ad-979d7d4880fd",
+   "name": "Information Broker",
+   "traits": "Darkstar",
+   "boost_ref_1": "3",
+   "boost_ref_2": "5",
+   "freeFeatID": "GENERAL_Without a Trace",
+   "skill": "Deception",
+   "lore": "Underworld",
+   "description": "<p>You buy and sell intelligence on Port Ceres, Luna One or New Shanghai. Discretion is your survival, and you know how to leave no trail.</p><p>Choose two attribute boosts. One must be to <strong>Intelligence</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p><p>You're trained in the Deception skill and the Underworld Lore skill. You gain the Without a Trace skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  },
+  {
+   "databaseID": 1,
+   "id": "6c8562cf-23f0-5b55-8e22-6061cc37dccc",
+   "name": "Consciousness Rights Activist",
+   "traits": "Darkstar",
+   "boost_ref_1": "5",
+   "boost_ref_2": "3",
+   "freeFeatID": "GENERAL_No Cause for Alarm",
+   "skill": "Diplomacy",
+   "lore": "Consciousness Rights",
+   "description": "<p>You marched, lobbied and kept protests calm for the Consciousness Rights Collective. You know digital people personally, and you know how quickly a crowd turns.</p><p>Choose two attribute boosts. One must be to <strong>Charisma</strong> or <strong>Intelligence</strong>, and one is a free attribute boost.</p><p>You're trained in the Diplomacy skill and the Consciousness Rights Lore skill. You gain the No Cause for Alarm skill feat.</p>",
+   "src": "Darkstar Campaign Setting"
+  }
+ ],
+ "listCustomWeapons": [
+  {
+   "databaseID": 1,
+   "uniqueIdentiier": "c5bc6bf5-b1ba-504c-b6a9-92b2228cc35e",
+   "name": "DSC Needlecarbine",
+   "hands": "2",
+   "description": "<p>A slim, low-signature long arm built for controlled shots in crowded environments.</p><strong>Critical Specialization</strong> If the target is off-guard, it takes 1 persistent bleed damage.<strong>Usage</strong> magazine (12).<p><strong>Level</strong> 7; <strong>Price</strong> 330 credits; <strong>Bulk</strong> 1</p>",
+   "src": "Darkstar Campaign Setting",
+   "proficiencyType": 1,
+   "damage": 8,
+   "damageType": "P",
+   "group": "Projectile",
+   "weaponTraits": "Agile, Tech",
+   "rangedType": 1,
+   "range": "90 feet"
+  },
+  {
+   "databaseID": 1,
+   "uniqueIdentiier": "a459185c-2f16-5ee1-89cb-0eefc9c00277",
+   "name": "Breachblade Baton",
+   "hands": "1",
+   "description": "<p>A reinforced shock baton used by boarding teams and close-protection operatives.</p><strong>Critical Specialization</strong> The target must succeed at a Fortitude save against your class DC or become off-guard until the start of your next turn.<p><strong>Level</strong> 6; <strong>Price</strong> 240 credits; <strong>Bulk</strong> L</p>",
+   "src": "Darkstar Campaign Setting",
+   "proficiencyType": 1,
+   "damage": 6,
+   "damageType": "B",
+   "group": "Club",
+   "weaponTraits": "Agile, Shove, Tech"
+  },
+  {
+   "databaseID": 1,
+   "uniqueIdentiier": "36295b4a-dc38-5304-9cd9-60958e415cbb",
+   "name": "Implant Strike",
+   "hands": "1",
+   "description": "<p>Enhanced human Combat Augments unarmed attack. Military-Grade enhanced humans deal 1d8 and gain deadly d8 and versatile S.</p>",
+   "src": "Darkstar Campaign Setting",
+   "proficiencyType": 3,
+   "damage": 6,
+   "damageType": "B",
+   "group": "Brawling",
+   "weaponTraits": "Enhanced Human, Shove, Unarmed"
+  }
+ ],
+ "listCustomSpecial": [
+  {
+   "name": "Courier's Seal",
+   "id": "965510c3-1e86-5620-ad39-05a5e9b71378",
+   "description": "<p><strong>Trigger</strong> You Interact to pick up, draw, pass or secure an unattended object of 1 Bulk or less.</p><br><hr><br><p>Until the start of your next turn, attempts to identify the object at a glance, notice that it's unusual, or Recall Knowledge about its immediate significance take a –1 circumstance penalty.</p>",
+   "traits": "Darkstar",
+   "src": "Darkstar Campaign Setting",
+   "actions": 0,
+   "databaseID": 1
+  }
+ ]
+}
