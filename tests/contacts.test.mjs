@@ -126,3 +126,16 @@ test("seed: all 33 setting NPCs, fully filled, linked to their actors and portra
     assert.ok(fs.existsSync(path.join(ROOT, c.img.replace("modules/darkstar-campaign-setting/", ""))), `${c.name}: portrait`);
   }
 });
+
+test("status: visible from Heard of, filterable, and missing/deceased/detained contacts leave the net", () => {
+  const list = [normalize({ id: "a", name: "A", status: "deceased", onNet: true }), normalize({ id: "b", name: "B", status: "missing" }),
+    normalize({ id: "c", name: "C" }), normalize({ id: "d", name: "D", status: "nonsense" })];
+  assert.equal(list[0].onNet, false, "the dead don't stay on the net");
+  assert.equal(list[3].status, "active");
+  assert.equal(project(list[1], 1).fields.status.value, "missing");
+  assert.equal(canJoinNet(list, "b", 6), false);
+  assert.equal(canJoinNet(list, "c", 6), true);
+  assert.deepEqual(search(projectAll(list), { status: "missing" }).map((p) => p.id), ["b"]);
+  assert.equal(netStatus(0.5, "active", "detained"), "down");
+  assert.equal(netStatus(0.5, "active", "compromised"), "live", "compromised contacts can still talk");
+});

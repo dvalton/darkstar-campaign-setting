@@ -41,7 +41,9 @@
     radial-gradient(700px 400px at -10% 110%, rgba(182, 155, 255, 0.05), transparent 60%), var(--ci-space);
   overflow: hidden; }
 
-.dci { font-family: var(--ci-sans); color: var(--ci-ink); height: 100%; display: flex; flex-direction: column; font-size: 14px; line-height: 1.45; }
+.dsc-contact-index .window-content { display: flex; flex-direction: column; flex: 1; min-height: 0; overflow: hidden; }
+.dsc-contact-index .dci-root { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.dci { font-family: var(--ci-sans); color: var(--ci-ink); flex: 1; min-height: 0; display: flex; flex-direction: column; font-size: 14px; line-height: 1.45; }
 .dci *, .dci *::before, .dci *::after { box-sizing: border-box; }
 .dci button { font: inherit; color: inherit; }
 .dci .dci-ic { width: 15px; height: 15px; flex: none; }
@@ -79,16 +81,16 @@
 .dci-spacer { flex: 1; }
 
 /* ---------------------------------------------------------------- body: list + dossier */
-.dci-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 440px; }
-.dci-list { min-height: 0; display: flex; flex-direction: column; border-right: 1px solid var(--ci-line); }
+.dci-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 440px; grid-template-rows: minmax(0, 1fr); overflow: hidden; }
+.dci-list { min-height: 0; overflow: hidden; display: flex; flex-direction: column; border-right: 1px solid var(--ci-line); }
 .dci-filters { display: flex; gap: 8px; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--ci-line); flex-wrap: wrap; }
-.dci-search { flex: 1 1 220px; display: flex; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid var(--ci-line-2); border-radius: 6px; background: rgba(6, 9, 15, 0.8); color: var(--ci-ink-3); }
+.dci-search { flex: 1 1 160px; display: flex; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid var(--ci-line-2); border-radius: 6px; background: rgba(6, 9, 15, 0.8); color: var(--ci-ink-3); }
 .dci-search input[type="search"] { border: 0; background: transparent; flex: 1; padding: 6px 0; }
 .dci-search input[type="search"]:focus { outline: none; }
 .dci-search:focus-within { border-color: var(--ci-ice); }
 .dci-check { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ci-ink-2); cursor: pointer; white-space: nowrap; }
 .dci-check input { margin: 0; accent-color: var(--ci-ice); }
-.dci-grid { flex: 1; min-height: 0; overflow-y: auto; padding: 14px 16px 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(214px, 1fr)); gap: 10px; align-content: start; scrollbar-width: thin; scrollbar-color: var(--ci-line-2) transparent; }
+.dci-grid { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(214px, 1fr)); gap: 10px; align-content: start; scrollbar-width: thin; scrollbar-color: var(--ci-line-2) transparent; }
 .dci-none { grid-column: 1 / -1; text-align: center; padding: 40px 0; }
 
 /* cards */
@@ -137,7 +139,7 @@
 .dci-chip-net { --c: var(--ci-ice); } .dci-chip-hidden { --c: var(--ci-amber); } .dci-chip-more { --c: var(--ci-amber); } .dci-chip-use { --c: #c9d3e6; }
 
 /* ---------------------------------------------------------------- dossier */
-.dci-side { min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--ci-line-2) transparent; background: linear-gradient(180deg, rgba(12, 16, 25, 0.6), rgba(4, 6, 10, 0.2)); }
+.dci-side { min-height: 0; height: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--ci-line-2) transparent; background: linear-gradient(180deg, rgba(12, 16, 25, 0.6), rgba(4, 6, 10, 0.2)); }
 .dci-dossier { padding: 18px 22px 26px; animation: dci-in 0.22s ease-out; }
 @keyframes dci-in { from { opacity: 0; transform: translateX(10px); } to { opacity: 1; transform: none; } }
 .dci-empty { height: 100%; display: grid; place-content: center; text-align: center; color: var(--ci-ink-3); gap: 10px; }
@@ -224,7 +226,7 @@
 .dci-repeat .dci-short { flex: 0 0 90px; }
 
 /* ---------------------------------------------------------------- tactical net */
-.dci-body-net { display: block; overflow-y: auto; }
+.dci-body-net { display: block; overflow-y: auto; min-height: 0; }
 .dci-net { display: grid; grid-template-columns: 300px 1fr; min-height: 100%; }
 .dci-netpanel .dci-row { grid-template-columns: 1fr auto; }
 .dci-netpanel .dci-row dt { letter-spacing: 0.1em; text-transform: uppercase; }
@@ -277,3 +279,26 @@
 .dci-chat img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 1px solid #9fd6ff; flex: none; }
 .dci-chat p { margin: 2px 0 4px; font-size: 12px; }
 .dci-chat a { cursor: pointer; text-decoration: underline; }
+
+/* contact status */
+.dci-status-badge { --c: var(--ci-amber); display: inline-block; font-family: var(--ci-mono); font-size: 9.5px; font-weight: 500; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--c); padding: 1px 7px; border: 1px solid color-mix(in srgb, var(--c) 60%, transparent); border-radius: 3px;
+  background: color-mix(in srgb, var(--c) 12%, rgba(4, 6, 10, 0.9)); line-height: 1.5; }
+.dci-status-badge[data-status="missing"], .dci-status-text[data-status="missing"] { --c: var(--ci-amber); }
+.dci-status-badge[data-status="deceased"], .dci-status-text[data-status="deceased"] { --c: #c9d3e6; }
+.dci-status-badge[data-status="detained"], .dci-status-text[data-status="detained"] { --c: #ff9a6a; }
+.dci-status-badge[data-status="compromised"], .dci-status-text[data-status="compromised"] { --c: var(--att-hostile); }
+.dci-status-badge[data-status="turned"], .dci-status-text[data-status="turned"] { --c: #e58ad9; }
+.dci-status-card { font-size: 9px; padding: 1px 6px; }
+.dci-status-dh { align-self: flex-start; margin-top: 2px; }
+.dci-status-text { --c: var(--att-friendly); display: inline-flex; align-items: center; gap: 7px; }
+.dci-status-text i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.dci-card[data-status="deceased"] .dci-name { color: var(--ci-ink-2); text-decoration: line-through; text-decoration-color: rgba(201, 211, 230, 0.5); }
+.dci-ph[data-status="deceased"] img { filter: grayscale(1) brightness(0.45) contrast(1.1); }
+.dci-ph[data-status="deceased"] .dci-ring { border-color: #c9d3e6; border-style: solid; opacity: 0.45; }
+.dci-ph[data-status="deceased"]::before { content: ""; position: absolute; left: 50%; top: -4px; bottom: -4px; width: 1.5px; z-index: 1; background: #c9d3e6; transform: rotate(45deg); opacity: 0.8; }
+.dci-ph[data-status="missing"] .dci-ring { border-style: dashed; border-color: var(--ci-amber); }
+.dci-ph[data-status="missing"] img { filter: grayscale(0.6) brightness(0.7); }
+.dci-ph[data-status="detained"] .dci-ring { border-color: #ff9a6a; box-shadow: inset 0 0 0 3px rgba(4, 6, 10, 0.9), inset 0 0 0 4px rgba(255, 154, 106, 0.6); }
+.dci-ph[data-status="compromised"] .dci-ring { border-color: var(--att-hostile); }
+.dci-ph[data-status="turned"] .dci-ring { border-color: #e58ad9; }

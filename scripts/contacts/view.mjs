@@ -2,7 +2,7 @@
  * DSC Contact Index: HTML builders. Pure functions of their arguments (no Foundry), so the same markup
  * renders in Foundry and in the visual test harness.
  */
-import { TIERS, ATTITUDES, FACTIONS, FIELD_TIER, SECTIONS, NET_STATES, fmtLag } from "./model.mjs";
+import { TIERS, ATTITUDES, FACTIONS, FIELD_TIER, SECTIONS, NET_STATES, STATUSES, fmtLag } from "./model.mjs";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
 const para = (s) => esc(s).split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, "<br>")}</p>`).join("");
@@ -39,10 +39,15 @@ function redaction(size, t) {
     <em>${icon("lock")}${esc(t("Redacted"))}</em></div>`;
 }
 
+const statusOf = (p) => p.fields.status?.value ?? "active";
+const statusBadge = (p, t, cls = "") => {
+  const st = statusOf(p);
+  return st === "active" ? "" : `<span class="dci-status-badge ${cls}" data-status="${esc(st)}">${esc(t(`Status.${st}`))}</span>`;
+};
 const portrait = (p, cls = "") => {
   const att = p.fields.attitude?.value ?? "unknown";
   const img = p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" draggable="false">` : `<span class="dci-noimg">${icon("user")}</span>`;
-  return `<span class="dci-ph ${cls} ${p.tier === 1 ? "is-archival" : ""}" data-att="${esc(att)}">${img}<span class="dci-ring"></span></span>`;
+  return `<span class="dci-ph ${cls} ${p.tier === 1 ? "is-archival" : ""}" data-att="${esc(att)}" data-status="${esc(statusOf(p))}">${img}<span class="dci-ring"></span></span>`;
 };
 
 /* ------------------------------------------------------------------ cards */
@@ -50,13 +55,14 @@ const portrait = (p, cls = "") => {
 export function card(p, { t, selected, isNew }) {
   const fac = p.fields.faction?.value;
   return `<button type="button" class="dci-card ${selected ? "is-selected" : ""}" data-action="select" data-id="${esc(p.id)}"
-      data-tier="${p.tier}" aria-pressed="${selected ? "true" : "false"}">
+      data-tier="${p.tier}" data-status="${esc(statusOf(p))}" aria-pressed="${selected ? "true" : "false"}">
     ${portrait(p)}
     <span class="dci-card-text">
       <span class="dci-name">${esc(p.name)}</span>
       ${p.callsign && !p.name.includes(p.callsign) ? `<span class="dci-callsign">“${esc(p.callsign)}”</span>` : ""}
       <span class="dci-role">${esc(p.fields.role?.value ?? "")}</span>
       <span class="dci-card-foot">
+        ${statusBadge(p, t, "dci-status-card")}
         ${fac ? `<span class="dci-chip" data-fac="${esc(fac)}">${esc(t(`Fac.${fac}`))}</span>` : ""}
         ${p.onNet ? `<span class="dci-chip dci-chip-net" title="${esc(t("OnNet"))}">${icon("net")}</span>` : ""}
         ${p.gmHidden ? `<span class="dci-chip dci-chip-hidden" title="${esc(t("Gm.hidden"))}">${icon("eyeoff")}</span>` : ""}
@@ -110,6 +116,10 @@ export function dossier(p, ctx) {
   const gmAtt = gm ? `<select data-quick="attitude" aria-label="${esc(t("Gm.attitude"))}">${ATTITUDES.map((a) =>
     `<option value="${a}" ${a === gm.attitude ? "selected" : ""}>${esc(t(`Att.${a}`))}</option>`).join("")}</select>${gmEye("attitude", gm, t)}` : attTxt;
 
+  const st = statusOf(p);
+  const stHtml = gm ? `<select data-quick="status" aria-label="${esc(t("Gm.status"))}">${STATUSES.map((x) =>
+    `<option value="${x}" ${x === gm.status ? "selected" : ""}>${esc(t(`Status.${x}`))}</option>`).join("")}</select>`
+    : `<span class="dci-status-text" data-status="${esc(st)}"><i></i>${esc(t(`Status.${st}`))}</span>`;
   const uses = f.uses;
   const usesHtml = uses?.redacted ? redaction(uses.redacted, t) : uses?.value ? `<div class="dci-uses">
       <div class="dci-chips">${(uses.value.abilities ?? []).map((a) => `<span class="dci-chip dci-chip-use">${esc(a)}</span>`).join("")}</div>
@@ -142,7 +152,7 @@ export function dossier(p, ctx) {
       ${portrait(p, "dci-ph-lg")}
       <div class="dci-dh-text">
         <p class="dci-kicker">${esc(t("Title"))} · ${esc(p.id.toUpperCase())}</p>
-        <h2>${esc(p.name)}</h2>
+        <h2>${esc(p.name)}</h2>${statusBadge(p, t, "dci-status-dh")}
         ${p.callsign && !p.name.includes(p.callsign) ? `<p class="dci-callsign">“${esc(p.callsign)}”</p>` : ""}
         <p class="dci-role">${esc(f.role?.value ?? "")}</p>
         <div class="dci-chips">${fac ? `<span class="dci-chip" data-fac="${esc(fac)}">${esc(t(`Fac.${fac}`))}</span>` : ""}
@@ -151,6 +161,7 @@ export function dossier(p, ctx) {
       </div>
     </header>
     <dl class="dci-data">
+      ${dataRow(t("Lab.sts"), stHtml)}
       ${dataRow(t("Lab.clr"), `${gmTier}<span class="dci-tiername">${esc(tierName)}</span>`)}
       ${dataRow(t("Lab.att"), gmAtt)}
       ${dataRow(t("Lab.loc"), loc + (gm ? gmEye("place", gm, t) : ""))}
@@ -181,6 +192,7 @@ export function editor(c, { t, places, characters }) {
       ${txt("name", t("Gm.name"), c.name)}${txt("callsign", t("Gm.callsign"), c.callsign)}
       ${txt("role", t("Gm.role"), c.role)}
       <label class="dci-field"><span>${esc(t("Gm.portrait"))}</span><span class="dci-inline"><input type="text" name="img" value="${esc(c.img)}"><button type="button" class="dci-btn" data-action="pick-img">…</button></span></label>
+      <label class="dci-field"><span>${esc(t("Gm.status"))}</span><select name="status">${STATUSES.map((x) => opt(x, t(`Status.${x}`), c.status)).join("")}</select></label>
       <label class="dci-field"><span>${esc(t("Gm.faction"))}</span><select name="faction">${FACTIONS.map((x) => opt(x, t(`Fac.${x}`), c.faction)).join("")}</select></label>
       <label class="dci-field"><span>${esc(t("Gm.place"))}</span><select name="placePreset"><option value="">—</option>${places.map(([label], i) => opt(String(i), label, placeKnown ? String(places.indexOf(placeKnown)) : "")).join("")}<option value="custom" ${c.place.label && !placeKnown ? "selected" : ""}>${esc(t("Gm.placeLabel"))}…</option></select></label>
       ${txt("placeLabel", t("Gm.placeLabel"), c.place.label)}
@@ -278,6 +290,8 @@ export function shell(ctx) {
           <label class="dci-search">${icon("search")}<input type="search" data-filter="q" value="${esc(filters.q ?? "")}" placeholder="${esc(t("Search"))}" aria-label="${esc(t("Search"))}"></label>
           <select data-filter="faction" aria-label="${esc(t("Gm.faction"))}"><option value="">${esc(t("AllFactions"))}</option>${facOpts}</select>
           <select data-filter="tier" aria-label="${esc(t("Gm.tier"))}"><option value="0">${esc(t("AllTiers"))}</option>${tierOpts}</select>
+          <select data-filter="status" aria-label="${esc(t("Gm.status"))}"><option value="">${esc(t("AllStatuses"))}</option>${STATUSES.map((x) =>
+            `<option value="${x}" ${filters.status === x ? "selected" : ""}>${esc(t(`Status.${x}`))}</option>`).join("")}</select>
           <label class="dci-check"><input type="checkbox" data-filter="net" ${filters.net ? "checked" : ""}>${icon("net")}<span>${esc(t("OnNetOnly"))}</span></label>
         </div>
         <div class="dci-grid" role="list">${grid}</div>

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0
+
+- Contact Index: the contact list and the dossier now scroll independently, so long dossiers can be read to the end.
+- Contact status: Active, Missing, Deceased, Detained, Compromised (exposed or burned) and Turned (working for the other side). Each has its own badge and portrait treatment, can be filtered, and is shown to players from *Heard of*. Changing it adds a line to the contact's record; Missing, Deceased and Detained contacts leave the tactical net and can't rejoin until their status changes.
+
 ## 1.3.0
 
 - **Contact Index**: the party's contacts in a new window styled as a DSC intelligence terminal, in English and Brazilian Portuguese.

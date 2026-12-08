@@ -126,5 +126,15 @@
  "DCS.CI.Setting.limitHint": "How many contacts can be on the party's tactical net at once.",
  "DCS.CI.Key.open": "Open the Contact Index",
  "DCS.CI.Unnamed": "New contact",
- "DCS.CI.Storage.weak": "Couldn't create the GM-only compendium for the Contact Index; using a GM-only journal instead."
+ "DCS.CI.Storage.weak": "Couldn't create the GM-only compendium for the Contact Index; using a GM-only journal instead.",
+ "DCS.CI.Status.active": "Active",
+ "DCS.CI.Status.missing": "Missing",
+ "DCS.CI.Status.deceased": "Deceased",
+ "DCS.CI.Status.detained": "Detained",
+ "DCS.CI.Status.compromised": "Compromised",
+ "DCS.CI.Status.turned": "Turned",
+ "DCS.CI.Lab.sts": "STS",
+ "DCS.CI.AllStatuses": "Any status",
+ "DCS.CI.Gm.status": "Status",
+ "DCS.CI.Net.unavailable": "{name} can't join the net: {status}."
 }

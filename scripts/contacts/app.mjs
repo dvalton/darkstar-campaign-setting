@@ -3,7 +3,7 @@
  * Players read the published copy; the GM reads and edits the master list and can preview the player view.
  */
 import {
-  normalize, project, projectAll, search, lag, netStatus, canJoinNet, mergeSeed, fromActor, SECTIONS, FIELD_TIER
+  normalize, project, projectAll, search, lag, netStatus, canJoinNet, mergeSeed, fromActor, SECTIONS, FIELD_TIER, OFF_NET
 } from "./model.mjs";
 import { shell, dossier, editor, netView, esc } from "./view.mjs";
 import {
@@ -39,7 +39,7 @@ export class ContactIndex extends ApplicationV2 {
     return app.render({ force: true });
   }
 
-  state = { tab: "index", selected: null, filters: { q: "", faction: "", tier: 0, net: false }, gmView: "gm", editing: false };
+  state = { tab: "index", selected: null, filters: { q: "", faction: "", tier: 0, net: false, status: "" }, gmView: "gm", editing: false };
   contacts = [];
   draft = null;
 
@@ -137,7 +137,7 @@ export class ContactIndex extends ApplicationV2 {
       const body = p.fields.place?.value?.body;
       const l = body ? lag(body, party.body, date) : null;
       return { id: p.id, contact: true, name: p.name, img: p.img, place: p.fields.place?.value?.label ?? "",
-        lag: l?.oneWay ?? null, status: netStatus(l?.oneWay ?? null, state) };
+        lag: l?.oneWay ?? null, status: netStatus(l?.oneWay ?? null, state, p.fields.status?.value) };
     });
     return netView({ t, state, limit, team, contacts, gm: this.gmMode });
   }
@@ -217,6 +217,7 @@ export class ContactIndex extends ApplicationV2 {
     }
     switch (el.dataset.quick) {
       case "attitude": return this.mutate(this.contacts.find((c) => c.id === this.state.selected), (c) => { c.attitude = el.value; });
+      case "status": return this.mutate(this.contacts.find((c) => c.id === this.state.selected), (c) => setStatus(c, el.value));
       case "netState": await game.settings.set(MOD, "netState", el.value); return this.render();
       case "partyPlace": {
         const [label, body] = PLACES[Number(el.value)] ?? ["Earth", "earth"];
@@ -272,6 +273,7 @@ export class ContactIndex extends ApplicationV2 {
     if (!c) return;
     const want = on ?? !c.onNet;
     const limit = game.settings.get(MOD, "netLimit") ?? 6;
+    if (want && OFF_NET.has(c.status)) return ui.notifications.warn(t("Net.unavailable", { name: c.name, status: t(`Status.${c.status}`) }));
     if (want && !canJoinNet(this.contacts, id, limit)) return ui.notifications.warn(t("Net.full", { max: limit }));
     return this.mutate(c, (x) => { x.onNet = want; });
   }
@@ -286,6 +288,7 @@ export class ContactIndex extends ApplicationV2 {
     d.role = v("role").trim();
     d.img = v("img").trim();
     d.faction = v("faction");
+    d.status = v("status") || d.status;
     d.place = { label: v("placeLabel").trim() || null, body: v("placeBody") || null };
     for (const k of SECTIONS) d.sections[k] = v(`sections.${k}`);
     d.uses = {
@@ -312,7 +315,10 @@ export class ContactIndex extends ApplicationV2 {
   }
 
   async saveEditor() {
-    const d = normalize({ ...this.readEditor(), updated: Date.now() });
+    const read = this.readEditor();
+    const before = this.contacts.find((c) => c.id === read.id);
+    if (before && read.status !== before.status) { read.status = before.status; setStatus(read, this.element.querySelector("form.dci-editor [name='status']").value); }
+    const d = normalize({ ...read, updated: Date.now() });
     this.contacts = this.contacts.map((c) => (c.id === d.id ? d : c));
     await saveContacts(this.contacts);
     this.state.editing = false;
@@ -408,6 +414,14 @@ export class ContactIndex extends ApplicationV2 {
     const input = btn.closest(".dci-inline")?.querySelector("input");
     new FP({ type: "image", current: input?.value, callback: (path) => { if (input) input.value = path; } }).render(true);
   }
+}
+
+/** Change a contact's status, add a record line the party can read, and take them off the net if needed. */
+function setStatus(c, status) {
+  if (c.status === status) return;
+  c.status = status;
+  if (OFF_NET.has(status)) c.onNet = false;
+  c.log = [...(c.log ?? []), { t: new Date().toISOString().slice(0, 10), text: `${t("Lab.sts")}: ${t(`Status.${status}`)}`, tier: 1 }];
 }
 
 /** Scramble text into place, a short "decrypt" effect for newly revealed lines. */

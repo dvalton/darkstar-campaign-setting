@@ -11,10 +11,14 @@ export const ATTITUDES = ["hostile", "unfriendly", "indifferent", "friendly", "h
 export const FACTIONS = ["dsc", "federation", "military", "mars", "science", "media", "culture", "faith", "industry",
   "activism", "other"];
 export const NET_STATES = ["active", "delayed", "compromised"];
+/** What the party believes about a contact's situation. "Active" shows no badge. */
+export const STATUSES = ["active", "missing", "deceased", "detained", "compromised", "turned"];
+/** Statuses that take a contact off the tactical net and stop new members joining. */
+export const OFF_NET = new Set(["missing", "deceased", "detained"]);
 
 /** The tier from which players see each field. */
 export const FIELD_TIER = {
-  role: 1, faction: 1, profile: 1,
+  role: 1, faction: 1, profile: 1, status: 1,
   affiliations: 2, place: 2, attitude: 2,
   channel: 3, services: 3, uses: 3,
   motives: 4
@@ -43,8 +47,9 @@ export function normalize(raw = {}) {
     place: { label: c.place?.label ? str(c.place.label) : null, body: c.place?.body ? str(c.place.body) : null },
     tier: clampTier(c.tier ?? 1),
     attitude: ATTITUDES.includes(c.attitude) ? c.attitude : "indifferent",
+    status: STATUSES.includes(c.status) ? c.status : "active",
     hidden: !!c.hidden,
-    onNet: !!c.onNet,
+    onNet: !!c.onNet && !OFF_NET.has(c.status),
     sections,
     uses: {
       abilities: Array.isArray(uses.abilities) ? uses.abilities.map(str).filter(Boolean) : [],
@@ -83,6 +88,7 @@ export function project(raw, tier = raw?.tier) {
   const fields = {
     role: field("role", c.role),
     faction: field("faction", c.faction),
+    status: field("status", c.status),
     attitude: field("attitude", c.attitude),
     place: field("place", c.place),
     uses: field("uses", c.uses)
@@ -130,8 +136,8 @@ export function lag(contactBody, partyBody, date) {
 }
 
 /** Status of a member on the tactical net. Real time needs under two seconds of one-way delay. */
-export function netStatus(oneWay, state) {
-  if (state === "compromised") return "down";
+export function netStatus(oneWay, state, contactStatus = "active") {
+  if (state === "compromised" || OFF_NET.has(contactStatus)) return "down";
   if (oneWay == null) return "unknown";
   if (state === "delayed" || oneWay > 2) return "delayed";
   return "live";
@@ -145,6 +151,7 @@ export function canJoinNet(contacts, id, limit) {
   const list = contacts.map(normalize);
   const c = list.find((x) => x.id === id);
   if (!c) return false;
+  if (OFF_NET.has(c.status)) return false;
   if (c.onNet) return true;
   return list.filter((x) => x.onNet).length < Math.max(0, Number(limit) || 0);
 }
@@ -190,10 +197,11 @@ export function fmtLag(seconds) {
   return `${h.toFixed(1)} h`;
 }
 
-export function search(projections, { q = "", faction = "", tier = 0, net = false } = {}) {
+export function search(projections, { q = "", faction = "", tier = 0, net = false, status = "" } = {}) {
   const needle = q.trim().toLowerCase();
   return projections.filter((p) => {
     if (faction && p.fields.faction?.value !== faction) return false;
+    if (status && (p.fields.status?.value ?? "active") !== status) return false;
     if (tier && p.tier !== Number(tier)) return false;
     if (net && !p.onNet) return false;
     if (!needle) return true;

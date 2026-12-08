@@ -126,5 +126,15 @@
  "DCS.CI.Setting.limitHint": "Quantos contatos podem estar na rede tática do grupo ao mesmo tempo.",
  "DCS.CI.Key.open": "Abrir o Contact Index",
  "DCS.CI.Unnamed": "Novo contato",
- "DCS.CI.Storage.weak": "Não foi possível criar o compêndio do mestre para o Contact Index; usando um diário só do mestre."
+ "DCS.CI.Storage.weak": "Não foi possível criar o compêndio do mestre para o Contact Index; usando um diário só do mestre.",
+ "DCS.CI.Status.active": "Ativo",
+ "DCS.CI.Status.missing": "Desaparecido",
+ "DCS.CI.Status.deceased": "Falecido",
+ "DCS.CI.Status.detained": "Detido",
+ "DCS.CI.Status.compromised": "Comprometido",
+ "DCS.CI.Status.turned": "Virou a casaca",
+ "DCS.CI.Lab.sts": "STS",
+ "DCS.CI.AllStatuses": "Qualquer situação",
+ "DCS.CI.Gm.status": "Situação",
+ "DCS.CI.Net.unavailable": "{name} não pode entrar na rede: {status}."
 }
