@@ -1,0 +1,14 @@
+{
+  "_id": "KMbyVcWPimIqgfsX",
+  "_key": "!macros!KMbyVcWPimIqgfsX",
+  "name": "Contact Index",
+  "type": "script",
+  "command": "game.modules.get('darkstar-campaign-setting')?.api?.contacts?.open();",
+  "img": "icons/svg/book.svg",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "ownership": {
+    "default": 2
+  }
+}

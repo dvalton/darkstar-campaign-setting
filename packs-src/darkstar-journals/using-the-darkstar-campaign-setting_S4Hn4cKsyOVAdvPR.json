@@ -64,6 +64,26 @@
       "system": {}
     },
     {
+      "_id": "19WbeFS6GDcpfjED",
+      "_key": "!journal.pages!S4Hn4cKsyOVAdvPR.19WbeFS6GDcpfjED",
+      "name": "Contact Index",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The <strong>Contact Index</strong> (address-book button in the token controls, the Journal sidebar, the <em>Contact Index</em> macro or <kbd>Shift</kbd>+<kbd>C</kbd>) lists the people the party knows. The 33 NPCs of the setting are loaded the first time a GM opens the world, all at <em>Heard of</em>.</p>\n<ul><li><strong>Clearance</strong>: Heard of (name, portrait, role, public profile), Known (affiliations, whereabouts and signal delay, attitude), Close (contact channel, what they can do for the party, Will and Perception DCs), Active (motives and secrets). Everything above the party's clearance is shown redacted; the text never reaches the players' computers.</li><li><strong>GM view</strong>: click the four segments to set clearance, pick the attitude, reveal a single field or secret early (eye and switch icons), hide a contact, put it on the tactical net, or <em>Edit</em> everything. <em>Player view</em> shows exactly what the players see.</li><li><strong>New contacts</strong>: drag an actor into the window, use <em>Add to Contact Index</em> on an actor sheet or in the Actors sidebar, or click <em>New contact</em>.</li><li><strong>Characters who know more</strong>: in Edit, give a character a higher clearance with a contact; only that character's player sees the extra.</li><li><strong>Notes</strong>: each player has private notes per contact, and the party shares group notes.</li><li><strong>Tactical Net</strong>: the field team and the contacts on the net (limit in the module settings), with live, delayed or down status from the signal delay; set the channel to Compromised for jamming or a blackout.</li><li><strong>Party location</strong> (top right, GM view) drives the signal delay shown in every dossier.</li><li>Reveals post a short message in chat (can be turned off in settings). Export and import a backup from the toolbar.</li></ul>",
+        "format": 1
+      },
+      "sort": 400000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "system": {}
+    },
+    {
       "_id": "zWUcgjdnYFa1Uemv",
       "_key": "!journal.pages!S4Hn4cKsyOVAdvPR.zWUcgjdnYFa1Uemv",
       "name": "Tools",
@@ -76,7 +96,7 @@
         "content": "<ul><li><strong>Light-Lag Calculator</strong> — signal delay and travel time between bodies of the Solar System for the current game date, using the calendar of the world.</li><li><strong>Mission Retrieval</strong> — the DSC budget for the party's level and size (to level 20), and an eligibility check for any dropped item.</li><li><strong>Ancestry Migration</strong> — converts an existing character (for example a shirren built with the Player's Guide reskin) to a Darkstar ancestry and heritage, replacing ancestry feats one by one while keeping everything else.</li></ul>\n<p>All three are in the Darkstar Macros compendium and in the module's API (<code>game.modules.get('darkstar-campaign-setting').api</code>).</p>",
         "format": 1
       },
-      "sort": 400000,
+      "sort": 500000,
       "flags": {},
       "ownership": {
         "default": -1
@@ -96,7 +116,7 @@
         "content": "<p>The DSC Field Agent Guide used some Starfinder First Edition terms. They were converted: Mysticism → Occultism, Physical Science → Crafting, Analyze Data → Access Infosphere, Identify a Creature → Recall Knowledge; spell schools (removed by the remaster) were dropped; solarian “stellar mode” and “fully attuned” use SF2e attunement. Archetype feats of 12th level and above are new, because the guide covers levels 6–10 and the campaign runs to 20.</p>\n<p>Universal Basic Income (₡3,000/month) is setting flavour, not in-game income; the game uses Starfinder credits and Mission Retrieval.</p>",
         "format": 1
       },
-      "sort": 500000,
+      "sort": 600000,
       "flags": {},
       "ownership": {
         "default": -1

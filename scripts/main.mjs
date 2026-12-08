@@ -3,6 +3,9 @@
  */
 import { BODIES, PLACES, PROFILES, report, fmtDuration } from "./core/orbits.mjs";
 import { budget, eligibility, credits } from "./core/retrieval.mjs";
+import { gameDate } from "./core/gamedate.mjs";
+import { ContactIndex } from "./contacts/app.mjs";
+import { registerSettings as registerContactSettings, ensurePublic, loadContacts, publishedIndex, myExtras } from "./contacts/store.mjs";
 
 const MOD = "darkstar-campaign-setting";
 const SYS = () => game.system.id;
@@ -36,6 +39,11 @@ async function fromPack(pack, name) {
 /* ====================================================================== settings & setup */
 
 Hooks.once("init", () => {
+  registerContactSettings();
+  game.keybindings?.register(MOD, "openContacts", {
+    name: "DCS.CI.Key.open", editable: [{ key: "KeyC", modifiers: ["Shift"] }],
+    onDown: () => { if (game.ready) ContactIndex.open(); return true; }
+  });
   game.settings.register(MOD, "setupOffered", { scope: "world", config: false, type: Boolean, default: false });
   game.settings.register(MOD, "humansOnly", {
     name: "Humans only",
@@ -182,6 +190,13 @@ Hooks.on("createToken", (token) => {
 });
 
 Hooks.on("getSceneControlButtons", (controls) => {
+  const tokenGroup = controls.tokens ?? controls.find?.((c) => c.name === "token");
+  if (tokenGroup) {
+    const ci = { name: "dsc-contact-index", title: "DCS.CI.Title", icon: "fa-solid fa-address-book", button: true, order: 98,
+      visible: true, onChange: () => ContactIndex.open(), onClick: () => ContactIndex.open() };
+    if (Array.isArray(tokenGroup.tools)) tokenGroup.tools.push(ci);
+    else tokenGroup.tools[ci.name] = ci;
+  }
   if (!game.user.isGM) return;
   const tokens = controls.tokens ?? controls.find?.((c) => c.name === "token");
   if (!tokens) return;
@@ -192,21 +207,6 @@ Hooks.on("getSceneControlButtons", (controls) => {
 });
 
 /* ====================================================================== light-lag */
-
-function gameDate() {
-  const sc = globalThis.SimpleCalendar?.api;
-  try {
-    if (sc?.timestamp && sc?.timestampToDate) {
-      const d = sc.timestampToDate(sc.timestamp());
-      if (d && Number.isFinite(d.year)) return { year: d.year, month: d.month + 1, day: d.day + 1, hour: d.hour ?? 12 };
-    }
-  } catch { /* fall through to the core calendar */ }
-  const cal = game.time.calendar;
-  const c = cal?.timeToComponents?.(game.time.worldTime);
-  const zero = Number.isFinite(cal?.years?.yearZero) ? cal.years.yearZero : 0;
-  if (c) return { year: c.year + zero, month: (c.month ?? 0) + 1, day: (c.dayOfMonth ?? 0) + 1, hour: c.hour ?? 12 };
-  return { year: 2526, month: 1, day: 1, hour: 12 };
-}
 
 class LightLag extends ApplicationV2 {
   static DEFAULT_OPTIONS = {
@@ -427,6 +427,7 @@ Hooks.once("ready", async () => {
     gravityDialog,
     setGravity,
     lightLag: () => new LightLag().render({ force: true }),
+    contacts: contactsAPI(),
     retrieval: () => new Retrieval().render({ force: true }),
     migration
   };
@@ -434,5 +435,94 @@ Hooks.once("ready", async () => {
   if (isLeadGM()) {
     await applyPackVisibility(game.settings.get(MOD, "humansOnly"));
     if (!game.settings.get(MOD, "setupOffered")) setup();
+    await initContacts();
   }
 });
+
+/* ====================================================================== contact index */
+
+function contactsAPI() {
+  return Object.freeze({
+    open: (id) => ContactIndex.open(id),
+    openNet: () => ContactIndex.open(null, "net"),
+    /** GM: the full contact; players: what they can see. */
+    get: async (id) => (game.user.isGM ? (await loadContacts()).find((c) => c.id === id)
+      : (myExtras()[id] ?? publishedIndex().find((p) => p.id === id))) ?? null,
+    list: async () => (game.user.isGM ? loadContacts() : publishedIndex()),
+    addActor: async (actor) => {
+      if (!game.user.isGM) return null;
+      const app = ContactIndex.instance ?? new ContactIndex();
+      ContactIndex.instance = app;
+      return app.addActor(typeof actor === "string" ? await fromUuid(actor) : actor);
+    }
+  });
+}
+
+async function initContacts() {
+  try {
+    await ensurePublic();
+    if (!game.settings.get(MOD, "contactsSeeded")) {
+      const app = new ContactIndex();
+      await app.importSeed({ quiet: true });
+      await game.settings.set(MOD, "contactsSeeded", true);
+    }
+  } catch (err) {
+    console.error(`${MOD} | Contact Index setup failed`, err);
+  }
+}
+
+Hooks.on("createUser", () => { if (isLeadGM()) ensurePublic(); });
+
+let contactsRender;
+Hooks.on("updateJournalEntryPage", (page) => {
+  if (!page.parent?.getFlag?.(MOD, "contactIndex")) return;
+  const app = ContactIndex.instance;
+  if (!app?.rendered || game.user.isGM) return;
+  clearTimeout(contactsRender);
+  contactsRender = setTimeout(() => {
+    if (document.activeElement?.matches?.("[data-notes]")) return; // don't interrupt typing
+    app.render();
+  }, 250);
+});
+
+Hooks.on("renderJournalDirectory", (app, html) => {
+  const root = html instanceof HTMLElement ? html : html?.[0];
+  const bar = root?.querySelector(".header-actions");
+  if (!bar || bar.querySelector(".dci-open")) return;
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "dci-open";
+  b.innerHTML = `<i class="fa-solid fa-address-book"></i> ${game.i18n.localize("DCS.CI.Title")}`;
+  b.addEventListener("click", () => ContactIndex.open());
+  bar.append(b);
+});
+
+const addToIndex = {
+  name: "DCS.CI.AddToIndex", icon: '<i class="fa-solid fa-address-book"></i>',
+  condition: () => game.user.isGM,
+  callback: (li) => {
+    const el = li instanceof HTMLElement ? li : li?.[0];
+    const id = el?.dataset.entryId ?? el?.dataset.documentId;
+    const actor = game.actors.get(id);
+    if (actor) game.modules.get(MOD).api?.contacts?.addActor(actor);
+  }
+};
+Hooks.on("getActorContextOptions", (_app, options) => { options.push(addToIndex); });
+Hooks.on("getActorDirectoryEntryContext", (_html, options) => { options.push(addToIndex); });
+Hooks.on("getActorSheetHeaderButtons", (sheet, buttons) => {
+  if (!game.user.isGM) return;
+  buttons.unshift({ label: game.i18n.localize("DCS.CI.AddToIndex"), class: "dci-add", icon: "fa-solid fa-address-book",
+    onclick: () => game.modules.get(MOD).api?.contacts?.addActor(sheet.actor ?? sheet.document) });
+});
+Hooks.on("getHeaderControlsActorSheetV2", (sheet, controls) => {
+  if (!game.user.isGM) return;
+  controls.push({ icon: "fa-solid fa-address-book", label: "DCS.CI.AddToIndex",
+    onClick: () => game.modules.get(MOD).api?.contacts?.addActor(sheet.document) });
+});
+
+function wireChatLink(_msg, html) {
+  const root = html instanceof HTMLElement ? html : html?.[0];
+  root?.querySelector(".dci-chat-open")?.addEventListener("click", (ev) => { ev.preventDefault(); ContactIndex.open(ev.currentTarget.dataset.contact); });
+}
+Hooks.on("renderChatMessageHTML", wireChatLink);
+Hooks.on("renderChatMessage", wireChatLink);

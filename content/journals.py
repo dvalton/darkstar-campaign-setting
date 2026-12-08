@@ -87,6 +87,28 @@ def using(fld):
             "creatures without a fly Speed, active magboots, Float Fighter or a similar ability also gain the "
             "untethered condition. Feats such as Low-Gravity Frame, Float Fighter and Vacuum Combatant read the effect "
             "automatically.")),
+        ("Contact Index", html(
+            "The <strong>Contact Index</strong> (address-book button in the token controls, the Journal sidebar, the "
+            "<em>Contact Index</em> macro or <kbd>Shift</kbd>+<kbd>C</kbd>) lists the people the party knows. The 33 "
+            "NPCs of the setting are loaded the first time a GM opens the world, all at <em>Heard of</em>.",
+            "<ul><li><strong>Clearance</strong>: Heard of (name, portrait, role, public profile), Known (affiliations, "
+            "whereabouts and signal delay, attitude), Close (contact channel, what they can do for the party, Will and "
+            "Perception DCs), Active (motives and secrets). Everything above the party's clearance is shown redacted; "
+            "the text never reaches the players' computers.</li>"
+            "<li><strong>GM view</strong>: click the four segments to set clearance, pick the attitude, reveal a single "
+            "field or secret early (eye and switch icons), hide a contact, put it on the tactical net, or <em>Edit</em> "
+            "everything. <em>Player view</em> shows exactly what the players see.</li>"
+            "<li><strong>New contacts</strong>: drag an actor into the window, use <em>Add to Contact Index</em> on an "
+            "actor sheet or in the Actors sidebar, or click <em>New contact</em>.</li>"
+            "<li><strong>Characters who know more</strong>: in Edit, give a character a higher clearance with a contact; "
+            "only that character's player sees the extra.</li>"
+            "<li><strong>Notes</strong>: each player has private notes per contact, and the party shares group notes.</li>"
+            "<li><strong>Tactical Net</strong>: the field team and the contacts on the net (limit in the module settings), "
+            "with live, delayed or down status from the signal delay; set the channel to Compromised for jamming or a "
+            "blackout.</li>"
+            "<li><strong>Party location</strong> (top right, GM view) drives the signal delay shown in every dossier.</li>"
+            "<li>Reveals post a short message in chat (can be turned off in settings). Export and import a backup from "
+            "the toolbar.</li></ul>")),
         ("Tools", html(
             "<ul><li><strong>Light-Lag Calculator</strong> — signal delay and travel time between bodies of the Solar "
             "System for the current game date, using the calendar of the world.</li>"

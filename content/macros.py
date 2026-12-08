@@ -7,6 +7,7 @@ MACROS = [
     ("Mission Retrieval", "game.modules.get('darkstar-campaign-setting')?.api?.retrieval();", "icons/containers/boxes/crate-reinforced-grey.webp"),
     ("Ancestry Migration", "game.modules.get('darkstar-campaign-setting')?.api?.migration();", "icons/magic/life/heart-cross-strong-flame-purple-orange.webp"),
     ("Darkstar Setup", "game.modules.get('darkstar-campaign-setting')?.api?.setup();", "icons/sundries/documents/document-sealed-signatures-red.webp"),
+    ("Contact Index", "game.modules.get('darkstar-campaign-setting')?.api?.contacts?.open();", "icons/svg/book.svg"),
     ("Scene Gravity", "game.modules.get('darkstar-campaign-setting')?.api?.gravityDialog();", "icons/magic/movement/trail-streak-zigzag-yellow.webp"),
 ]
 

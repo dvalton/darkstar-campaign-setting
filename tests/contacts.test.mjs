@@ -1,0 +1,128 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import {
+  normalize, project, projectAll, projectExtras, mergeSeed, fromActor, canJoinNet, netStatus, lag, revealed, fmtLag,
+  search, FIELD_TIER, SECTIONS
+} from "../scripts/contacts/model.mjs";
+
+const ROOT = path.resolve(import.meta.dirname, "..");
+const seed = JSON.parse(fs.readFileSync(path.join(ROOT, "data/contacts-seed.json"), "utf8")).contacts;
+
+const SECRET = "The Admiral answers to no one";
+const sample = () => normalize({
+  id: "x", name: "Test Person", role: "Role text", faction: "military", tier: 1, attitude: "hostile",
+  place: { label: "Mars", body: "mars" },
+  sections: { profile: "Public profile", affiliations: "Affiliation text", channel: "Channel text",
+    services: "Services text", motives: "Motive text that is private" },
+  uses: { abilities: ["Request"], will: 30, perception: 28 },
+  secrets: [{ id: "s1", text: SECRET }, { id: "s2", text: "Second secret", reveal: true }],
+  log: [{ t: "1", text: "public log", tier: 1 }, { t: "2", text: "close log", tier: 3 }],
+  gmNotes: "GM ONLY NOTE", knownBy: { a1: 3 }
+});
+
+test("a projection never contains text above the party's tier", () => {
+  const c = sample();
+  for (let tier = 1; tier <= 4; tier++) {
+    const p = project(c, tier);
+    const json = JSON.stringify(p);
+    assert.ok(!json.includes("GM ONLY NOTE"), "GM notes never published");
+    for (const k of SECTIONS) {
+      const visible = FIELD_TIER[k] <= tier;
+      assert.equal(json.includes(c.sections[k]), visible, `${k} at tier ${tier}`);
+      if (!visible) assert.ok(p.fields[k].redacted, `${k} is redacted at tier ${tier}`);
+    }
+    assert.equal(json.includes(SECRET), tier >= 4);
+    assert.ok(json.includes("Second secret"), "a secret revealed early is visible at any tier");
+    assert.equal(json.includes("close log"), tier >= 3);
+    assert.equal(json.includes("mars"), tier >= 2, "whereabouts are Known-tier");
+    assert.equal(json.includes("hostile"), tier >= 2);
+  }
+});
+
+test("early reveals publish one field without raising the tier", () => {
+  const c = normalize({ ...sample(), reveal: { motives: true } });
+  const p = project(c, 1);
+  assert.equal(p.fields.motives.value, "Motive text that is private");
+  assert.ok(p.fields.channel.redacted);
+});
+
+test("hidden contacts are not published; extras go only to the owner of the character who knows more", () => {
+  const list = [sample(), normalize({ id: "h", name: "Hidden", hidden: true, sections: { profile: "nope" } })];
+  const pub = projectAll(list);
+  assert.deepEqual(pub.map((p) => p.id), ["x"]);
+  const extras = projectExtras(list, { a1: { name: "Syn", users: ["u1"] }, a2: { name: "Other", users: ["u2"] } });
+  assert.deepEqual(Object.keys(extras), ["u1"]);
+  assert.equal(extras.u1.x.tier, 3);
+  assert.equal(extras.u1.x.knownBy, "Syn");
+  assert.ok(!JSON.stringify(extras).includes(SECRET));
+});
+
+test("redaction size depends only on length classes", () => {
+  const p = project(normalize({ name: "a", sections: { motives: "x".repeat(300) } }), 1);
+  assert.equal(p.fields.motives.redacted, "l");
+  assert.ok(!JSON.stringify(p).includes("xxxx"));
+});
+
+test("revealed() lists fields and secrets that became visible", () => {
+  const c = sample();
+  assert.deepEqual(revealed(project(c, 1), project(c, 2)).sort(), ["affiliations", "attitude", "place"]);
+  assert.ok(revealed(project(c, 3), project(c, 4)).includes("secret:s1"));
+});
+
+test("tactical net limit and status", () => {
+  const list = [normalize({ id: "a", name: "A", onNet: true }), normalize({ id: "b", name: "B" }), normalize({ id: "c", name: "C" })];
+  assert.equal(canJoinNet(list, "b", 2), true);
+  assert.equal(canJoinNet(list, "b", 1), false);
+  assert.equal(canJoinNet(list, "a", 1), true, "already on the net");
+  assert.equal(netStatus(0.5, "active"), "live");
+  assert.equal(netStatus(120, "active"), "delayed");
+  assert.equal(netStatus(0.5, "compromised"), "down");
+  assert.equal(netStatus(null, "active"), "unknown");
+});
+
+test("light-lag between Earth and Mars is minutes, and unknown places give no number", () => {
+  const l = lag("mars", "earth", { year: 2526, month: 3, day: 14 });
+  assert.ok(l.oneWay > 180 && l.oneWay < 1400, String(l.oneWay));
+  assert.equal(lag(null, "earth", { year: 2526, month: 1, day: 1 }), null);
+  assert.equal(fmtLag(754), "12 min 34 s");
+});
+
+test("seed merge adds missing contacts at Heard of and never overwrites", () => {
+  const mine = normalize({ id: seed[0].id, name: "Edited", tier: 3 });
+  const { contacts, added } = mergeSeed([mine], seed);
+  assert.equal(added, seed.length - 1);
+  assert.equal(contacts.find((c) => c.id === seed[0].id).name, "Edited");
+  assert.ok(contacts.filter((c) => c.id !== seed[0].id).every((c) => c.tier === 1 && !c.hidden));
+});
+
+test("contacts made from actors get unique ids", () => {
+  const c = fromActor({ name: "Rook", uuid: "Actor.1" }, ["rook"]);
+  assert.equal(c.id, "rook-2");
+  assert.equal(c.tier, 1);
+});
+
+test("search filters by text, faction, tier and net", () => {
+  const p = projectAll(seed.map((s) => ({ ...s, tier: 1 })));
+  assert.equal(search(p, { q: "okoye" }).length, 1);
+  assert.ok(search(p, { faction: "dsc" }).length === 5);
+});
+
+test("seed: all 33 setting NPCs, fully filled, linked to their actors and portraits", () => {
+  assert.equal(seed.length, 33);
+  const npcDir = path.join(ROOT, "packs-src/darkstar-npcs");
+  const actorIds = new Set(fs.readdirSync(npcDir).filter((f) => !f.startsWith("folder-"))
+    .map((f) => JSON.parse(fs.readFileSync(path.join(npcDir, f), "utf8"))._id));
+  const ids = new Set();
+  for (const s of seed) {
+    const c = normalize(s);
+    assert.ok(!ids.has(c.id), `unique id ${c.id}`); ids.add(c.id);
+    for (const k of SECTIONS) assert.ok(c.sections[k].length > 10, `${c.name}: ${k}`);
+    assert.ok(c.role, `${c.name}: role`);
+    assert.ok(c.secrets.length >= 1, `${c.name}: secrets`);
+    assert.ok(c.uses.will > 10 && c.uses.perception > 10, `${c.name}: DCs`);
+    assert.ok(actorIds.has(c.actor.split(".").pop()), `${c.name}: actor link`);
+    assert.ok(fs.existsSync(path.join(ROOT, c.img.replace("modules/darkstar-campaign-setting/", ""))), `${c.name}: portrait`);
+  }
+});

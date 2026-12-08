@@ -16,5 +16,8 @@ for name in MODULES:
 import images  # noqa: E402
 
 print("images applied:", images.apply())
+import contacts  # noqa: E402
+
+print("contacts seeded:", contacts.build())
 counts = write_packs(os.path.join(ROOT, "packs-src"))
 print(counts)

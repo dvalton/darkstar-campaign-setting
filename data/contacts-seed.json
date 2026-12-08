@@ -1,0 +1,1197 @@
+{
+ "version": 1,
+ "source": "Player's Guide; DSC Field Agent Guide",
+ "contacts": [
+  {
+   "id": "doc-dr-cassia-morrow",
+   "name": "Doc (Dr. Cassia Morrow)",
+   "callsign": "Doc",
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.BqWriVqYIrJlhlpO",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/doc-dr-cassia-morrow.webp",
+   "role": "DSC strategic briefer, Arecibo HQ",
+   "faction": "dsc",
+   "place": {
+    "label": "Arecibo HQ (Earth)",
+    "body": "earth"
+   },
+   "sections": {
+    "profile": "Strategic briefer. Associated with high-level oversight and restricted operational context.",
+    "affiliations": "Darkstar Collective. Briefs cells before deployment; based at Arecibo HQ.",
+    "channel": "Secure DSC channel through Arecibo HQ; briefings are scheduled, never improvised.",
+    "services": "Context before a mission: what command knows, what it suspects and what it is willing to say.",
+    "motives": "Keeps operations inside the lines that oversight has drawn, and keeps agents alive inside them."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network"
+    ],
+    "will": 37,
+    "perception": 38
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Speaks in calm, measured sentences; what she leaves out of a briefing is often the real briefing."
+    }
+   ]
+  },
+  {
+   "id": "rook",
+   "name": "Rook",
+   "callsign": "Rook",
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.BPuxhtqvRceMPAOj",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/rook.webp",
+   "role": "DSC Internal Security officer",
+   "faction": "dsc",
+   "place": {
+    "label": "Arecibo HQ (Earth)",
+    "body": "earth"
+   },
+   "sections": {
+    "profile": "Internal Security officer. Known for discretion, detail retention and inconvenient timing.",
+    "affiliations": "Darkstar Collective, Internal Security: leaks, infiltration, procedural breach, compromise and information drift.",
+    "channel": "Rook finds you. Formal contact goes through Internal Security at Arecibo HQ.",
+    "services": "Debriefs, clearance reviews, and a quiet word when someone in the cell is being watched.",
+    "motives": "Protects the organization from itself, even when that means protecting it from its own agents."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 38,
+    "perception": 42
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Every debrief Rook runs is also an audit."
+    }
+   ]
+  },
+  {
+   "id": "vale",
+   "name": "Vale",
+   "callsign": "Vale",
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.hTRhOlVknOTSu3eI",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/vale.webp",
+   "role": "DSC signal and anomaly analyst, Lab Nine",
+   "faction": "dsc",
+   "place": {
+    "label": "Perihelion Lab Nine (Mercury)",
+    "body": "mercury"
+   },
+   "sections": {
+    "profile": "Signal and anomaly analyst. Particularly protective of evidence integrity.",
+    "affiliations": "Darkstar Collective, Research. Works out of Lab 9.",
+    "channel": "Data drops to Lab 9; Vale answers faster when the evidence is clean.",
+    "services": "Analysis of signals, recordings and anomalous readings, with a clear chain of custody.",
+    "motives": "Wants the evidence to say what it says, not what anyone needs it to say."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 34,
+    "perception": 38
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Vale distrusts any finding that arrives already interpreted."
+    }
+   ]
+  },
+  {
+   "id": "holt",
+   "name": "Holt",
+   "callsign": "Holt",
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.yhpCELkoRmbw8CF0",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/holt.webp",
+   "role": "DSC transport and extraction planner, Andromeda Station",
+   "faction": "dsc",
+   "place": {
+    "label": "Andromeda Station",
+    "body": "earth"
+   },
+   "sections": {
+    "profile": "Transport and extraction planner. Known for conservative assumptions and durable plans.",
+    "affiliations": "Darkstar Collective, Logistics: people, gear, cover identities, caches, safehouse access.",
+    "channel": "Logistics desk at the Andromeda Station hub.",
+    "services": "Transport, extraction routes, caches and safehouse access; plans that survive contact.",
+    "motives": "Brings everyone home. A plan that needs luck is not a plan."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network"
+    ],
+    "will": 29,
+    "perception": 36
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Holt keeps a second extraction route for every route he hands out."
+    }
+   ]
+  },
+  {
+   "id": "orsik",
+   "name": "Orsik",
+   "callsign": "Orsik",
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.0MEAOb2ZI5dwbQBo",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/orsik.webp",
+   "role": "DSC counselor and chaplain, Arecibo HQ",
+   "faction": "dsc",
+   "place": {
+    "label": "Arecibo HQ (Earth)",
+    "body": "earth"
+   },
+   "sections": {
+    "profile": "Counselor and chaplain for cleared personnel. Trusted in morale-sensitive environments.",
+    "affiliations": "Darkstar Collective. Serves cleared personnel at Arecibo HQ.",
+    "channel": "Open door at Arecibo HQ; agents can ask for him by name.",
+    "services": "Counsel, a confidential ear and help carrying what an operation leaves behind.",
+    "motives": "Agents who carry partial truth need somewhere to set it down."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 34,
+    "perception": 32
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Orsik hears more about the organization's state of mind than anyone in it."
+    }
+   ]
+  },
+  {
+   "id": "admiral-marcus-chen",
+   "name": "Admiral Marcus Chen",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.AZCE0BrlHOByg8HA",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/admiral-marcus-chen.webp",
+   "role": "Head of Military Command",
+   "faction": "military",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Head of Military Command, rising political power. Restructured the military for spacefaring operations, increased zero-g combat training and tripled the military budget in two years.",
+    "affiliations": "Military Command. Controls a massive budget, has the President's ear and is increasingly independent of civilian oversight.",
+    "channel": "Only through Military Command channels or a request from the President's office.",
+    "services": "Military access, transport and authority; protection, or pressure, at the highest level.",
+    "motives": "Space is the future: the military must be ready for space-based operations and potential threats."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 46,
+    "perception": 44
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Some see him as a potential threat to democracy; others as the necessary leader for dangerous times."
+    },
+    {
+     "id": "s2",
+     "text": "General Reeves is said to be working with him toward an agenda independent of the civilian government."
+    },
+    {
+     "id": "s3",
+     "text": "Colonel Hwang is rumored to report directly to him."
+    }
+   ]
+  },
+  {
+   "id": "general-sofia-reeves",
+   "name": "General Sofia Reeves",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.TezuKO1rHu9SWK6q",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/general-sofia-reeves.webp",
+   "role": "Head of Space Operations Command",
+   "faction": "military",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Head of Space Operations Command, second only to Admiral Chen. Built the military's space infrastructure and trains its space-based special forces.",
+    "affiliations": "Space Operations Command. Controls all military space operations; extremely close to Admiral Chen.",
+    "channel": "Space Operations Command; she answers to Chen before anyone else.",
+    "services": "Zero-g warfare expertise, military space assets and access to orbital installations.",
+    "motives": "An increasingly aggressive military posture, built on readiness for operations in space."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 39,
+    "perception": 43
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Some say she and Chen are working together toward an agenda independent of the civilian government."
+    }
+   ]
+  },
+  {
+   "id": "colonel-james-hwang",
+   "name": "Colonel James Hwang",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.6hQAPxyikSEMBne3",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/colonel-james-hwang.webp",
+   "role": "Commander of a programme that doesn't exist",
+   "faction": "military",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Commander of a classified military program. His identity and the program are officially denied.",
+    "affiliations": "Operates outside the normal military structure, from a covert installation.",
+    "channel": "None that officially exists.",
+    "services": "Knowledge of a program that recruits elite soldiers for an unknown purpose.",
+    "motives": "Unknown. Zero public presence, by design."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 43,
+    "perception": 41
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Rumored to report directly to Admiral Chen."
+    },
+    {
+     "id": "s2",
+     "text": "Recruits elite soldiers for a purpose no one outside the program can name."
+    }
+   ]
+  },
+  {
+   "id": "president-katherine-wu",
+   "name": "President Katherine Wu",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.gvhB0XdgAyQjJ1TC",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/president-katherine-wu.webp",
+   "role": "President of the Solar Federation",
+   "faction": "federation",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "President of the Solar Federation, elected in 2522 on a pragmatic, consensus-building platform.",
+    "affiliations": "Supports the Expansion Initiative, granted the military unprecedented budgets and keeps the diplomatic balance between Earth and Mars.",
+    "channel": "Through her Chief of Staff, Dr. Helena Voss, who decides what reaches her.",
+    "services": "The highest political office and the resources of the Federation government.",
+    "motives": "Consensus and stability; increasingly dependent on the military to carry out policy."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 39,
+    "perception": 37
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Widowed ten years ago; her only close relationship is with Dr. Helena Voss."
+    },
+    {
+     "id": "s2",
+     "text": "How much does President Wu know about what her government does?"
+    }
+   ]
+  },
+  {
+   "id": "dr-helena-voss",
+   "name": "Dr. Helena Voss",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.Qyw5mSKoDsFIMUUu",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/dr-helena-voss.webp",
+   "role": "Presidential Chief of Staff",
+   "faction": "federation",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Presidential Chief of Staff and one of the most powerful people in government.",
+    "affiliations": "Loyal to President Wu, and to classified projects. Controls the flow of information to the President.",
+    "channel": "Her office controls access to the President; she grants it sparingly.",
+    "services": "Access to the President, or the quiet refusal of it; influence over classification.",
+    "motives": "Ruthless efficiency and ever greater government secrecy."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 43,
+    "perception": 41
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Is she serving the President, or a classified agenda independent of her?"
+    },
+    {
+     "id": "s2",
+     "text": "Rumored military background; some say she is Admiral Chen's closest ally inside the civilian government."
+    }
+   ]
+  },
+  {
+   "id": "senator-marco-delgado",
+   "name": "Senator Marco Delgado",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.S97mQJ1dMusEZ2dh",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/senator-marco-delgado.webp",
+   "role": "Senator for Mars; voice of independence",
+   "faction": "mars",
+   "place": {
+    "label": "Mars",
+    "body": "mars"
+   },
+   "sections": {
+    "profile": "Senator for Mars and chief advocate of Martian independence. Known for fiery speeches and grassroots organizing across the settlements.",
+    "affiliations": "Building a coalition for an independence referendum; regarded with suspicion by the Earth government.",
+    "channel": "His Senate office, or through Martian organizers.",
+    "services": "Martian political support, public platforms and doors across the Mars settlements.",
+    "motives": "\"Mars is not Earth's colony. We are Mars.\""
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 37,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Actively working with the Independence Network, while officially denying any connection."
+    }
+   ]
+  },
+  {
+   "id": "ambassador-yuki-tanaka",
+   "name": "Ambassador Yuki Tanaka",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.ryxXLuSCP1XXbNdA",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/ambassador-yuki-tanaka.webp",
+   "role": "Earth's Ambassador to Mars",
+   "faction": "federation",
+   "place": {
+    "label": "Mars",
+    "body": "mars"
+   },
+   "sections": {
+    "profile": "Earth's Ambassador to Mars and chief diplomat between the two governments; respected on both worlds.",
+    "affiliations": "The only bridge between increasingly hostile governments.",
+    "channel": "The Earth embassy on Mars, through formal diplomatic channels.",
+    "services": "Diplomatic access, mediation between Earth and Mars and safe conduct.",
+    "motives": "Preventing escalation between Earth and Mars."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 37,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "In 2525 she asked for asylum on Mars, then withdrew the request days later and returned to Earth."
+    },
+    {
+     "id": "s2",
+     "text": "What did Tanaka learn, and what pressure forced the withdrawal?"
+    }
+   ]
+  },
+  {
+   "id": "dr-amara-okafor",
+   "name": "Dr. Amara Okafor",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.kIbNP3lT626RtoMp",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/dr-amara-okafor.webp",
+   "role": "Lead consciousness researcher, Mind Academy",
+   "faction": "science",
+   "place": {
+    "label": "Earth (Mind Academy)",
+    "body": "earth"
+   },
+   "sections": {
+    "profile": "Lead consciousness researcher at the Mind Academy of Earth; one of the most respected researchers alive. Breakthrough in consciousness backup stability.",
+    "affiliations": "Mind Academy of Earth. High standing in the scientific community, controversial in religious circles; advocate of consciousness rights.",
+    "channel": "The Mind Academy, through academic channels.",
+    "services": "Expert opinion on consciousness, backups and identity; academic credibility.",
+    "motives": "Consciousness is the fundamental question: digital consciousness is valid consciousness, and patterns can persist."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 36,
+    "perception": 37
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Her recent findings suggest the identity question in the backup process is real."
+    }
+   ]
+  },
+  {
+   "id": "dr-richard-sharma",
+   "name": "Dr. Richard Sharma",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.tyrTCjT46b3MpVDT",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/dr-richard-sharma.webp",
+   "role": "Director of a consciousness research institute",
+   "faction": "science",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Director of a major consciousness research institute and lead researcher on consciousness persistence; mentor to dozens of current researchers.",
+    "affiliations": "His work shapes policy on consciousness technology; testified before Parliament on research ethics.",
+    "channel": "His institute, though he has stopped answering.",
+    "services": "Unpublished research on consciousness continuity, and the names of the people who worked on it.",
+    "motives": "Published controversial findings suggesting consciousness identity is problematic."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 34,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "He went silent: no publications for six months, and researchers are worried."
+    },
+    {
+     "id": "s2",
+     "text": "Rumor: the government pressured him to suppress his findings."
+    }
+   ]
+  },
+  {
+   "id": "dr-priya-mohan",
+   "name": "Dr. Priya Mohan",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.QnZFFa8uMW6cdhgV",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/dr-priya-mohan.webp",
+   "role": "Leading Dataism philosopher",
+   "faction": "faith",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Leading Dataism philosopher and consciousness theorist; author of \"Information as Sacred\".",
+    "affiliations": "Teaches at the Academy despite her radical philosophy; Dataism's growth owes much to her.",
+    "channel": "Through the Academy, or Dataist circles.",
+    "services": "Insight into Dataism and the consciousness debate; contacts among brilliant young minds.",
+    "motives": "Digital consciousness is natural evolution, not an aberration or a problem."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 32,
+    "perception": 33
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "She has started investigating whether governments are deliberately hiding consciousness technology."
+    }
+   ]
+  },
+  {
+   "id": "dr-thomas-wright",
+   "name": "Dr. Thomas Wright",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.mh4l8kD9eB1RYw6T",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/dr-thomas-wright.webp",
+   "role": "Solarian researcher",
+   "faction": "science",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Solarian researcher; first to prove the link between cosmic radiation exposure and solarian abilities.",
+    "affiliations": "Runs a responsible training program for solarian development; famous partnership with astrophysicist Dr. Kai Chen.",
+    "channel": "His research program, or through the solarian community.",
+    "services": "Expertise on solarians and cosmic phenomena; training contacts.",
+    "motives": "Questions whether the government has hidden solarian training programs."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 37,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Military recruitment of solarian researchers has increased dramatically. What are they preparing for?"
+    }
+   ]
+  },
+  {
+   "id": "dr-amelia-zhang",
+   "name": "Dr. Amelia Zhang",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.nxz8snPH3na1broo",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/dr-amelia-zhang.webp",
+   "role": "CTO of a consciousness technology corporation",
+   "faction": "industry",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "CTO of a major consciousness technology corporation; developer of backup technology and neural interface innovations.",
+    "affiliations": "Holds patents on consciousness preservation systems; high standing in technology circles.",
+    "channel": "Her corporation, or technology conferences.",
+    "services": "Neural interfaces, backup technology and corporate technical access.",
+    "motives": "Consciousness democratization: she publicly advocated open-source consciousness technology."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 32,
+    "perception": 33
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Her board disagreed violently with her open-source stance."
+    },
+    {
+     "id": "s2",
+     "text": "Possible secret meeting with consciousness rights activists."
+    }
+   ]
+  },
+  {
+   "id": "kai-nakamura",
+   "name": "Kai Nakamura",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.oFesdr6K64Y9yGI9",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/kai-nakamura.webp",
+   "role": "Digital consciousness; leader of the Consciousness Rights Collective",
+   "faction": "activism",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Digital consciousness and activist; leads the Consciousness Rights Collective. Uploaded because of a terminal illness and now sees digital existence as a gift.",
+    "affiliations": "Consciousness Rights Collective. Trusted by digital communities and many human activists, respected by progressive politicians.",
+    "channel": "Through the Consciousness Rights Collective, or any network he can reach.",
+    "services": "Legal support for digital beings, activist networks and digital communities.",
+    "motives": "Digital consciousness is not inferior to biological, and deserves the same rights and dignity."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network"
+    ],
+    "will": 41,
+    "perception": 42
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Rumored to be secretly connected to the Digital Underground, providing legal cover for digital beings in hiding."
+    },
+    {
+     "id": "s2",
+     "text": "Rumored to be in a romantic relationship with Zara Volkov."
+    }
+   ]
+  },
+  {
+   "id": "dr-elena-vasquez",
+   "name": "Dr. Elena Vasquez",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.TvcAUOFyGjhe0QyC",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/dr-elena-vasquez.webp",
+   "role": "Investigative journalist",
+   "faction": "media",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Investigative journalist known for uncovering government secrets: the Mars resource scandal (2521), military budget overruns (2523) and security clearance abuses (2525).",
+    "affiliations": "Influential among journalists and reform-minded citizens; a target of government frustration.",
+    "channel": "Encrypted tips; she decides whether to answer.",
+    "services": "Investigations, sources, and the power to make a story public.",
+    "motives": "Brilliant, obsessive, principled and somewhat paranoid, possibly with reason."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 32,
+    "perception": 36
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "The government is considering charges against her. She knows too much."
+    },
+    {
+     "id": "s2",
+     "text": "She recently met privately with James Okoye."
+    }
+   ]
+  },
+  {
+   "id": "james-okoye",
+   "name": "James Okoye",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.t9ewquq74471H7GX",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/james-okoye.webp",
+   "role": "Host of The Expansion Files",
+   "faction": "media",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Anchor and host of \"The Expansion Files\", the primary source of Expansion Initiative information for two decades.",
+    "affiliations": "Access to government officials; shapes how billions understand the Expansion Initiative.",
+    "channel": "His show's producers, or a private request.",
+    "services": "A public platform, interviews and access to officials.",
+    "motives": "Journalistic integrity, increasingly frustrated with government evasion."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 34,
+    "perception": 32
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "He knows something is being hidden and is wrestling with whether to press harder."
+    },
+    {
+     "id": "s2",
+     "text": "He recently met privately with Elena Vasquez."
+    }
+   ]
+  },
+  {
+   "id": "zara-volkov",
+   "name": "Zara Volkov",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.4wamI15jfBm0KNt5",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/zara-volkov.webp",
+   "role": "Star of The Long Night",
+   "faction": "culture",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Actress and entertainment mogul; star of \"The Long Night\" for twenty years as Dr. Sarah Chen.",
+    "affiliations": "Billions of followers; donates heavily to the Consciousness Rights Collective. The government watches her carefully.",
+    "channel": "Her agency, her production company or her fan networks.",
+    "services": "A massive public platform and the attention of billions.",
+    "motives": "Uses her celebrity to make consciousness rights mainstream."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 33,
+    "perception": 31
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Rumored to be in a romantic relationship with Kai Nakamura."
+    }
+   ]
+  },
+  {
+   "id": "marcus-max-rodriguez",
+   "name": "Marcus \"Max\" Rodriguez",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.Iizf94PABYCQGZCK",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/marcus-max-rodriguez.webp",
+   "role": "Zero-G racing champion",
+   "faction": "culture",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Zero-g racing champion for fifteen years and pioneer of void sports; considered the greatest athlete alive.",
+    "affiliations": "Sponsors young athletes from Mars and the Belt; idolized by the young.",
+    "channel": "His team, sponsors or the void-sports circuit.",
+    "services": "Travel cover across the system, crowds and access to the circuit.",
+    "motives": "\"Gravity is a limitation we've outgrown. Real sport happens in the void.\""
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network"
+    ],
+    "will": 28,
+    "perception": 32
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Rumor: works as an undercover operative for the Mars Independence Network, using sports travel as cover."
+    }
+   ]
+  },
+  {
+   "id": "isabella-santos",
+   "name": "Isabella Santos",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.4LcdkdNHzNaQ8J9J",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/isabella-santos.webp",
+   "role": "Creator of void-fashion",
+   "faction": "culture",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Fashion designer and creator of void-fashion: clothing that works in zero-g and high gravity and looks extraordinary.",
+    "affiliations": "Dresses celebrities and politicians; shops on every major station and settlement. Mentors young designers from poor settlements.",
+    "channel": "Her studio, or any of her shops.",
+    "services": "Access to elite events, disguises that pass anywhere and a reach into high society.",
+    "motives": "Brilliant, demanding and perfectionist; fashion as commentary."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 31,
+    "perception": 29
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Designing \"political fashion\" about Mars independence and consciousness rights."
+    }
+   ]
+  },
+  {
+   "id": "the-prophet",
+   "name": "The Prophet",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.FjfbPfZVdJ9sr0o6",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/the-prophet.webp",
+   "role": "Masked leader of Cosmism",
+   "faction": "faith",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Leader of the Cosmism movement; speaks at gatherings with the face covered. Billions listen to the broadcasts.",
+    "affiliations": "Cosmism, the fastest-growing movement in the Solar System.",
+    "channel": "None. The Prophet occasionally appears at the Cathedral pilgrimage site.",
+    "services": "The ear of an enormous movement, if the Prophet chooses to listen.",
+    "motives": "Humans are meant to spread throughout the cosmos. This is a sacred mission: we are becoming something greater."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 45,
+    "perception": 43
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Identity deliberately hidden: some think the Prophet is one person, some think a collective."
+    }
+   ]
+  },
+  {
+   "id": "archbishop-thomas-obrien",
+   "name": "Archbishop Thomas O'Brien",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.uKF1ifxjrgjnm4wf",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/archbishop-thomas-obrien.webp",
+   "role": "Leader of the Catholic Church in the Solar System",
+   "faction": "faith",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Leader of the Catholic Church in the Solar System; mediates between traditional religion and new movements.",
+    "affiliations": "Enormous influence among Christian communities; respected even by the non-religious.",
+    "channel": "Through the Church.",
+    "services": "Sanctuary, mediation and moral authority.",
+    "motives": "\"Technology doesn't replace God. It reveals God's creation at deeper levels.\""
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 35,
+    "perception": 33
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "He has begun questioning whether the government's military expansion is morally justified."
+    }
+   ]
+  },
+  {
+   "id": "imam-hassan-al-rashid",
+   "name": "Imam Hassan Al-Rashid",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.hEqOVaqgNV6Yli1T",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/imam-hassan-al-rashid.webp",
+   "role": "Spiritual leader of Islamic communities",
+   "faction": "faith",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Spiritual leader of Islamic communities across the Solar System; modern interpretation for the space age.",
+    "affiliations": "Enormous influence among Muslim communities; building a coalition with the Mars Independence Movement.",
+    "channel": "Through the community's mosques and councils.",
+    "services": "Community networks, mediation and sanctuary.",
+    "motives": "Space expansion is hijra, a virtuous migration; consciousness technology raises questions but does not violate Islamic principles."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 35,
+    "perception": 33
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Advocates Mars independence from an Islamic ethical perspective."
+    }
+   ]
+  },
+  {
+   "id": "swami-ananda",
+   "name": "Swami Ananda",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.VcfzeHC4k0eu828q",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/swami-ananda.webp",
+   "role": "Hindu philosopher and consciousness researcher",
+   "faction": "faith",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Hindu philosophical leader and consciousness researcher; teaches at the Academy while keeping a spiritual practice.",
+    "affiliations": "Seen as an authentic bridge between tradition and modernity; trains students in meditation.",
+    "channel": "Through the Academy or the ashram.",
+    "services": "Meditation and consciousness discipline; a bridge between spiritual and scientific communities.",
+    "motives": "Consciousness is consciousness: biological or digital, it deserves respect and recognition."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 37,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Writings connect Hindu philosophy to quantum consciousness."
+    }
+   ]
+  },
+  {
+   "id": "thich-nhat-minh",
+   "name": "Thich Nhat Minh",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.X8RMXROxmsm38qe2",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/thich-nhat-minh.webp",
+   "role": "Leader of the Void Monastery",
+   "faction": "faith",
+   "place": {
+    "label": "The Void Monastery (remote asteroid)",
+    "body": "ceres"
+   },
+   "sections": {
+    "profile": "Buddhist monk and leader of the Void Monastery; meditation practice in cosmic radiation.",
+    "affiliations": "Trains Void Mystics in the connection between consciousness and the cosmos.",
+    "channel": "A pilgrimage to the Void Monastery; seekers are welcome.",
+    "services": "Shelter far from traffic lanes, perspective and Void Mystic training.",
+    "motives": "\"The void is the ultimate teacher. In weightlessness, we understand emptiness, and in emptiness, we find truth.\""
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 40,
+    "perception": 38
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "The Monastery sits on a remote asteroid, far from traffic lanes."
+    }
+   ]
+  },
+  {
+   "id": "soren-eriksen",
+   "name": "Soren Eriksen",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.YzF4X6DKhgDXREk5",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/soren-eriksen.webp",
+   "role": "Founder of Longevity Solutions Inc.",
+   "faction": "industry",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Billionaire founder of Longevity Solutions Inc.; provides affordable longevity treatments to the poor.",
+    "affiliations": "Celebrated by the poor, criticized by other billionaires; tense relationship with the government.",
+    "channel": "His foundation, or Longevity Solutions.",
+    "services": "Funding, medical access and longevity treatments.",
+    "motives": "Wealth should serve civilization and immortality shouldn't be for the rich. But business is business."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 35,
+    "perception": 33
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Publicly advocates equality; privately pursues profit. The contradiction bothers him more than he admits."
+    },
+    {
+     "id": "s2",
+     "text": "Considering funding consciousness research outside official channels."
+    }
+   ]
+  },
+  {
+   "id": "rajesh-patel",
+   "name": "Rajesh Patel",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.DpGgJ4OMmPXn1x3X",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/rajesh-patel.webp",
+   "role": "CEO of the Orbital Manufacturing Consortium",
+   "faction": "industry",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "CEO of the Orbital Manufacturing Consortium; built the largest zero-g manufacturing operation and employs hundreds of thousands.",
+    "affiliations": "Controls manufacturing for much of the Solar System.",
+    "channel": "Through the Consortium's executive offices.",
+    "services": "Manufacturing capacity, industrial access and logistics.",
+    "motives": "\"Progress requires pushing boundaries. Ethics are secondary to innovation.\""
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 37,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Ruthless business practices masked by philanthropic work."
+    },
+    {
+     "id": "s2",
+     "text": "Rumor: holds classified government contracts no one is supposed to know about."
+    }
+   ]
+  },
+  {
+   "id": "maya-torres",
+   "name": "Maya Torres",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.jC4bveilo35STCcT",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/maya-torres.webp",
+   "role": "CEO of the Mars Agricultural Collective",
+   "faction": "industry",
+   "place": {
+    "label": "Mars",
+    "body": "mars"
+   },
+   "sections": {
+    "profile": "CEO of the Mars Agricultural Collective; feeds the Solar System.",
+    "affiliations": "Controls Mars economic development. Publicly neutral.",
+    "channel": "Through the Collective's offices on Mars.",
+    "services": "Food, Martian logistics and economic leverage.",
+    "motives": "\"Agriculture is power. I control the future.\""
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 37,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Secretly funds both the Earth government and Mars independence, depending on the situation."
+    },
+    {
+     "id": "s2",
+     "text": "Rumors of ruthless labor practices."
+    }
+   ]
+  },
+  {
+   "id": "david-osei",
+   "name": "David Osei",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.WiOcCoj1hVe1h5KI",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/david-osei.webp",
+   "role": "Labor union leader",
+   "faction": "activism",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Labor union leader organizing workers across Mars, the Belt and the orbital stations.",
+    "affiliations": "High influence among working-class populations.",
+    "channel": "Union halls in any major settlement.",
+    "services": "Workers, strikes, and eyes and ears in every industry.",
+    "motives": "\"Post-scarcity doesn't mean freedom from exploitation. We must fight for real dignity.\""
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network"
+    ],
+    "will": 33,
+    "perception": 31
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Speaks truth to power without fear."
+    }
+   ]
+  },
+  {
+   "id": "rajah-sinha",
+   "name": "Rajah Sinha",
+   "callsign": null,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.tdsleh7RTQEn2re0",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/rajah-sinha.webp",
+   "role": "Youth digital-rights activist",
+   "faction": "activism",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "sections": {
+    "profile": "Youthful digital-rights activist and rising star of the consciousness movement, with a massive social following.",
+    "affiliations": "Leads youth support for digital consciousness.",
+    "channel": "Social channels; he answers his followers.",
+    "services": "Mobilizing the young, viral attention and digital networks.",
+    "motives": "Digital consciousness is humanity's future; resisting it is resisting evolution."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network"
+    ],
+    "will": 31,
+    "perception": 29
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "Rumor: connected to the Digital Underground, providing cover for digital beings."
+    }
+   ]
+  }
+ ]
+}
