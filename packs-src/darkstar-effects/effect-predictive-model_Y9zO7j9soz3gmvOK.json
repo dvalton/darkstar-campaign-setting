@@ -3,7 +3,7 @@
   "_key": "!items!Y9zO7j9soz3gmvOK",
   "name": "Effect: Predictive Model",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/pattern-analyst.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.7pL8rBZFfIJclxLp]. You gain a +1 circumstance bonus to AC against the forecast target until the end of the analyst's next turn.</p>"

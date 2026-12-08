@@ -3,7 +3,7 @@
   "_key": "!items!huluznfZXYhTn9fy",
   "name": "Effect: Shock Entry",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/vanguard-interdictor.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.SLmzr8RpWrIZ7CRj]. –1 circumstance penalty to attack rolls until the start of its next turn.</p>"

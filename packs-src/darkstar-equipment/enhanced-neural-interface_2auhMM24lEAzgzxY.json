@@ -3,7 +3,7 @@
   "_key": "!items!2auhMM24lEAzgzxY",
   "name": "Enhanced Neural Interface",
   "type": "equipment",
-  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/enhanced-neural-interface.webp",
   "system": {
     "baseItem": null,
     "bulk": {

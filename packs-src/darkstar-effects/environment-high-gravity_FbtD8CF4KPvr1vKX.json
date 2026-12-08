@@ -3,7 +3,7 @@
   "_key": "!items!FbtD8CF4KPvr1vKX",
   "name": "Environment: High Gravity",
   "type": "effect",
-  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/environment/high-gravity.webp",
   "system": {
     "description": {
       "value": "<p>Sustained acceleration above about 2 g, or a heavy world. Creatures take a –10-foot circumstance penalty to all Speeds and can't High Jump or Long Jump more than half the normal distance. A hard burn above 3 g uses the @UUID[Compendium.darkstar-campaign-setting.darkstar-hazards.Actor.GzYQu6y4ZlYWjsfU]{High-G Burn} hazard.</p>"

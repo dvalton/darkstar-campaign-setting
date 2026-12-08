@@ -3,7 +3,7 @@
   "_key": "!items!nZxm9txHH4OL37IE",
   "name": "Belt Tinkerer",
   "type": "background",
-  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/belt-tinkerer.webp",
   "system": {
     "boosts": {
       "0": {

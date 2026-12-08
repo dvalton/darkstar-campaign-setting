@@ -3,7 +3,7 @@
   "_key": "!items!QZ6cZrc61ya47Uj2",
   "name": "Effect: Controlled Briefing",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/pattern-analyst.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.xmmYfB4zalWTWPVW]. The next time you roll initiative or Recall Knowledge about the briefed subject before the end of the day, you gain a +1 status bonus.</p>"

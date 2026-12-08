@@ -3,7 +3,7 @@
   "_key": "!items!Btdlegd0d39dD9py",
   "name": "Covering Barrage",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/class-feats/covering-barrage.webp",
   "system": {
     "actionType": {
       "value": "action"

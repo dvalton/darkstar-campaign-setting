@@ -443,14 +443,7 @@ def spells(ef):
         damage=dmg("killSwitch", "6d6", "electricity"),
         heightening={"type": "interval", "interval": 1, "damage": {"killSwitch": "2d6"}})
 
-    # Custom icons: the spell and its spell effect share the same art.
-    from lib import REG, MOD, slug as _slug
-    for name, doc in REG.docs[S].items():
-        icon = f"modules/{MOD}/assets/icons/spells/{_slug(name)}.webp"
-        doc["img"] = icon
-        eff = REG.docs[FX].get(f"Spell Effect: {name}")
-        if eff:
-            eff["img"] = icon
+    # Custom art for spells and their effects is applied in images.py.
 
 
 # =========================================================================== weapons

@@ -3,7 +3,7 @@
   "_key": "!items!T92FTOklTOC5TIrb",
   "name": "Environment: Standard Gravity",
   "type": "effect",
-  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/environment/standard-gravity.webp",
   "system": {
     "description": {
       "value": "<p>About 1 g: Earth, thrust gravity under a 1 g burn, or the floor of a large spin habitat. Normal rules apply. Martian humans take the speed penalty from Low-Gravity Frame.</p>"

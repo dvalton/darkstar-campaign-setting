@@ -3,7 +3,7 @@
   "_key": "!items!3qlIhpxNc9dfHLPz",
   "name": "Real Food (Luxury Meal)",
   "type": "equipment",
-  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/real-food-luxury-meal.webp",
   "system": {
     "baseItem": null,
     "bulk": {

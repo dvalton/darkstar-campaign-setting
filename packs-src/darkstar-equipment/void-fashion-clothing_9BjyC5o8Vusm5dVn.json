@@ -3,7 +3,7 @@
   "_key": "!items!9BjyC5o8Vusm5dVn",
   "name": "Void-Fashion Clothing",
   "type": "equipment",
-  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/void-fashion-clothing.webp",
   "system": {
     "baseItem": null,
     "bulk": {

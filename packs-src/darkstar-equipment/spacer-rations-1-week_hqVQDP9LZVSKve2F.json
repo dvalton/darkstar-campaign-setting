@@ -3,7 +3,7 @@
   "_key": "!items!hqVQDP9LZVSKve2F",
   "name": "Spacer Rations (1 week)",
   "type": "equipment",
-  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/spacer-rations.webp",
   "system": {
     "baseItem": null,
     "bulk": {

@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "kZD63PndicegG5ZD",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/dr-helena-voss.webp",
   "effects": [],
   "items": [
     {
@@ -205,7 +205,10 @@
   "prototypeToken": {
     "name": "Dr. Helena Voss",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/dr-helena-voss.webp"
+    }
   },
   "system": {
     "abilities": {

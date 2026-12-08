@@ -3,7 +3,7 @@
   "_key": "!items!qKc2eTts77m8cJVq",
   "name": "Total Picture",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/pattern-analyst.webp",
   "system": {
     "actionType": {
       "value": "passive"

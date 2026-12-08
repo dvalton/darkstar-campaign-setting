@@ -3,14 +3,17 @@
   "_key": "!actors!rNgetYdRpfMEea8s",
   "name": "High-G Burn (8)",
   "type": "hazard",
-  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/hazards/high-g-burn.webp",
   "folder": null,
   "flags": {},
   "effects": [],
   "items": [],
   "prototypeToken": {
     "name": "High-G Burn (8)",
-    "actorLink": false
+    "actorLink": false,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/icons/hazards/high-g-burn.webp"
+    }
   },
   "system": {
     "attributes": {

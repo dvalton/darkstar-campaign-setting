@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "LIWq6YZDOH3wwKp7",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/doc-dr-cassia-morrow.webp",
   "effects": [],
   "items": [
     {
@@ -202,7 +202,10 @@
   "prototypeToken": {
     "name": "Doc (Dr. Cassia Morrow)",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/doc-dr-cassia-morrow.webp"
+    }
   },
   "system": {
     "abilities": {

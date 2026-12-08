@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "XKrqhgZQVM4ftNpM",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/marcus-max-rodriguez.webp",
   "effects": [],
   "items": [
     {
@@ -97,7 +97,10 @@
   "prototypeToken": {
     "name": "Marcus \"Max\" Rodriguez",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/marcus-max-rodriguez.webp"
+    }
   },
   "system": {
     "abilities": {

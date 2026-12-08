@@ -3,7 +3,7 @@
   "_key": "!items!imQFpJJyg9yRU9zs",
   "name": "Breach Anchor",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/null-breach-specialist.webp",
   "system": {
     "actionType": {
       "value": "passive"

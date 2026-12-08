@@ -3,7 +3,7 @@
   "_key": "!items!h8tStY0HfJ1bHfOK",
   "name": "DSC Needlecarbine",
   "type": "weapon",
-  "img": "systems/sf2e/icons/default-icons/weapon.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/dsc-needlecarbine.webp",
   "system": {
     "ammo": {
       "baseType": "projectile-ammo",

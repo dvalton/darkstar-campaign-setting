@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "XKrqhgZQVM4ftNpM",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/senator-marco-delgado.webp",
   "effects": [],
   "items": [
     {
@@ -133,7 +133,10 @@
   "prototypeToken": {
     "name": "Senator Marco Delgado",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/senator-marco-delgado.webp"
+    }
   },
   "system": {
     "abilities": {

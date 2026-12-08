@@ -3,7 +3,7 @@
   "_key": "!items!oAAd2tZyTGcbiLDp",
   "name": "Diagnostic Subroutine",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/ancestries/cyber-augmented-human.webp",
   "system": {
     "actionType": {
       "value": "passive"

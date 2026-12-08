@@ -13,5 +13,8 @@ for extra in ["dsc", "everyday", "backgrounds", "philosophies", "npcs", "journal
 for name in MODULES:
     __import__(name).build()
 
+import images  # noqa: E402
+
+print("images applied:", images.apply())
 counts = write_packs(os.path.join(ROOT, "packs-src"))
 print(counts)

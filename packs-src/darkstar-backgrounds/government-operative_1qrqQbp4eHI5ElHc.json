@@ -3,7 +3,7 @@
   "_key": "!items!1qrqQbp4eHI5ElHc",
   "name": "Government Operative",
   "type": "background",
-  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/government-operative.webp",
   "system": {
     "boosts": {
       "0": {

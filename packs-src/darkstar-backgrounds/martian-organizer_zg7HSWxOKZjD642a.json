@@ -3,7 +3,7 @@
   "_key": "!items!zg7HSWxOKZjD642a",
   "name": "Martian Organizer",
   "type": "background",
-  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/martian-organizer.webp",
   "system": {
     "boosts": {
       "0": {

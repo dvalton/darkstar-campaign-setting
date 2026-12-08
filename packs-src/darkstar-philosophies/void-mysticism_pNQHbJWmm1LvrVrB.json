@@ -3,7 +3,7 @@
   "_key": "!items!pNQHbJWmm1LvrVrB",
   "name": "Void Mysticism",
   "type": "deity",
-  "img": "systems/sf2e/icons/default-icons/deity.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/philosophies/void-mysticism.webp",
   "system": {
     "attribute": [],
     "category": "philosophy",

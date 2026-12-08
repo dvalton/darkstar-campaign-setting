@@ -3,7 +3,7 @@
   "_key": "!items!uLbGMbugbq0B5gyn",
   "name": "Spacers Union Hand",
   "type": "background",
-  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/spacers-union-hand.webp",
   "system": {
     "boosts": {
       "0": {

@@ -3,7 +3,7 @@
   "_key": "!items!xGoy9PtORiyRJhSS",
   "name": "Augmented Lore",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/ancestries/cyber-augmented-human.webp",
   "system": {
     "actionType": {
       "value": "passive"

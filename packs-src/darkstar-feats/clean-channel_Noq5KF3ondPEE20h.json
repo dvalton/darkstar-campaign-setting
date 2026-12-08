@@ -3,7 +3,7 @@
   "_key": "!items!Noq5KF3ondPEE20h",
   "name": "Clean Channel",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/class-feats/clean-channel.webp",
   "system": {
     "actionType": {
       "value": "action"

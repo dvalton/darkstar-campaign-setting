@@ -3,14 +3,17 @@
   "_key": "!actors!WU6k0Rzptetu9cea",
   "name": "Sealed-Compartment Fire (8)",
   "type": "hazard",
-  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/hazards/sealed-compartment-fire.webp",
   "folder": null,
   "flags": {},
   "effects": [],
   "items": [],
   "prototypeToken": {
     "name": "Sealed-Compartment Fire (8)",
-    "actorLink": false
+    "actorLink": false,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/icons/hazards/sealed-compartment-fire.webp"
+    }
   },
   "system": {
     "attributes": {

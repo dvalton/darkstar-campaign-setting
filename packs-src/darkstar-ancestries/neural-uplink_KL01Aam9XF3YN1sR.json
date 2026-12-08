@@ -3,7 +3,7 @@
   "_key": "!items!KL01Aam9XF3YN1sR",
   "name": "Neural Uplink",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/ancestries/cyber-augmented-human.webp",
   "system": {
     "actionType": {
       "value": "passive"

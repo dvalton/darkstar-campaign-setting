@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "XKrqhgZQVM4ftNpM",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/kai-nakamura.webp",
   "effects": [],
   "items": [
     {
@@ -238,7 +238,10 @@
   "prototypeToken": {
     "name": "Kai Nakamura",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/kai-nakamura.webp"
+    }
   },
   "system": {
     "abilities": {

@@ -3,7 +3,7 @@
   "_key": "!items!32BZMNqMh87hq5VJ",
   "name": "Ignore the Sirens",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/null-breach-specialist.webp",
   "system": {
     "actionType": {
       "value": "passive"

@@ -156,3 +156,20 @@ test("module image paths point at files shipped in the module", () => {
   assert.ok(paths.length >= 10);
   for (const p of paths) assert.ok(fs.existsSync(path.join(ROOT, p)), p);
 });
+
+test("custom art covers every NPC, hazard, ancestry, archetype feat, background, spell and gravity effect", () => {
+  const own = (d) => (d.img ?? "").startsWith("modules/darkstar-campaign-setting/assets/");
+  const missing = [];
+  for (const { pack, doc, file } of docs) {
+    if (file.startsWith("folder-")) continue;
+    const want =
+      ["darkstar-npcs", "darkstar-hazards", "darkstar-ancestries", "darkstar-backgrounds", "darkstar-spells",
+        "darkstar-philosophies"].includes(pack) ||
+      (pack === "darkstar-feats") ||
+      (pack === "darkstar-effects" && /^(Environment|Spell Effect):/.test(doc.name));
+    if (want && !own(doc)) missing.push(`${pack}: ${doc.name}`);
+    if (["darkstar-npcs", "darkstar-hazards"].includes(pack) && own(doc))
+      assert.equal(doc.prototypeToken?.texture?.src, doc.img, `token art for ${doc.name}`);
+  }
+  assert.deepEqual(missing, []);
+});

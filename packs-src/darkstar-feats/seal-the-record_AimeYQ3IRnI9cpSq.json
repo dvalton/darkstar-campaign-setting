@@ -3,7 +3,7 @@
   "_key": "!items!AimeYQ3IRnI9cpSq",
   "name": "Seal the Record",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/black-file-courier.webp",
   "system": {
     "actionType": {
       "value": "passive"

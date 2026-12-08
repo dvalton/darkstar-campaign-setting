@@ -3,7 +3,7 @@
   "_key": "!items!Y44IFfTeRHA8PZT0",
   "name": "Spacer Survival Kit",
   "type": "equipment",
-  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/spacer-survival-kit.webp",
   "system": {
     "baseItem": null,
     "bulk": {

@@ -3,7 +3,7 @@
   "_key": "!items!H36kr3aftwfoKnLJ",
   "name": "Environment: Low Gravity",
   "type": "effect",
-  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/environment/low-gravity.webp",
   "system": {
     "description": {
       "value": "<p>Mars (0.38 g), the Moon, small spin sections. Creatures can High Jump and Long Jump twice the normal distance and take half damage from falling. Martian humans move at their full Speed.</p>"

@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "kZD63PndicegG5ZD",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/admiral-marcus-chen.webp",
   "effects": [],
   "items": [
     {
@@ -244,7 +244,10 @@
   "prototypeToken": {
     "name": "Admiral Marcus Chen",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/admiral-marcus-chen.webp"
+    }
   },
   "system": {
     "abilities": {

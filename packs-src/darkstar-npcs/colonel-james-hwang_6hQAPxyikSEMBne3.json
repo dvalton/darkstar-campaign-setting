@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "kZD63PndicegG5ZD",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/colonel-james-hwang.webp",
   "effects": [],
   "items": [
     {
@@ -254,7 +254,10 @@
   "prototypeToken": {
     "name": "Colonel James Hwang",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/colonel-james-hwang.webp"
+    }
   },
   "system": {
     "abilities": {

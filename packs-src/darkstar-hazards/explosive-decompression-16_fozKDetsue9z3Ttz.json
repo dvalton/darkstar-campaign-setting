@@ -3,7 +3,7 @@
   "_key": "!actors!fozKDetsue9z3Ttz",
   "name": "Explosive Decompression (16)",
   "type": "hazard",
-  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/hazards/explosive-decompression.webp",
   "folder": null,
   "flags": {},
   "effects": [],
@@ -47,7 +47,10 @@
   ],
   "prototypeToken": {
     "name": "Explosive Decompression (16)",
-    "actorLink": false
+    "actorLink": false,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/icons/hazards/explosive-decompression.webp"
+    }
   },
   "system": {
     "attributes": {

@@ -3,7 +3,7 @@
   "_key": "!items!8uf87j71gbyjDCXF",
   "name": "Corona Interdiction",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/class-feats/corona-interdiction.webp",
   "system": {
     "actionType": {
       "value": "passive"

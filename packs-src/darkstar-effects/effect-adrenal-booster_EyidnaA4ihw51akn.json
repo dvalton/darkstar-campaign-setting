@@ -3,7 +3,7 @@
   "_key": "!items!EyidnaA4ihw51akn",
   "name": "Effect: Adrenal Booster",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/ancestries/enhanced-human.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.4uT0MRcl2c2oc80b].</p>"

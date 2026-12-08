@@ -3,7 +3,7 @@
   "_key": "!items!e5TwQVoUJLxPJzQZ",
   "name": "Environment: Zero Gravity",
   "type": "effect",
-  "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/environment/zero-gravity.webp",
   "system": {
     "description": {
       "value": "<p>On the float: engines off or free fall. Creatures without a fly Speed, active magboots or another means of movement become @UUID[Compendium.sf2e.conditions.Item.z1ucw4CLwLqHoAp3]{untethered} (typically also clumsy 1 and off-guard) and must @UUID[Compendium.sf2e.actions.Item.FF5KgZHj345s2moq] to change direction. Stellar humans ignore the clumsy and off-guard conditions.</p>"

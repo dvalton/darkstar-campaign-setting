@@ -3,7 +3,7 @@
   "_key": "!items!k28MgWGiBHv2QtLx",
   "name": "Overclocked Reflexes",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/ancestries/enhanced-human.webp",
   "system": {
     "actionType": {
       "value": "passive"

@@ -3,7 +3,7 @@
   "_key": "!items!9gRDpKVN9Q13DNTy",
   "name": "Generation Ship Engineer",
   "type": "background",
-  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/generation-ship-engineer.webp",
   "system": {
     "boosts": {
       "0": {

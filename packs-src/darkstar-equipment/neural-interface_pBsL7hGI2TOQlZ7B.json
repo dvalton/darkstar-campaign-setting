@@ -3,7 +3,7 @@
   "_key": "!items!pBsL7hGI2TOQlZ7B",
   "name": "Neural Interface",
   "type": "equipment",
-  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/neural-interface.webp",
   "system": {
     "baseItem": null,
     "bulk": {

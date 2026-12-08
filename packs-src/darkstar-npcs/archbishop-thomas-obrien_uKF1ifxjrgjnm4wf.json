@@ -5,7 +5,7 @@
   "type": "npc",
   "folder": "8L5HHonxPBfSjPmY",
   "flags": {},
-  "img": "systems/sf2e/icons/default-icons/npc.svg",
+  "img": "modules/darkstar-campaign-setting/assets/portraits/archbishop-thomas-obrien.webp",
   "effects": [],
   "items": [
     {
@@ -61,7 +61,10 @@
   "prototypeToken": {
     "name": "Archbishop Thomas O'Brien",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/archbishop-thomas-obrien.webp"
+    }
   },
   "system": {
     "abilities": {

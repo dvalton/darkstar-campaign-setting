@@ -3,7 +3,7 @@
   "_key": "!items!lQ3MCYCcw1P6zq8T",
   "name": "Emergency Sealant Drill",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/null-breach-specialist.webp",
   "system": {
     "actionType": {
       "value": "action"

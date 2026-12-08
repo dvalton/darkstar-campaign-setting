@@ -3,14 +3,17 @@
   "_key": "!actors!idLRZKYXgwMG5W5s",
   "name": "Radiation Wash (8)",
   "type": "hazard",
-  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/hazards/radiation-wash.webp",
   "folder": null,
   "flags": {},
   "effects": [],
   "items": [],
   "prototypeToken": {
     "name": "Radiation Wash (8)",
-    "actorLink": false
+    "actorLink": false,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/icons/hazards/radiation-wash.webp"
+    }
   },
   "system": {
     "attributes": {

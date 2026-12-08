@@ -3,7 +3,7 @@
   "_key": "!items!pu6lYlZ0RpJ1icTL",
   "name": "Effect: Operational Read",
   "type": "effect",
-  "img": "systems/sf2e/icons/default-icons/effect.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/class-feats/operational-read.webp",
   "system": {
     "description": {
       "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.uUI5JbRe8mG8WlVH]. Choose one: +1 status bonus to your first Strike, first skill check or first saving throw of this encounter. Remove the effect once used.</p>"

@@ -3,7 +3,7 @@
   "_key": "!items!ZnjvaOF3f7rzlfca",
   "name": "Thin-Air Lungs",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/ancestries/martian-human.webp",
   "system": {
     "actionType": {
       "value": "passive"

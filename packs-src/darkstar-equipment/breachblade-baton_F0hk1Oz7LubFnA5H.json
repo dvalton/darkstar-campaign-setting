@@ -3,7 +3,7 @@
   "_key": "!items!F0hk1Oz7LubFnA5H",
   "name": "Breachblade Baton",
   "type": "weapon",
-  "img": "systems/sf2e/icons/default-icons/weapon.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/breachblade-baton.webp",
   "system": {
     "baseItem": null,
     "bonus": {

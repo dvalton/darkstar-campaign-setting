@@ -3,7 +3,7 @@
   "_key": "!items!z2ND2SBJ6WjuEr2k",
   "name": "Void Monastery Initiate",
   "type": "background",
-  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/void-monastery-initiate.webp",
   "system": {
     "boosts": {
       "0": {

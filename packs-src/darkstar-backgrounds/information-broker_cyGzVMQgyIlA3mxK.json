@@ -3,7 +3,7 @@
   "_key": "!items!cyGzVMQgyIlA3mxK",
   "name": "Information Broker",
   "type": "background",
-  "img": "systems/sf2e/icons/default-icons/background.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/information-broker.webp",
   "system": {
     "boosts": {
       "0": {

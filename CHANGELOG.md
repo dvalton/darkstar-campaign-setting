@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- Custom art across the module, in the Darkstar style: portraits and tokens for all 33 NPCs, art for the five ancestries (shared by their heritages, features and feats), the four DSC archetypes (shared by all their feats), the six class feats, twelve backgrounds, three philosophies, five hazards (with tokens), four gravity effects, the weapons and gear, and new art for the six spells.
+- Documents already imported into a world keep their old image; re-import them from the compendium to get the new art.
+
 ## 1.1.0
 
 - Custom icons for the six DSC spells and their spell effects.

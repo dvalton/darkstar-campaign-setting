@@ -3,7 +3,7 @@
   "_key": "!items!EMAbbbpHocVDtO6W",
   "name": "Vanguard Interdictor Dedication",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/vanguard-interdictor.webp",
   "system": {
     "actionType": {
       "value": "passive"

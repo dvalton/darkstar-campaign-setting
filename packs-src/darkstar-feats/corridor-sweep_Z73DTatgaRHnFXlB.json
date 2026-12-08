@@ -3,7 +3,7 @@
   "_key": "!items!Z73DTatgaRHnFXlB",
   "name": "Corridor Sweep",
   "type": "feat",
-  "img": "systems/sf2e/icons/default-icons/feats-sf2e.webp",
+  "img": "modules/darkstar-campaign-setting/assets/icons/class-feats/corridor-sweep.webp",
   "system": {
     "actionType": {
       "value": "passive"

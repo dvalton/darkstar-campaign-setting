@@ -3,7 +3,7 @@
   "_key": "!actors!T70Ko8ZOcpqKged7",
   "name": "Suit Breach (16)",
   "type": "hazard",
-  "img": "systems/sf2e/icons/default-icons/hazard.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/hazards/suit-breach.webp",
   "folder": null,
   "flags": {},
   "effects": [],
@@ -47,7 +47,10 @@
   ],
   "prototypeToken": {
     "name": "Suit Breach (16)",
-    "actorLink": false
+    "actorLink": false,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/icons/hazards/suit-breach.webp"
+    }
   },
   "system": {
     "attributes": {

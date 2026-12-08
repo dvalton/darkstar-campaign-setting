@@ -3,7 +3,7 @@
   "_key": "!items!VPMVhGT1b7ep5cxz",
   "name": "Pressure Suit Locker Suit",
   "type": "equipment",
-  "img": "systems/sf2e/icons/default-icons/equipment.svg",
+  "img": "modules/darkstar-campaign-setting/assets/icons/equipment/pressure-suit-locker-suit.webp",
   "system": {
     "baseItem": null,
     "bulk": {
