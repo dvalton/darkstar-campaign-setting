@@ -11,9 +11,9 @@
     "actions": {
       "value": null
     },
-    "category": "class",
+    "category": "skill",
     "description": {
-      "value": "<p>You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p>"
+      "value": "<p>You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat."
     },
     "level": {
       "value": 4
@@ -34,7 +34,8 @@
     "traits": {
       "rarity": "common",
       "value": [
-        "archetype"
+        "archetype",
+        "skill"
       ]
     },
     "publication": {

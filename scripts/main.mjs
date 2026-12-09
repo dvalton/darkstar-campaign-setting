@@ -16,7 +16,7 @@ const GRAVITY = {
   zero: "Environment: Zero Gravity",
   high: "Environment: High Gravity"
 };
-const ZERO_G_EXEMPT = new Set(["float-fighter", "child-of-the-void", "void-racer", "zero-g-mastery", "mu-void"]);
+const ZERO_G_EXEMPT = new Set(["float-fighter", "child-of-the-void", "void-racer", "zero-g-mastery", "mu-void", "hull-walker"]);
 const LANG = {
   common: ["huoxinghua", "jamaa-lugha", "ummah-rim", "beltere", "orbitali", "hindiri"],
   uncommon: ["nusantara-lingua", "turkaz", "lusofonia-nova", "rus-kas", "maghrebiyya", "swahili-plus", "nihongo-sora",

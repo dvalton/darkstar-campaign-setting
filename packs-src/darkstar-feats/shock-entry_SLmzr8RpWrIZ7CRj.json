@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>If you move at least 10 feet and then Strike a creature in the same turn, that creature is @UUID[Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg]{off-guard} against the Strike. If the Strike hits, the target also takes a –1 circumstance penalty to attack rolls until the start of its next turn. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.huluznfZXYhTn9fy]</p>"
+      "value": "<p>Once per turn, after you @UUID[Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6] at least 10 feet, the target of your next Strike that turn is @UUID[Compendium.sf2e.conditions.Item.AJh5ex99aV6VTggg]{off-guard} against it. If that Strike hits, the target also takes a –1 circumstance penalty to attack rolls until the start of its next turn. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.huluznfZXYhTn9fy]</p>"
     },
     "level": {
       "value": 6
@@ -30,7 +30,8 @@
         "key": "RollOption",
         "option": "shock-entry",
         "toggleable": true,
-        "label": "Moved at least 10 feet this turn"
+        "label": "Strode at least 10 feet this turn (next Strike only)",
+        "removeAfterRoll": true
       },
       {
         "key": "EphemeralEffect",

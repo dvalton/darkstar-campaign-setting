@@ -31,13 +31,39 @@ def action_item(name, actions, desc, traits=(), rules=(), trigger=None, frequenc
     return base(F, name, "action", system, folder=fld)
 
 
-def arch(fld, name, level, desc, rules=(), dedication=False, prereqs=None, archetype="", **kw):
+def arch(fld, name, level, desc, rules=(), dedication=False, prereqs=None, archetype="", skill_feat=False, **kw):
     traits = ["archetype", "dedication"] if dedication else ["archetype"]
+    if skill_feat:
+        traits.append("skill")
     pre = prereqs if prereqs is not None else ([] if dedication else [f"{archetype} Dedication"])
     if dedication:
         desc += html("---", f"<strong>Special</strong> You can't select another dedication feat until you have gained "
                             f"two other feats from the {archetype} archetype.")
-    return feat(F, name, level, "class", traits, desc, rules=list(rules), prereqs=pre, folder=fld, **kw)
+    if skill_feat:
+        desc += html("<strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.")
+    return feat(F, name, level, "skill" if skill_feat else "class", traits, desc, rules=list(rules), prereqs=pre,
+                folder=fld, **kw)
+
+
+EXPERT_AT_7 = "ternary(gte(@actor.level,7),2,1)"
+
+
+def training(skills, flag):
+    """Dedication training: one skill (or a choice of skills), trained, expert at 7th level."""
+    if len(skills) == 1:
+        return [rank(skills[0], EXPERT_AT_7)]
+    return [{"key": "ChoiceSet", "flag": flag, "prompt": "Choose a skill to become trained in",
+             "choices": [{"label": sk.capitalize(), "value": sk} for sk in skills]},
+            {"key": "ActiveEffectLike", "mode": "upgrade", "path": f"system.skills.{{item|flags.pf2e.rulesSelections.{flag}}}.rank",
+             "value": EXPERT_AT_7}]
+
+
+def training_text(skills):
+    names = " or ".join(sk.capitalize() for sk in skills) if len(skills) < 3 else \
+        ", ".join(sk.capitalize() for sk in skills[:-1]) + f" or {skills[-1].capitalize()}"
+    lead = f"You become trained in {names}" + (" (your choice)" if len(skills) > 1 else "")
+    return (f"{lead}; if you were already trained, you become trained in another skill of your choice. At 7th level, "
+            "you become an expert in the skill this feat trained.")
 
 
 def build():
@@ -55,61 +81,81 @@ def build():
 
 # =========================================================================== Black File Courier
 
+CARGO = "mission-cargo"
+
+
 def courier(fld, ef):
     A = "Black File Courier"
-    action_item("Courier's Seal", "reaction", html(
-        "Until the start of your next turn, attempts to identify the object at a glance, notice that it's unusual, or "
-        f"{act('Recall Knowledge')} about its immediate significance take a –1 circumstance penalty."),
-        trigger="You Interact to pick up, draw, pass or secure an unattended object of 1 Bulk or less.", fld=fld)
+    action_item("Hand-Off", 1, html(
+        "You Interact to pass an item of 1 Bulk or less that you're holding to an adjacent ally who has a hand free, or "
+        "to take such an item from an adjacent ally who's willing to give it. This Interact doesn't trigger reactions.",
+        "Until the start of your next turn, attempts to identify the item at a glance, notice that it's unusual, or "
+        f"{act('Recall Knowledge')} about its significance take a –2 circumstance penalty."),
+        traits=["manipulate"], fld=fld)
     arch(fld, "Black File Courier Dedication", 2, html(
         "<em>Black File Couriers move sensitive data, biological samples, restricted devices and living witnesses "
         "through unstable environments, trained in chain of custody, low-signature movement and denial of hostile "
         "interpretation.</em>",
-        f"You gain the {own_link(F, 'Courier' + chr(39) + 's Seal')} reaction.",
-        f"While carrying 1 Bulk or less of mission-critical gear, you gain a +1 circumstance bonus to checks to "
-        f"{act('Conceal an Object')}, to {act('Create a Diversion')} involving carried cargo, and to {act('Sneak')}."),
-        [grant(own_uuid(F, "Courier's Seal")),
-         toggle("mission-cargo", "Carrying 1 Bulk or less of mission-critical gear"),
-         flat(["stealth", "deception"], 1, predicate=["mission-cargo", {"or": ["action:conceal-an-object", "action:create-a-diversion", "action:sneak"]}],
+        training_text(["stealth"]),
+        f"You gain the {own_link(F, 'Hand-Off')} action.",
+        f"While carrying 1 Bulk or less of mission-critical gear (the mission cargo), you gain a +1 circumstance bonus "
+        f"to checks to {act('Conceal an Object')}, to {act('Create a Diversion')} involving carried cargo, and to "
+        f"{act('Sneak')}."),
+        [*training(["stealth"], "courierSkill"), grant(own_uuid(F, "Hand-Off")),
+         toggle(CARGO, "Carrying the mission cargo (1 Bulk or less of mission-critical gear)"),
+         flat(["stealth", "deception"], 1, predicate=[CARGO, {"or": ["action:conceal-an-object", "action:create-a-diversion", "action:sneak"]}],
               label="Black File Courier")],
         dedication=True, prereqs=["trained in Computers or Thievery"], archetype=A)
     arch(fld, "Compartment Case", 4, html(
         "During your daily preparations, designate a reinforced case, courier sling or sealable container you're "
         "carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 "
         "circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it "
-        "without your permission requires a successful Thievery or Computers check against your class DC."),
-        archetype=A)
-    arch(fld, "Ghost Transit", 6, html(
-        "When you roll Stealth or Deception for initiative during a transport, escort, retrieval or hand-off mission, "
-        "you gain a +1 circumstance bonus. If you act before all enemies in the first round, you can Stride or Step "
-        "once as a free action, but only if the movement ends closer to cover, an exit or a designated transfer point."),
-        [toggle("ghost-transit", "Transport, escort, retrieval or hand-off mission (Stealth/Deception initiative)"),
-         flat("initiative", 1, predicate=["ghost-transit"], label="Ghost Transit")], archetype=A)
-    arch(fld, "Cutout Network", 8, html(
-        "During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop "
-        "chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold "
-        "a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian "
-        "route that bypasses one obvious checkpoint."), frequency="once per day", archetype=A)
-    arch(fld, "Seal the Record", 10, html(
+        "without your permission requires a successful Thievery or Computers check against your class DC.",
+        "Once per round, you can Interact to draw an item from the case as a free action.",
+        "At 18th level, the case holds 4 Bulk, non-specialized scans can't detect its contents at all, and a "
+        "specialized scan reveals them only if its check result meets or exceeds your class DC."),
+        archetype=A, skill_feat=True)
+    arch(fld, "Seal the Record", 4, html(
         "When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your "
         "current mission, you get a critical success instead. If you already critically succeeded, the time required "
         "is halved."),
         [toggle("seal-the-record", "Encrypting, erasing, disabling or spoofing mission records"),
          {"key": "AdjustDegreeOfSuccess", "selector": ["computers", "thievery"], "predicate": ["seal-the-record"],
-          "adjustment": {"success": "one-degree-better"}}], archetype=A)
-    arch(fld, "Dead Drop Mastery", 12, html(
-        "Your cutout chains run deep. You can use Cutout Network twice per day, the package it holds can be Medium or "
+          "adjustment": {"success": "one-degree-better"}}], archetype=A, skill_feat=True)
+    arch(fld, "Ghost Transit", 6, html(
+        "When you roll Stealth or Deception for initiative, at the start of your first turn you and one ally adjacent "
+        f"to you can each {act('Step')} or {act('Stride')} as a free action. You don't need to act before your "
+        "enemies to do so."),
+        [note("initiative", "<strong>Ghost Transit</strong> If you rolled Stealth or Deception, at the start of your "
+              "first turn you and one adjacent ally can each Step or Stride as a free action.")], archetype=A)
+    arch(fld, "Cutout Network", 8, html(
+        "During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop "
+        "chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold "
+        "a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian "
+        "route that bypasses one obvious checkpoint.",
+        "At 12th level, your chains run deeper: you can use Cutout Network twice per day, the package can be Medium or "
         "smaller, and the civilian route can bypass up to two obvious checkpoints."),
-        prereqs=["Cutout Network"], archetype=A)
+        frequency="once per day", archetype=A, skill_feat=True)
+    arch(fld, "Slip the Net", 10, html(
+        f"You {act('Stride')} twice. If you're carrying the mission cargo, this movement doesn't trigger reactions, and "
+        "you can move through the space of one enemy during it."),
+        actions=2, archetype=A)
+    arch(fld, "Cover the Package", 12, html(
+        "You put yourself between the shot and the cargo. You become the target of the triggering Strike instead of "
+        "your ally. If you aren't a valid target for it, this reaction has no effect."),
+        actions="reaction", trigger="An ally adjacent to you who is carrying the mission cargo is targeted by a Strike.",
+        archetype=A)
     arch(fld, "Ghost Protocol", 14, html(
         "Once per day, you scrub a team from the system. For 1 hour, you and up to five allies don't appear on "
         "automated surveillance, sensors or logs that aren't actively operated by a creature, and creatures take a "
         "–2 circumstance penalty to checks to find you through records, cameras or transit data."),
         frequency="once per day", prereqs=["Seal the Record"], archetype=A)
-    arch(fld, "Black File", 18, html(
-        "Your Compartment Case can hold 4 Bulk. Non-specialized scans can't detect its contents at all, and a "
-        "specialized scan reveals them only if its check result meets or exceeds your class DC."),
-        prereqs=["Compartment Case"], archetype=A)
+    arch(fld, "Package Secured", 18, html(
+        f"The cargo doesn't stay behind. You {act('Stride')} up to your Speed to the cargo, {act('Interact')} to take "
+        f"it, and {act('Stride')} up to your Speed again. None of this movement triggers reactions."),
+        actions="reaction", frequency="once per day",
+        trigger="You or an ally within 30 feet who is carrying the mission cargo is reduced to 0 Hit Points.",
+        archetype=A)
 
 
 # =========================================================================== Null-Breach Specialist
@@ -120,41 +166,56 @@ def null_breach(fld, ef):
     arch(fld, "Null-Breach Specialist Dedication", 2, html(
         "<em>Null-Breach Specialists are trained for shipboard entries, failed habitats, decompression zones, radiation "
         "wash and collapsed infrastructure, where the environment is as dangerous as the opposition.</em>",
+        training_text(["athletics", "piloting"]),
         "You gain a +1 circumstance bonus to checks and saving throws against environmental hazards caused by vacuum, "
         "decompression, failing gravity, radiation leaks or unstable architecture. You also reduce forced movement "
         "caused by such hazards by 5 feet."),
-        [toggle("environmental-hazard", "Facing an environmental hazard (vacuum, decompression, gravity, radiation, collapse)"),
+        [*training(["athletics", "piloting"], "nullBreachSkill"),
+         toggle("environmental-hazard", "Facing an environmental hazard (vacuum, decompression, gravity, radiation, collapse)"),
          flat(["saving-throw", "skill-check"], 1, predicate=[env], label="Null-Breach Specialist")],
         dedication=True, prereqs=["trained in Athletics or Piloting"], archetype=A)
     arch(fld, "Hull-Walker", 4, html(
         "You gain a climb Speed equal to half your Speed while in zero gravity, on compromised surfaces or on a "
-        "vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations."),
+        "vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations.",
+        "In zero gravity, you aren't untethered while you're in contact with a surface: a hull, wall, deck or ceiling."),
         [toggle("hull-walker", "Zero gravity, compromised surface or vessel exterior"),
          {"key": "BaseSpeed", "selector": "climb", "value": "floor(@actor.attributes.speed.value/2)",
           "predicate": [{"or": ["hull-walker", ZERO_G]}]}], archetype=A)
     arch(fld, "Emergency Sealant Drill", 6, html(
-        "You seal or stabilize a damaged door, panel, breach, hatch or console adjacent to you. Until the end of the "
-        "encounter, that object gains a +2 circumstance bonus to AC and saving throws, and ongoing environmental harm "
-        "from its current failure mode is paused unless the GM determines the damage is too large-scale."),
-        actions=2, frequency="once per 10 minutes", archetype=A)
+        f"You attempt to {act('Disable a Device')} against an environmental hazard adjacent to you (a breach, failing "
+        "seal, venting line or similar), using Crafting or Athletics instead of Thievery, with a +2 circumstance bonus. "
+        "On a success, the hazard also can't act or deal damage on its next turn, in addition to the normal progress "
+        "toward disabling it.",
+        "The door, panel, hatch or console you sealed gains a +2 circumstance bonus to AC and saving throws until the "
+        "end of the encounter."),
+        [toggle("sealant-drill", "Emergency Sealant Drill"),
+         flat(["crafting", "athletics"], 2, predicate=["sealant-drill"], label="Emergency Sealant Drill")],
+        actions=2, archetype=A)
     arch(fld, "Ignore the Sirens", 8, html(
         "While in an area affected by alarms, emergency lighting, smoke, decompression, low gravity or lockdown "
-        "warnings, you gain a +1 status bonus to Perception and initiative. Flat checks to target you because of "
-        "concealment from those effects are DC 3 instead of DC 5."),
+        "warnings, you gain a +1 status bonus to Perception and initiative, and the flat check to target a creature "
+        "that's concealed by those effects is DC 3 for you instead of DC 5."),
         [toggle("sirens", "Alarms, emergency lighting, smoke, decompression, low gravity or lockdown"),
          flat(["perception", "initiative"], 1, type_="status", predicate=["sirens"], label="Ignore the Sirens")],
         archetype=A)
     arch(fld, "Hard Insertion", 10, html(
-        "When you Force Open, Leap, Fly or Pilot through hazardous entry conditions as part of the first round of an "
-        "encounter, you gain a +2 circumstance bonus to the relevant check. On a success, one ally within 30 feet can "
-        "Step or Stride up to half their Speed as a reaction."),
-        [toggle("hard-insertion", "Hazardous entry during the first round"),
+        "When you Force Open, Leap, Fly or Pilot through a breach, a forced door or a hazard, you gain a +2 "
+        "circumstance bonus to the relevant check. Whatever the result, one ally within 30 feet can Stride up to half "
+        "their Speed as a reaction to follow you in."),
+        [toggle("hard-insertion", "Going through a breach, forced door or hazard"),
          flat(["athletics", "acrobatics", "piloting"], 2, predicate=["hard-insertion"], label="Hard Insertion")],
         archetype=A)
+    effect("Effect: Breach Anchor", html(
+        f"Granted by {own_link(F, 'Breach Anchor')} while adjacent to the specialist. +1 circumstance bonus to checks "
+        "and saving throws against environmental hazards."),
+        [toggle("environmental-hazard", "Facing an environmental hazard", default=True),
+         flat(["saving-throw", "skill-check"], 1, predicate=["environmental-hazard"], label="Breach Anchor")],
+        duration=("unlimited", -1, "turn-start"), folder=ef)
     arch(fld, "Breach Anchor", 12, html(
         "You and allies adjacent to you can't be moved by decompression, explosive venting or failing gravity unless "
-        "you choose to be, and you can attach or release a tether as a free action once per round."), archetype=A,
-        prereqs=["Hull-Walker"])
+        "you choose to be, and you can attach or release a tether as a free action once per round. Allies adjacent to "
+        "you also gain your dedication's +1 circumstance bonus against environmental hazards. "
+        f"{own_link(FX, 'Effect: Breach Anchor')}"), archetype=A, prereqs=["Hull-Walker"])
     arch(fld, "Vacuum Combatant", 14, html(
         "You have fought in more breaches than most soldiers have seen. In zero gravity you don't become clumsy or "
         "off-guard from being untethered, and you gain a +1 circumstance bonus to attack rolls in zero gravity and in "
@@ -163,9 +224,9 @@ def null_breach(fld, ef):
          flat("attack-roll", 1, predicate=[{"or": [ZERO_G, "failing-atmosphere"]}], label="Vacuum Combatant")],
         archetype=A)
     arch(fld, "Last Seal", 18, html(
-        "Once per day, you can use Emergency Sealant Drill as a single action, and it can seal a breach of any size up "
-        "to a 20-foot square. Ongoing environmental harm from that breach stops for 1 minute regardless of its scale."),
-        frequency="once per day", prereqs=["Emergency Sealant Drill"], archetype=A)
+        "Emergency Sealant Drill takes you 1 action instead of 2. Once per day, when you use it, you can disable the "
+        "hazard completely instead of rolling, if the hazard's level is equal to or lower than yours."),
+        prereqs=["Emergency Sealant Drill"], archetype=A)
 
 
 # =========================================================================== Pattern Analyst
@@ -175,10 +236,12 @@ def pattern(fld, ef):
     arch(fld, "Pattern Analyst Dedication", 2, html(
         "<em>Pattern Analysts bridge field work and signal review. They correlate fragments, identify false narratives "
         "and produce action from partial evidence before a room has reached consensus.</em>",
-        f"Once per hour, when you attempt to {act('Recall Knowledge')}, {act('Seek')} or "
+        training_text(["computers", "occultism", "crafting"]),
+        f"Once per scene, when you attempt to {act('Recall Knowledge')}, {act('Seek')} or "
         f"{act('Access Infosphere')} related to a clue, transmission, scene or device, you gain a +1 circumstance bonus "
         "to the roll. On a success, you also gain one additional narrow but useful inference chosen by the GM."),
-        [toggle("pattern-analyst", "Use Pattern Analyst (once per hour)"),
+        [*training(["computers", "occultism", "crafting"], "patternSkill"),
+         toggle("pattern-analyst", "Use Pattern Analyst (once per scene)"),
          flat(["skill-check", "perception"], 1,
               predicate=["pattern-analyst", {"or": ["action:recall-knowledge", "action:seek", "action:access-infosphere"]}],
               label="Pattern Analyst")],
@@ -186,48 +249,58 @@ def pattern(fld, ef):
     arch(fld, "Baseline Deviation", 4, html(
         "You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a "
         "scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't "
-        "yet know how it was altered."), archetype=A)
-    effect("Effect: Forecast Thread", html(
-        f"Granted by {own_link(F, 'Forecast Thread')}. The first time you attempt a saving throw against the chosen "
-        "enemy or hazard's effect before this ends, you gain a +1 status bonus to the save."),
-        [toggle("forecast-thread-source", "The save is against the forecast target", default=True),
-         flat("saving-throw", 1, type_="status", predicate=["forecast-thread-source"], label="Forecast Thread")],
-        duration=("rounds", 1, "turn-end"), folder=ef)
-    arch(fld, "Forecast Thread", 6, html(
-        "Choose one enemy or hazard you can observe. The first ally who attempts a saving throw against that target's "
-        f"effect before the end of your next turn gains a +1 status bonus to the save. "
-        f"{own_link(FX, 'Effect: Forecast Thread')}"),
-        actions="free", frequency="once per round", trigger="You roll initiative.", archetype=A)
+        "yet know how it was altered."), archetype=A, skill_feat=True)
+    effect("Effect: Read the Pattern", html(
+        f"Granted by {own_link(F, 'Read the Pattern')}. +1 circumstance bonus to saving throws against the read "
+        "creature's or hazard's effects until the start of the analyst's next turn."),
+        [toggle("read-the-pattern", "The save is against the read target", default=True),
+         flat("saving-throw", 1, predicate=["read-the-pattern"], label="Read the Pattern")],
+        duration=("rounds", 1, "turn-start"), folder=ef)
+    effect("Effect: Read the Pattern (Critical)", html(
+        f"Granted by {own_link(F, 'Read the Pattern')} on a critical success, or a success with "
+        f"{own_link(F, 'Predictive Model')}. +1 circumstance bonus to saving throws against the read target's effects "
+        "and to AC against its attacks until the start of the analyst's next turn."),
+        [toggle("read-the-pattern", "Against the read target", default=True),
+         flat(["saving-throw", "ac"], 1, predicate=["read-the-pattern"], label="Read the Pattern")],
+        duration=("rounds", 1, "turn-start"), folder=ef)
+    arch(fld, "Read the Pattern", 6, html(
+        f"You {act('Recall Knowledge')} about a creature or hazard you can see, reading how it's about to act.",
+        "<ul><li><strong>Critical Success</strong> As success, and your allies also gain a +1 circumstance bonus to AC "
+        f"against the target's attacks. {own_link(FX, 'Effect: Read the Pattern (Critical)')}</li>"
+        "<li><strong>Success</strong> Until the start of your next turn, you and your allies gain a +1 circumstance "
+        f"bonus to saving throws against the target's effects. {own_link(FX, 'Effect: Read the Pattern')}</li>"
+        "<li><strong>Failure</strong> No effect.</li></ul>"),
+        [toggle("reading-the-pattern", "Next Recall Knowledge is Read the Pattern", removeAfterRoll=True)],
+        actions=1, frequency="once per round", archetype=A)
     arch(fld, "Correlate Evidence", 8, html(
+        "<strong>Frequency</strong> once per day for each subject",
         "After 10 minutes studying two or more clues, witness accounts or data fragments tied to the same subject, ask "
         "the GM one of the following questions. The GM answers truthfully, though the answer can be brief or incomplete.",
         "<ul><li>Which of these is the deliberate lie?</li><li>What important connection are we overlooking?</li>"
-        "<li>What kind of event best explains all of this?</li></ul>"), archetype=A)
+        "<li>What kind of event best explains all of this?</li></ul>"), archetype=A, skill_feat=True)
     effect("Effect: Controlled Briefing", html(
-        f"Granted by {own_link(F, 'Controlled Briefing')}. The next time you roll initiative or Recall Knowledge about "
-        "the briefed subject before the end of the day, you gain a +1 status bonus."),
-        [flat("initiative", 1, type_="status", label="Controlled Briefing"),
+        f"Granted by {own_link(F, 'Controlled Briefing')}. +2 status bonus to initiative in the first encounter tied to "
+        "the briefed subject (remove that bonus after rolling it) and +1 status bonus to Recall Knowledge about the "
+        "subject until the end of the day."),
+        [toggle("briefing-initiative", "First encounter tied to the briefed subject", default=True),
+         flat("initiative", 2, type_="status", predicate=["briefing-initiative"], label="Controlled Briefing"),
          flat("skill-check", 1, type_="status", predicate=["action:recall-knowledge"], label="Controlled Briefing")],
         duration=("days", 1, "turn-start"), folder=ef)
     arch(fld, "Controlled Briefing", 10, html(
-        "You spend 1 minute briefing allies on a target, scene or mission. Choose up to four willing creatures. The "
-        "next time each chosen creature rolls initiative or Recall Knowledge about that subject before the end of the "
-        f"day, it gains a +1 status bonus. {own_link(FX, 'Effect: Controlled Briefing')}"), archetype=A)
+        "You spend 1 minute briefing allies on a target, scene or mission. Choose up to four willing creatures. Each "
+        "gains a +2 status bonus to initiative in the first encounter tied to that subject, and a +1 status bonus to "
+        f"Recall Knowledge about it until the end of the day. {own_link(FX, 'Effect: Controlled Briefing')}"),
+        archetype=A)
     arch(fld, "Narrative Collapse", 12, html(
         "Once per day, after using Correlate Evidence, the GM also tells you one exploitable weakness, fear or "
         "dependency of the subject. Your next check to Sense Motive, Recall Knowledge or Influence against the subject "
         "that day gains a +2 circumstance bonus."), frequency="once per day", prereqs=["Correlate Evidence"],
         archetype=A)
-    effect("Effect: Predictive Model", html(
-        f"Granted by {own_link(F, 'Predictive Model')}. You gain a +1 circumstance bonus to AC against the forecast "
-        "target until the end of the analyst's next turn."),
-        [flat("ac", 1, predicate=["predictive-model-target"], label="Predictive Model"),
-         toggle("predictive-model-target", "Attacked by the forecast target", default=True)],
-        duration=("rounds", 1, "turn-end"), folder=ef)
     arch(fld, "Predictive Model", 14, html(
-        "When you use Forecast Thread, allies within 30 feet also gain a +1 circumstance bonus to AC against the "
-        f"chosen target until the end of your next turn. {own_link(FX, 'Effect: Predictive Model')}"),
-        prereqs=["Forecast Thread"], archetype=A)
+        "When you use Read the Pattern and succeed, you get the effect of a critical success instead."),
+        [{"key": "AdjustDegreeOfSuccess", "selector": "skill-check", "predicate": ["reading-the-pattern", "action:recall-knowledge"],
+          "adjustment": {"success": "one-degree-better"}}],
+        prereqs=["Read the Pattern"], archetype=A)
     arch(fld, "Total Picture", 18, html(
         "Correlate Evidence takes you 1 minute instead of 10, and each time you use it you can ask two of its "
         "questions instead of one."), prereqs=["Correlate Evidence"], archetype=A)
@@ -240,42 +313,46 @@ def vanguard(fld, ef):
     arch(fld, "Vanguard Interdictor Dedication", 2, html(
         "<em>Vanguard Interdictors are front-line combat agents trained to hold extraction lanes, dominate confined "
         "ground and force hostile movement into bad choices.</em>",
+        training_text(["athletics", "intimidation"]),
         "When you're adjacent to a creature, that creature takes a –5-foot circumstance penalty to Speeds it uses to "
         "move away from you. This penalty doesn't stack with other penalties to movement from the same trigger.",
         f"You also gain a +1 circumstance bonus to checks to {act('Grapple')}, {act('Shove')} or {act('Force Open')} "
         "in enclosed spaces such as corridors, lifts, airlocks, catwalks, or rooms no larger than a 20-foot burst."),
-        [toggle("enclosed-space", "In an enclosed space (corridor, lift, airlock, catwalk, small room)"),
+        [*training(["athletics", "intimidation"], "vanguardSkill"),
+         toggle("enclosed-space", "In an enclosed space (corridor, lift, airlock, catwalk, small room)"),
          flat("athletics", 1, predicate=["enclosed-space", {"or": ["action:grapple", "action:shove", "action:force-open"]}],
               label="Vanguard Interdictor")],
         dedication=True, prereqs=["trained in Athletics or Intimidation"], archetype=A)
     effect("Effect: Hold the Threshold", html(
-        f"Granted by {own_link(F, 'Hold the Threshold')}. +1 circumstance bonus to AC against the first melee attack "
-        "made against you before the start of your next turn."),
-        [flat("ac", 1, predicate=["item:melee"], label="Hold the Threshold")],
-        duration=("rounds", 1, "turn-start"), folder=ef)
+        f"Granted by {own_link(F, 'Hold the Threshold')}. Standard cover (+2 circumstance bonus to AC) against attacks "
+        "that pass through the Vanguard's position, until the Vanguard moves."),
+        [toggle("hold-the-threshold", "The attack passes through the Vanguard's position", default=True),
+         flat("ac", 2, predicate=["hold-the-threshold"], label="Cover (Hold the Threshold)")],
+        duration=("unlimited", -1, "turn-start"), folder=ef)
     arch(fld, "Hold the Threshold", 4, html(
-        f"When you {act('Take Cover')} adjacent to a doorway, hatch, gantry rail or similar choke point, you gain a +1 "
-        "circumstance bonus to AC against the first melee attack made against you before the start of your next turn. "
-        f"{own_link(FX, 'Effect: Hold the Threshold')}"), archetype=A)
+        f"When you {act('Take Cover')} adjacent to a doorway, hatch, gantry rail or similar narrow passage, allies "
+        "behind you gain standard cover (+2 circumstance bonus to AC) against attacks that pass through your position, "
+        f"until you move. {own_link(FX, 'Effect: Hold the Threshold')}"), archetype=A)
     effect("Effect: Shock Entry", html(
         f"Granted by {own_link(F, 'Shock Entry')}. –1 circumstance penalty to attack rolls until the start of its next turn."),
         [flat("attack-roll", -1, label="Shock Entry")], duration=("rounds", 1, "turn-start"), folder=ef)
     arch(fld, "Shock Entry", 6, html(
-        f"If you move at least 10 feet and then Strike a creature in the same turn, that creature is "
-        f"{cond('Off-Guard', 'off-guard')} against the Strike. If the Strike hits, the target also takes a –1 "
-        f"circumstance penalty to attack rolls until the start of its next turn. {own_link(FX, 'Effect: Shock Entry')}"),
-        [toggle("shock-entry", "Moved at least 10 feet this turn"),
+        f"Once per turn, after you {act('Stride')} at least 10 feet, the target of your next Strike that turn is "
+        f"{cond('Off-Guard', 'off-guard')} against it. If that Strike hits, the target also takes a –1 circumstance "
+        f"penalty to attack rolls until the start of its next turn. {own_link(FX, 'Effect: Shock Entry')}"),
+        [toggle("shock-entry", "Strode at least 10 feet this turn (next Strike only)", removeAfterRoll=True),
          {"key": "EphemeralEffect", "selectors": ["strike-attack-roll"], "uuid": sys_uuid("conditions", "Off-Guard"),
           "affects": "target", "predicate": ["shock-entry"]}], archetype=A)
     arch(fld, "Extraction Wall", 8, html(
-        "You Step up to 10 feet toward that enemy. If you end adjacent to it, the enemy takes a –1 circumstance penalty "
-        "to any reactive Strike it makes against your ally."),
+        f"You {act('Stride')} up to half your Speed toward that enemy. If you end adjacent to it, your ally's movement "
+        "doesn't trigger reactions from that enemy."),
         actions="reaction", trigger="An ally within 15 feet uses a move action to leave an enemy's reach.", archetype=A)
     arch(fld, "Dominant Position", 10, html(
         "While you're adjacent to at least one enemy and at least one ally is behind you relative to that enemy, you "
         "gain resistance equal to half your level against physical damage from that enemy's first successful Strike "
         "each round."),
-        [toggle("dominant-position", "Adjacent enemy with an ally behind you"),
+        [toggle("dominant-position", "This is the enemy's first successful Strike this round (adjacent, ally behind you)",
+                removeAfterRoll=True),
          {"key": "Resistance", "type": "physical", "value": "floor(@actor.level/2)", "predicate": ["dominant-position"]}],
         archetype=A)
     arch(fld, "Lane Keeper", 12, html(
@@ -284,7 +361,11 @@ def vanguard(fld, ef):
         prereqs=["Hold the Threshold"], archetype=A)
     arch(fld, "Breach Breaker", 14, html(
         "When you successfully Shove an enemy, you can push it up to 10 feet farther than normal; on a critical "
-        "success it's also knocked prone. You can follow it as normal for the extra distance."),
+        "success it's also knocked prone. You can follow it as normal for the extra distance. If the enemy is pushed "
+        "into a wall, an obstacle or another creature, it takes bludgeoning damage equal to your level."),
+        [note("athletics", "<strong>Breach Breaker</strong> Push up to 10 feet farther; prone on a critical success; "
+              "if it hits a wall, obstacle or creature, bludgeoning damage equal to your level.",
+              predicate=["action:shove"], outcome=["success", "criticalSuccess"])],
         prereqs=["Vanguard Interdictor Dedication"], archetype=A)
     arch(fld, "Immovable Interdictor", 18, html(
         "You can't be moved against your will unless the effect's counteract rank or level is higher than yours. Once "

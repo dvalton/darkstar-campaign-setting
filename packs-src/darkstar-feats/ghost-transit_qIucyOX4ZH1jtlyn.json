@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>When you roll Stealth or Deception for initiative during a transport, escort, retrieval or hand-off mission, you gain a +1 circumstance bonus. If you act before all enemies in the first round, you can Stride or Step once as a free action, but only if the movement ends closer to cover, an exit or a designated transfer point.</p>"
+      "value": "<p>When you roll Stealth or Deception for initiative, at the start of your first turn you and one ally adjacent to you can each @UUID[Compendium.sf2e.actions.Item.UHpkTuCtyaPqiCAB] or @UUID[Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6] as a free action. You don't need to act before your enemies to do so.</p>"
     },
     "level": {
       "value": 6
@@ -27,20 +27,9 @@
     },
     "rules": [
       {
-        "key": "RollOption",
-        "option": "ghost-transit",
-        "toggleable": true,
-        "label": "Transport, escort, retrieval or hand-off mission (Stealth/Deception initiative)"
-      },
-      {
-        "key": "FlatModifier",
+        "key": "Note",
         "selector": "initiative",
-        "type": "circumstance",
-        "value": 1,
-        "predicate": [
-          "ghost-transit"
-        ],
-        "label": "Ghost Transit"
+        "text": "<strong>Ghost Transit</strong> If you rolled Stealth or Deception, at the start of your first turn you and one adjacent ally can each Step or Stride as a free action."
       }
     ],
     "subfeatures": {

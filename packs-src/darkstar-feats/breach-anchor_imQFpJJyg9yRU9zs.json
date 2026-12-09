@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>You and allies adjacent to you can't be moved by decompression, explosive venting or failing gravity unless you choose to be, and you can attach or release a tether as a free action once per round.</p>"
+      "value": "<p>You and allies adjacent to you can't be moved by decompression, explosive venting or failing gravity unless you choose to be, and you can attach or release a tether as a free action once per round. Allies adjacent to you also gain your dedication's +1 circumstance bonus against environmental hazards. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.fEjVjbm3zKbo62sY]</p>"
     },
     "level": {
       "value": 12

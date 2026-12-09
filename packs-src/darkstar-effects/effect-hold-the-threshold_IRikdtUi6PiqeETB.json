@@ -6,27 +6,34 @@
   "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/vanguard-interdictor.webp",
   "system": {
     "description": {
-      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.ahGRjfLEq4OzMp8a]. +1 circumstance bonus to AC against the first melee attack made against you before the start of your next turn.</p>"
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.ahGRjfLEq4OzMp8a]. Standard cover (+2 circumstance bonus to AC) against attacks that pass through the Vanguard's position, until the Vanguard moves.</p>"
     },
     "duration": {
       "expiry": "turn-start",
       "sustained": false,
-      "unit": "rounds",
-      "value": 1
+      "unit": "unlimited",
+      "value": -1
     },
     "level": {
       "value": 1
     },
     "rules": [
       {
+        "key": "RollOption",
+        "option": "hold-the-threshold",
+        "toggleable": true,
+        "label": "The attack passes through the Vanguard's position",
+        "value": true
+      },
+      {
         "key": "FlatModifier",
         "selector": "ac",
         "type": "circumstance",
-        "value": 1,
+        "value": 2,
         "predicate": [
-          "item:melee"
+          "hold-the-threshold"
         ],
-        "label": "Hold the Threshold"
+        "label": "Cover (Hold the Threshold)"
       }
     ],
     "start": {

@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>Once per day, you can use Emergency Sealant Drill as a single action, and it can seal a breach of any size up to a 20-foot square. Ongoing environmental harm from that breach stops for 1 minute regardless of its scale.</p>"
+      "value": "<p>Emergency Sealant Drill takes you 1 action instead of 2. Once per day, when you use it, you can disable the hazard completely instead of rolling, if the hazard's level is equal to or lower than yours.</p>"
     },
     "level": {
       "value": 18
@@ -36,10 +36,6 @@
       "value": [
         "archetype"
       ]
-    },
-    "frequency": {
-      "max": 1,
-      "per": "PT24H"
     },
     "publication": {
       "license": "ORC",

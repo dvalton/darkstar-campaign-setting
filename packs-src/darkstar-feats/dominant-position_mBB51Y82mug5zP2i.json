@@ -30,7 +30,8 @@
         "key": "RollOption",
         "option": "dominant-position",
         "toggleable": true,
-        "label": "Adjacent enemy with an ally behind you"
+        "label": "This is the enemy's first successful Strike this round (adjacent, ally behind you)",
+        "removeAfterRoll": true
       },
       {
         "key": "Resistance",

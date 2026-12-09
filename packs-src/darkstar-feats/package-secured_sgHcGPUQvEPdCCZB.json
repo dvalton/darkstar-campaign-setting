@@ -1,19 +1,19 @@
 {
-  "_id": "hthWkQfRaI8rJvCn",
-  "_key": "!items!hthWkQfRaI8rJvCn",
-  "name": "Black File",
+  "_id": "sgHcGPUQvEPdCCZB",
+  "_key": "!items!sgHcGPUQvEPdCCZB",
+  "name": "Package Secured",
   "type": "feat",
   "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/black-file-courier.webp",
   "system": {
     "actionType": {
-      "value": "passive"
+      "value": "reaction"
     },
     "actions": {
       "value": null
     },
     "category": "class",
     "description": {
-      "value": "<p>Your Compartment Case can hold 4 Bulk. Non-specialized scans can't detect its contents at all, and a specialized scan reveals them only if its check result meets or exceeds your class DC.</p>"
+      "value": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> You or an ally within 30 feet who is carrying the mission cargo is reduced to 0 Hit Points.</p><hr /><p>The cargo doesn't stay behind. You @UUID[Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6] up to your Speed to the cargo, @UUID[Compendium.sf2e.actions.Item.pvQ5rY2zrtPI614F] to take it, and @UUID[Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6] up to your Speed again. None of this movement triggers reactions.</p>"
     },
     "level": {
       "value": 18
@@ -21,7 +21,7 @@
     "prerequisites": {
       "value": [
         {
-          "value": "Compartment Case"
+          "value": "Black File Courier Dedication"
         }
       ]
     },
@@ -37,6 +37,10 @@
         "archetype"
       ]
     },
+    "frequency": {
+      "max": 1,
+      "per": "PT24H"
+    },
     "publication": {
       "license": "ORC",
       "remaster": true,
@@ -46,7 +50,7 @@
       "version": 0.961,
       "previous": null
     },
-    "slug": "black-file"
+    "slug": "package-secured"
   },
   "effects": [],
   "folder": "QcWBJzUjXyveVTRZ",

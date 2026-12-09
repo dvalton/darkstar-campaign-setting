@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>When you successfully Shove an enemy, you can push it up to 10 feet farther than normal; on a critical success it's also knocked prone. You can follow it as normal for the extra distance.</p>"
+      "value": "<p>When you successfully Shove an enemy, you can push it up to 10 feet farther than normal; on a critical success it's also knocked prone. You can follow it as normal for the extra distance. If the enemy is pushed into a wall, an obstacle or another creature, it takes bludgeoning damage equal to your level.</p>"
     },
     "level": {
       "value": 14
@@ -25,7 +25,20 @@
         }
       ]
     },
-    "rules": [],
+    "rules": [
+      {
+        "key": "Note",
+        "selector": "athletics",
+        "text": "<strong>Breach Breaker</strong> Push up to 10 feet farther; prone on a critical success; if it hits a wall, obstacle or creature, bludgeoning damage equal to your level.",
+        "predicate": [
+          "action:shove"
+        ],
+        "outcome": [
+          "success",
+          "criticalSuccess"
+        ]
+      }
+    ],
     "subfeatures": {
       "proficiencies": {},
       "senses": {},

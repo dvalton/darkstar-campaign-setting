@@ -11,12 +11,12 @@
     "actions": {
       "value": null
     },
-    "category": "class",
+    "category": "skill",
     "description": {
-      "value": "<p>When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your current mission, you get a critical success instead. If you already critically succeeded, the time required is halved.</p>"
+      "value": "<p>When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your current mission, you get a critical success instead. If you already critically succeeded, the time required is halved.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat."
     },
     "level": {
-      "value": 10
+      "value": 4
     },
     "prerequisites": {
       "value": [
@@ -54,7 +54,8 @@
     "traits": {
       "rarity": "common",
       "value": [
-        "archetype"
+        "archetype",
+        "skill"
       ]
     },
     "publication": {

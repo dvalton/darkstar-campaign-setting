@@ -1,15 +1,15 @@
 {
-  "_id": "FHjnvARLrzcAi7ht",
-  "_key": "!items!FHjnvARLrzcAi7ht",
-  "name": "Effect: Forecast Thread",
+  "_id": "juN0QOXYKtwvHyEV",
+  "_key": "!items!juN0QOXYKtwvHyEV",
+  "name": "Effect: Read the Pattern (Critical)",
   "type": "effect",
   "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/pattern-analyst.webp",
   "system": {
     "description": {
-      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.DqABEbM7V5q70vun]. The first time you attempt a saving throw against the chosen enemy or hazard's effect before this ends, you gain a +1 status bonus to the save.</p>"
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.ImJlhv0h89xoP8Qy] on a critical success, or a success with @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.7pL8rBZFfIJclxLp]. +1 circumstance bonus to saving throws against the read target's effects and to AC against its attacks until the start of the analyst's next turn.</p>"
     },
     "duration": {
-      "expiry": "turn-end",
+      "expiry": "turn-start",
       "sustained": false,
       "unit": "rounds",
       "value": 1
@@ -20,20 +20,23 @@
     "rules": [
       {
         "key": "RollOption",
-        "option": "forecast-thread-source",
+        "option": "read-the-pattern",
         "toggleable": true,
-        "label": "The save is against the forecast target",
+        "label": "Against the read target",
         "value": true
       },
       {
         "key": "FlatModifier",
-        "selector": "saving-throw",
-        "type": "status",
+        "selector": [
+          "saving-throw",
+          "ac"
+        ],
+        "type": "circumstance",
         "value": 1,
         "predicate": [
-          "forecast-thread-source"
+          "read-the-pattern"
         ],
-        "label": "Forecast Thread"
+        "label": "Read the Pattern"
       }
     ],
     "start": {
@@ -56,7 +59,7 @@
       "version": 0.961,
       "previous": null
     },
-    "slug": "effect-forecast-thread"
+    "slug": "effect-read-the-pattern-critical"
   },
   "effects": [],
   "folder": "eFx6WJUKLHhW0FKg",

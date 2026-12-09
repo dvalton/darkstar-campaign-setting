@@ -107,12 +107,86 @@ test("each new ancestry has feats at 1, 5, 9, 13 and 17", () => {
 });
 
 test("archetypes have a dedication and feats past 10th level", () => {
-  for (const a of ["Black File Courier", "Null-Breach Specialist", "Pattern Analyst", "Vanguard Interdictor"]) {
+  const expected = { "Black File Courier": 9, "Null-Breach Specialist": 8, "Pattern Analyst": 8, "Vanguard Interdictor": 8 };
+  for (const [a, n] of Object.entries(expected)) {
     const ded = docs.find((d) => d.doc.name === `${a} Dedication`);
     assert.ok(ded, a);
     const fam = docs.filter((d) => d.doc.folder === ded.doc.folder && d.doc.type === "feat");
-    assert.equal(fam.length, 8, a);
+    assert.equal(fam.length, n, a);
     assert.equal(fam.filter((d) => d.doc.system.level.value >= 12).length, 3, `${a} high-level`);
+  }
+});
+
+/* ---------------- 1.5.0 archetype revision (Proposta de Ajuste) ---------------- */
+const feat = (name) => docs.find((d) => d.doc.name === name && ["feat", "action"].includes(d.doc.type))?.doc;
+
+test("every DSC dedication trains a skill, expert at 7th level", () => {
+  for (const a of ["Black File Courier", "Null-Breach Specialist", "Pattern Analyst", "Vanguard Interdictor"]) {
+    const d = feat(`${a} Dedication`);
+    const r = d.system.rules.find((x) => x.key === "ActiveEffectLike" && /^system\.skills\..+\.rank$/.test(x.path));
+    assert.ok(r, `${a}: training rule`);
+    assert.equal(r.value, "ternary(gte(@actor.level,7),2,1)", `${a}: expert at 7`);
+    if (r.path.includes("{item|")) {
+      const flag = r.path.match(/rulesSelections\.(\w+)/)[1];
+      assert.ok(d.system.rules.some((x) => x.key === "ChoiceSet" && x.flag === flag && x.choices.length >= 2), `${a}: skill choice`);
+    }
+    assert.match(d.system.description.value, /become trained in/);
+  }
+});
+
+test("removed feats and effects are gone and nothing links to them", () => {
+  for (const name of ["Courier's Seal", "Dead Drop Mastery", "Black File", "Forecast Thread"]) assert.equal(feat(name), undefined, name);
+  for (const name of ["Effect: Forecast Thread", "Effect: Predictive Model"]) assert.ok(!docs.some((d) => d.doc.name === name), name);
+  const all = JSON.stringify(docs.map((d) => d.doc));
+  for (const text of ["Courier's Seal", "Forecast Thread", "Dead Drop Mastery"]) assert.ok(!all.includes(text), `no mention of ${text}`);
+});
+
+test("investigation feats are also skill feats", () => {
+  for (const name of ["Compartment Case", "Seal the Record", "Cutout Network", "Baseline Deviation", "Correlate Evidence"]) {
+    const d = feat(name);
+    assert.equal(d.system.category, "skill", name);
+    assert.ok(d.system.traits.value.includes("archetype") && d.system.traits.value.includes("skill"), name);
+    assert.match(d.system.description.value, /also a skill feat/, name);
+  }
+});
+
+test("levels, actions and prerequisites match the approved proposal", () => {
+  const want = {
+    "Hand-Off": [null, 1], "Seal the Record": [4], "Slip the Net": [10, 2], "Cover the Package": [12, "reaction"],
+    "Package Secured": [18, "reaction"], "Read the Pattern": [6, 1], "Predictive Model": [14], "Emergency Sealant Drill": [6, 2],
+    "Extraction Wall": [8, "reaction"], "Last Seal": [18]
+  };
+  for (const [name, [lvl, act]] of Object.entries(want)) {
+    const d = feat(name);
+    assert.ok(d, name);
+    if (lvl != null) assert.equal(d.system.level.value, lvl, `${name} level`);
+    if (act === "reaction") assert.equal(d.system.actionType.value, "reaction", name);
+    else if (act) assert.equal(d.system.actions.value, act, `${name} actions`);
+  }
+  assert.deepEqual(feat("Predictive Model").system.prerequisites.value.map((p) => p.value), ["Read the Pattern"]);
+  assert.equal(feat("Package Secured").system.frequency.per, "PT24H");
+  assert.equal(feat("Correlate Evidence").system.frequency, undefined);
+  assert.match(feat("Correlate Evidence").system.description.value, /once per day for each subject/);
+  assert.equal(feat("Emergency Sealant Drill").system.frequency, undefined, "no 10-minute limit");
+});
+
+test("fixed texts and automation", () => {
+  assert.match(feat("Ignore the Sirens").system.description.value, /DC 3 for you/);
+  assert.ok(!/target you because of concealment/.test(feat("Ignore the Sirens").system.description.value));
+  for (const name of ["Shock Entry", "Dominant Position"]) {
+    assert.ok(feat(name).system.rules.some((r) => r.key === "RollOption" && r.removeAfterRoll === true), `${name}: one roll only`);
+  }
+  const hold = feat("Hold the Threshold").system.description.value;
+  assert.match(hold, /standard cover/);
+  assert.ok(!feat("Ghost Transit").system.rules.some((r) => r.key === "FlatModifier"), "Ghost Transit no longer competes with Incredible Initiative");
+  assert.ok(feat("Predictive Model").system.rules.some((r) => r.key === "AdjustDegreeOfSuccess"));
+  assert.match(feat("Breach Breaker").system.description.value, /bludgeoning damage equal to your level/);
+});
+
+test("every effect linked from an archetype feat exists", () => {
+  const names = new Set(docs.map((d) => d.doc.name));
+  for (const d of docs.filter((x) => x.pack === "darkstar-feats" && x.doc.system)) {
+    for (const m of d.doc.system.description.value.matchAll(/@UUID\[Compendium\.darkstar-campaign-setting\.[^\]]+\]\{([^}]+)\}/g)) assert.ok(names.has(m[1]), `${d.doc.name} → ${m[1]}`);
   }
 });
 

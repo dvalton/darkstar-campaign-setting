@@ -34,9 +34,10 @@ ANCESTRY_TRAIT = {"stellar": "Stellar Human", "enhanced": "Enhanced Human",
 ARCHETYPES = ["Black File Courier", "Null-Breach Specialist", "Pattern Analyst", "Vanguard Interdictor"]
 EFFECT_ART = {
     "Effect: Adrenal Booster": ("ancestries", "Enhanced Human"),
-    "Effect: Forecast Thread": ("archetypes", "Pattern Analyst"),
+    "Effect: Read the Pattern": ("archetypes", "Pattern Analyst"),
+    "Effect: Read the Pattern (Critical)": ("archetypes", "Pattern Analyst"),
+    "Effect: Breach Anchor": ("archetypes", "Null-Breach Specialist"),
     "Effect: Controlled Briefing": ("archetypes", "Pattern Analyst"),
-    "Effect: Predictive Model": ("archetypes", "Pattern Analyst"),
     "Effect: Hold the Threshold": ("archetypes", "Vanguard Interdictor"),
     "Effect: Shock Entry": ("archetypes", "Vanguard Interdictor"),
     "Effect: Operational Read": ("class-feats", "Operational Read"),

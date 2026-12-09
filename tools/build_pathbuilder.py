@@ -137,7 +137,7 @@ def build():
             "listCustomAncestries": [], "listCustomHeritages": [], "listCustomFeats": [], "listCustomSpells": [],
             "listCustomBackgrounds": [], "listCustomWeapons": [], "listCustomSpecial": []}
 
-    # specials: archetype/feat actions (e.g. Courier's Seal)
+    # specials: archetype/feat actions (e.g. Hand-Off)
     for d in docs_of("darkstar-feats"):
         if d["type"] == "action":
             pack["listCustomSpecial"].append({
@@ -189,7 +189,7 @@ def build():
         if cat == "ancestry":
             tlist = [ANC_NAME[traits[0]]] + [t.capitalize() for t in traits[1:]]
         elif "archetype" in traits:
-            tlist = ["Archetype"] + (["Dedication"] if "dedication" in traits else [])
+            tlist = ["Archetype"] + (["Dedication"] if "dedication" in traits else []) + (["Skill"] if "skill" in traits else [])
         else:
             tlist = [t.capitalize() for t in traits]
         req_feats, req_prof = [], {}

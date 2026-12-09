@@ -11,9 +11,9 @@
     "actions": {
       "value": null
     },
-    "category": "class",
+    "category": "skill",
     "description": {
-      "value": "<p>After 10 minutes studying two or more clues, witness accounts or data fragments tied to the same subject, ask the GM one of the following questions. The GM answers truthfully, though the answer can be brief or incomplete.</p>\n<ul><li>Which of these is the deliberate lie?</li><li>What important connection are we overlooking?</li><li>What kind of event best explains all of this?</li></ul>"
+      "value": "<strong>Frequency</strong> once per day for each subject\n<p>After 10 minutes studying two or more clues, witness accounts or data fragments tied to the same subject, ask the GM one of the following questions. The GM answers truthfully, though the answer can be brief or incomplete.</p>\n<ul><li>Which of these is the deliberate lie?</li><li>What important connection are we overlooking?</li><li>What kind of event best explains all of this?</li></ul><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat."
     },
     "level": {
       "value": 8
@@ -34,7 +34,8 @@
     "traits": {
       "rarity": "common",
       "value": [
-        "archetype"
+        "archetype",
+        "skill"
       ]
     },
     "publication": {

@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<em>Vanguard Interdictors are front-line combat agents trained to hold extraction lanes, dominate confined ground and force hostile movement into bad choices.</em>\n<p>When you're adjacent to a creature, that creature takes a –5-foot circumstance penalty to Speeds it uses to move away from you. This penalty doesn't stack with other penalties to movement from the same trigger.</p>\n<p>You also gain a +1 circumstance bonus to checks to @UUID[Compendium.sf2e.actions.Item.PMbdMWc2QroouFGD], @UUID[Compendium.sf2e.actions.Item.7blmbDrQFNfdT731] or @UUID[Compendium.sf2e.actions.Item.SjmKHgI7a5Z9JzBx] in enclosed spaces such as corridors, lifts, airlocks, catwalks, or rooms no larger than a 20-foot burst.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Vanguard Interdictor archetype."
+      "value": "<em>Vanguard Interdictors are front-line combat agents trained to hold extraction lanes, dominate confined ground and force hostile movement into bad choices.</em>\n<p>You become trained in Athletics or Intimidation (your choice); if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p>\n<p>When you're adjacent to a creature, that creature takes a –5-foot circumstance penalty to Speeds it uses to move away from you. This penalty doesn't stack with other penalties to movement from the same trigger.</p>\n<p>You also gain a +1 circumstance bonus to checks to @UUID[Compendium.sf2e.actions.Item.PMbdMWc2QroouFGD], @UUID[Compendium.sf2e.actions.Item.7blmbDrQFNfdT731] or @UUID[Compendium.sf2e.actions.Item.SjmKHgI7a5Z9JzBx] in enclosed spaces such as corridors, lifts, airlocks, catwalks, or rooms no larger than a 20-foot burst.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Vanguard Interdictor archetype."
     },
     "level": {
       "value": 2
@@ -26,6 +26,27 @@
       ]
     },
     "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "vanguardSkill",
+        "prompt": "Choose a skill to become trained in",
+        "choices": [
+          {
+            "label": "Athletics",
+            "value": "athletics"
+          },
+          {
+            "label": "Intimidation",
+            "value": "intimidation"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.{item|flags.pf2e.rulesSelections.vanguardSkill}.rank",
+        "value": "ternary(gte(@actor.level,7),2,1)"
+      },
       {
         "key": "RollOption",
         "option": "enclosed-space",

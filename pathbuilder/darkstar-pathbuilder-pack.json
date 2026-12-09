@@ -693,7 +693,7 @@
    "id": "ca444223-6e96-5563-a25a-16d194c72266",
    "name": "Black File Courier Dedication",
    "level": 2,
-   "textDescription": "<em>Black File Couriers move sensitive data, biological samples, restricted devices and living witnesses through unstable environments, trained in chain of custody, low-signature movement and denial of hostile interpretation.</em><p>You gain the Courier's Seal reaction.</p><p>While carrying 1 Bulk or less of mission-critical gear, you gain a +1 circumstance bonus to checks to Conceal an Object, to Create a Diversion involving carried cargo, and to Sneak.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Black File Courier archetype.",
+   "textDescription": "<em>Black File Couriers move sensitive data, biological samples, restricted devices and living witnesses through unstable environments, trained in chain of custody, low-signature movement and denial of hostile interpretation.</em><p>You become trained in Stealth; if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p><p>You gain the Hand-Off action.</p><p>While carrying 1 Bulk or less of mission-critical gear (the mission cargo), you gain a +1 circumstance bonus to checks to Conceal an Object, to Create a Diversion involving carried cargo, and to Sneak.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Black File Courier archetype.",
    "traits": "Archetype, Dedication",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -702,8 +702,13 @@
    },
    "listCustomEffects": [
     {
+     "proficiencyName": "Stealth",
+     "effectType": 11,
+     "bonusAmount": 2
+    },
+    {
      "effectType": 13,
-     "string0": "965510c3-1e86-5620-ad39-05a5e9b71378",
+     "string0": "61fee6e3-d4c4-59e9-9f71-018db18db75b",
      "int0": 1
     }
    ]
@@ -712,8 +717,20 @@
    "id": "2c4b9547-9e7c-5533-9cc6-7267d1e724ff",
    "name": "Compartment Case",
    "level": 4,
-   "textDescription": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p>",
-   "traits": "Archetype",
+   "textDescription": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p><p>Once per round, you can Interact to draw an item from the case as a free action.</p><p>At 18th level, the case holds 4 Bulk, non-specialized scans can't detect its contents at all, and a specialized scan reveals them only if its check result meets or exceeds your class DC.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
+   "traits": "Archetype, Skill",
+   "src": "Darkstar Campaign Setting",
+   "databaseID": 1,
+   "reqFeats": [
+    "ca444223-6e96-5563-a25a-16d194c72266"
+   ]
+  },
+  {
+   "id": "023a4a31-a8d8-5a64-9297-2c9fa80e6cbf",
+   "name": "Seal the Record",
+   "level": 4,
+   "textDescription": "<p>When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your current mission, you get a critical success instead. If you already critically succeeded, the time required is halved.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
+   "traits": "Archetype, Skill",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
    "reqFeats": [
@@ -724,7 +741,7 @@
    "id": "8c91a4fa-e889-5522-bdeb-e76647e61ba9",
    "name": "Ghost Transit",
    "level": 6,
-   "textDescription": "<p>When you roll Stealth or Deception for initiative during a transport, escort, retrieval or hand-off mission, you gain a +1 circumstance bonus. If you act before all enemies in the first round, you can Stride or Step once as a free action, but only if the movement ends closer to cover, an exit or a designated transfer point.</p>",
+   "textDescription": "<p>When you roll Stealth or Deception for initiative, at the start of your first turn you and one ally adjacent to you can each Step or Stride as a free action. You don't need to act before your enemies to do so.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -736,8 +753,8 @@
    "id": "28ec0294-70ae-550d-a842-9fb181b05f53",
    "name": "Cutout Network",
    "level": 8,
-   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian route that bypasses one obvious checkpoint.</p>",
-   "traits": "Archetype",
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian route that bypasses one obvious checkpoint.</p><p>At 12th level, your chains run deeper: you can use Cutout Network twice per day, the package can be Medium or smaller, and the civilian route can bypass up to two obvious checkpoints.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
+   "traits": "Archetype, Skill",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
    "reqFeats": [
@@ -745,27 +762,29 @@
    ]
   },
   {
-   "id": "023a4a31-a8d8-5a64-9297-2c9fa80e6cbf",
-   "name": "Seal the Record",
+   "id": "fcb40684-1269-5fe0-aba6-dc75932206f3",
+   "name": "Slip the Net",
    "level": 10,
-   "textDescription": "<p>When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your current mission, you get a critical success instead. If you already critically succeeded, the time required is halved.</p>",
+   "textDescription": "<p>You Stride twice. If you're carrying the mission cargo, this movement doesn't trigger reactions, and you can move through the space of one enemy during it.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
+   "action": 2,
    "reqFeats": [
     "ca444223-6e96-5563-a25a-16d194c72266"
    ]
   },
   {
-   "id": "d9e4e0f0-5534-5688-a6af-40b7d8a6a7bd",
-   "name": "Dead Drop Mastery",
+   "id": "0e5d02cb-6436-5727-84d4-ace4bd98ba00",
+   "name": "Cover the Package",
    "level": 12,
-   "textDescription": "<p>Your cutout chains run deep. You can use Cutout Network twice per day, the package it holds can be Medium or smaller, and the civilian route can bypass up to two obvious checkpoints.</p>",
+   "textDescription": "<p><strong>Trigger</strong> An ally adjacent to you who is carrying the mission cargo is targeted by a Strike.</p><br><hr><br><p>You put yourself between the shot and the cargo. You become the target of the triggering Strike instead of your ally. If you aren't a valid target for it, this reaction has no effect.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
+   "action": 0,
    "reqFeats": [
-    "28ec0294-70ae-550d-a842-9fb181b05f53"
+    "ca444223-6e96-5563-a25a-16d194c72266"
    ]
   },
   {
@@ -781,22 +800,23 @@
    ]
   },
   {
-   "id": "3a5b11be-c8ed-5230-98fc-a35751f03e12",
-   "name": "Black File",
+   "id": "cbdd7566-0306-58e1-bcca-beb56f24a579",
+   "name": "Package Secured",
    "level": 18,
-   "textDescription": "<p>Your Compartment Case can hold 4 Bulk. Non-specialized scans can't detect its contents at all, and a specialized scan reveals them only if its check result meets or exceeds your class DC.</p>",
+   "textDescription": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> You or an ally within 30 feet who is carrying the mission cargo is reduced to 0 Hit Points.</p><br><hr><br><p>The cargo doesn't stay behind. You Stride up to your Speed to the cargo, Interact to take it, and Stride up to your Speed again. None of this movement triggers reactions.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
+   "action": 0,
    "reqFeats": [
-    "2c4b9547-9e7c-5533-9cc6-7267d1e724ff"
+    "ca444223-6e96-5563-a25a-16d194c72266"
    ]
   },
   {
    "id": "acf6eb3a-33cd-518a-ba55-eb7d8abd6322",
    "name": "Null-Breach Specialist Dedication",
    "level": 2,
-   "textDescription": "<em>Null-Breach Specialists are trained for shipboard entries, failed habitats, decompression zones, radiation wash and collapsed infrastructure, where the environment is as dangerous as the opposition.</em><p>You gain a +1 circumstance bonus to checks and saving throws against environmental hazards caused by vacuum, decompression, failing gravity, radiation leaks or unstable architecture. You also reduce forced movement caused by such hazards by 5 feet.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Null-Breach Specialist archetype.",
+   "textDescription": "<em>Null-Breach Specialists are trained for shipboard entries, failed habitats, decompression zones, radiation wash and collapsed infrastructure, where the environment is as dangerous as the opposition.</em><p>You become trained in Athletics or Piloting (your choice); if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p><p>You gain a +1 circumstance bonus to checks and saving throws against environmental hazards caused by vacuum, decompression, failing gravity, radiation leaks or unstable architecture. You also reduce forced movement caused by such hazards by 5 feet.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Null-Breach Specialist archetype.",
    "traits": "Archetype, Dedication",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -808,7 +828,7 @@
    "id": "3807afae-ead3-5d54-b38c-7fd82eed591e",
    "name": "Hull-Walker",
    "level": 4,
-   "textDescription": "<p>You gain a climb Speed equal to half your Speed while in zero gravity, on compromised surfaces or on a vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations.</p>",
+   "textDescription": "<p>You gain a climb Speed equal to half your Speed while in zero gravity, on compromised surfaces or on a vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations.</p><p>In zero gravity, you aren't untethered while you're in contact with a surface: a hull, wall, deck or ceiling.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -820,7 +840,7 @@
    "id": "8949b817-a852-5296-941e-6a72b448a7a5",
    "name": "Emergency Sealant Drill",
    "level": 6,
-   "textDescription": "<p><strong>Frequency</strong> once per 10 minutes</p><br><hr><br><p>You seal or stabilize a damaged door, panel, breach, hatch or console adjacent to you. Until the end of the encounter, that object gains a +2 circumstance bonus to AC and saving throws, and ongoing environmental harm from its current failure mode is paused unless the GM determines the damage is too large-scale.</p>",
+   "textDescription": "<p>You attempt to Disable a Device against an environmental hazard adjacent to you (a breach, failing seal, venting line or similar), using Crafting or Athletics instead of Thievery, with a +2 circumstance bonus. On a success, the hazard also can't act or deal damage on its next turn, in addition to the normal progress toward disabling it.</p><p>The door, panel, hatch or console you sealed gains a +2 circumstance bonus to AC and saving throws until the end of the encounter.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -833,7 +853,7 @@
    "id": "84e2f498-2662-5108-b6db-dbe5044e5b5f",
    "name": "Ignore the Sirens",
    "level": 8,
-   "textDescription": "<p>While in an area affected by alarms, emergency lighting, smoke, decompression, low gravity or lockdown warnings, you gain a +1 status bonus to Perception and initiative. Flat checks to target you because of concealment from those effects are DC 3 instead of DC 5.</p>",
+   "textDescription": "<p>While in an area affected by alarms, emergency lighting, smoke, decompression, low gravity or lockdown warnings, you gain a +1 status bonus to Perception and initiative, and the flat check to target a creature that's concealed by those effects is DC 3 for you instead of DC 5.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -845,7 +865,7 @@
    "id": "569a33d5-7e88-519d-8554-9e0ffd4c1ed9",
    "name": "Hard Insertion",
    "level": 10,
-   "textDescription": "<p>When you Force Open, Leap, Fly or Pilot through hazardous entry conditions as part of the first round of an encounter, you gain a +2 circumstance bonus to the relevant check. On a success, one ally within 30 feet can Step or Stride up to half their Speed as a reaction.</p>",
+   "textDescription": "<p>When you Force Open, Leap, Fly or Pilot through a breach, a forced door or a hazard, you gain a +2 circumstance bonus to the relevant check. Whatever the result, one ally within 30 feet can Stride up to half their Speed as a reaction to follow you in.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -857,7 +877,7 @@
    "id": "d06ce002-502f-5af5-8793-71254b70c103",
    "name": "Breach Anchor",
    "level": 12,
-   "textDescription": "<p>You and allies adjacent to you can't be moved by decompression, explosive venting or failing gravity unless you choose to be, and you can attach or release a tether as a free action once per round.</p>",
+   "textDescription": "<p>You and allies adjacent to you can't be moved by decompression, explosive venting or failing gravity unless you choose to be, and you can attach or release a tether as a free action once per round. Allies adjacent to you also gain your dedication's +1 circumstance bonus against environmental hazards. Effect: Breach Anchor</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -881,7 +901,7 @@
    "id": "0a834488-d1ae-52b1-9158-4be72078c158",
    "name": "Last Seal",
    "level": 18,
-   "textDescription": "<p><strong>Frequency</strong> once per day</p><br><hr><br><p>Once per day, you can use Emergency Sealant Drill as a single action, and it can seal a breach of any size up to a 20-foot square. Ongoing environmental harm from that breach stops for 1 minute regardless of its scale.</p>",
+   "textDescription": "<p>Emergency Sealant Drill takes you 1 action instead of 2. Once per day, when you use it, you can disable the hazard completely instead of rolling, if the hazard's level is equal to or lower than yours.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -893,7 +913,7 @@
    "id": "0df0412c-3d56-5d95-8a36-7805fa6ccaf0",
    "name": "Pattern Analyst Dedication",
    "level": 2,
-   "textDescription": "<em>Pattern Analysts bridge field work and signal review. They correlate fragments, identify false narratives and produce action from partial evidence before a room has reached consensus.</em><p>Once per hour, when you attempt to Recall Knowledge, Seek or Access Infosphere related to a clue, transmission, scene or device, you gain a +1 circumstance bonus to the roll. On a success, you also gain one additional narrow but useful inference chosen by the GM.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Pattern Analyst archetype.",
+   "textDescription": "<em>Pattern Analysts bridge field work and signal review. They correlate fragments, identify false narratives and produce action from partial evidence before a room has reached consensus.</em><p>You become trained in Computers, Occultism or Crafting (your choice); if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p><p>Once per scene, when you attempt to Recall Knowledge, Seek or Access Infosphere related to a clue, transmission, scene or device, you gain a +1 circumstance bonus to the roll. On a success, you also gain one additional narrow but useful inference chosen by the GM.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Pattern Analyst archetype.",
    "traits": "Archetype, Dedication",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -905,8 +925,8 @@
    "id": "1052f570-317c-55a2-8b3e-a1cd5898cb43",
    "name": "Baseline Deviation",
    "level": 4,
-   "textDescription": "<p>You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p>",
-   "traits": "Archetype",
+   "textDescription": "<p>You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
+   "traits": "Archetype, Skill",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
    "reqFeats": [
@@ -914,14 +934,14 @@
    ]
   },
   {
-   "id": "c15473d4-bc25-5286-899b-6ddd82c890a0",
-   "name": "Forecast Thread",
+   "id": "acd06fc4-1899-54d3-b20d-7ff4da37ee8b",
+   "name": "Read the Pattern",
    "level": 6,
-   "textDescription": "<p><strong>Frequency</strong> once per round</p><p><strong>Trigger</strong> You roll initiative.</p><br><hr><br><p>Choose one enemy or hazard you can observe. The first ally who attempts a saving throw against that target's effect before the end of your next turn gains a +1 status bonus to the save. Effect: Forecast Thread</p>",
+   "textDescription": "<p><strong>Frequency</strong> once per round</p><br><hr><br><p>You Recall Knowledge about a creature or hazard you can see, reading how it's about to act.</p><ul><li><strong>Critical Success</strong> As success, and your allies also gain a +1 circumstance bonus to AC against the target's attacks. Effect: Read the Pattern (Critical)</li><li><strong>Success</strong> Until the start of your next turn, you and your allies gain a +1 circumstance bonus to saving throws against the target's effects. Effect: Read the Pattern</li><li><strong>Failure</strong> No effect.</li></ul>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
-   "action": -1,
+   "action": 1,
    "reqFeats": [
     "0df0412c-3d56-5d95-8a36-7805fa6ccaf0"
    ]
@@ -930,8 +950,8 @@
    "id": "52f78bed-903e-5609-bda7-13a881393854",
    "name": "Correlate Evidence",
    "level": 8,
-   "textDescription": "<p>After 10 minutes studying two or more clues, witness accounts or data fragments tied to the same subject, ask the GM one of the following questions. The GM answers truthfully, though the answer can be brief or incomplete.</p><ul><li>Which of these is the deliberate lie?</li><li>What important connection are we overlooking?</li><li>What kind of event best explains all of this?</li></ul>",
-   "traits": "Archetype",
+   "textDescription": "<strong>Frequency</strong> once per day for each subject<p>After 10 minutes studying two or more clues, witness accounts or data fragments tied to the same subject, ask the GM one of the following questions. The GM answers truthfully, though the answer can be brief or incomplete.</p><ul><li>Which of these is the deliberate lie?</li><li>What important connection are we overlooking?</li><li>What kind of event best explains all of this?</li></ul><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
+   "traits": "Archetype, Skill",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
    "reqFeats": [
@@ -942,7 +962,7 @@
    "id": "28ecc9c7-b7dd-52e4-b166-8d12c06f449a",
    "name": "Controlled Briefing",
    "level": 10,
-   "textDescription": "<p>You spend 1 minute briefing allies on a target, scene or mission. Choose up to four willing creatures. The next time each chosen creature rolls initiative or Recall Knowledge about that subject before the end of the day, it gains a +1 status bonus. Effect: Controlled Briefing</p>",
+   "textDescription": "<p>You spend 1 minute briefing allies on a target, scene or mission. Choose up to four willing creatures. Each gains a +2 status bonus to initiative in the first encounter tied to that subject, and a +1 status bonus to Recall Knowledge about it until the end of the day. Effect: Controlled Briefing</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -966,12 +986,12 @@
    "id": "44494367-e558-5338-a430-06976a5acd35",
    "name": "Predictive Model",
    "level": 14,
-   "textDescription": "<p>When you use Forecast Thread, allies within 30 feet also gain a +1 circumstance bonus to AC against the chosen target until the end of your next turn. Effect: Predictive Model</p>",
+   "textDescription": "<p>When you use Read the Pattern and succeed, you get the effect of a critical success instead.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
    "reqFeats": [
-    "c15473d4-bc25-5286-899b-6ddd82c890a0"
+    "acd06fc4-1899-54d3-b20d-7ff4da37ee8b"
    ]
   },
   {
@@ -990,7 +1010,7 @@
    "id": "25ac8fcc-a9c0-5186-bd2f-fefb73e5c2ec",
    "name": "Vanguard Interdictor Dedication",
    "level": 2,
-   "textDescription": "<em>Vanguard Interdictors are front-line combat agents trained to hold extraction lanes, dominate confined ground and force hostile movement into bad choices.</em><p>When you're adjacent to a creature, that creature takes a –5-foot circumstance penalty to Speeds it uses to move away from you. This penalty doesn't stack with other penalties to movement from the same trigger.</p><p>You also gain a +1 circumstance bonus to checks to Grapple, Shove or Force Open in enclosed spaces such as corridors, lifts, airlocks, catwalks, or rooms no larger than a 20-foot burst.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Vanguard Interdictor archetype.",
+   "textDescription": "<em>Vanguard Interdictors are front-line combat agents trained to hold extraction lanes, dominate confined ground and force hostile movement into bad choices.</em><p>You become trained in Athletics or Intimidation (your choice); if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p><p>When you're adjacent to a creature, that creature takes a –5-foot circumstance penalty to Speeds it uses to move away from you. This penalty doesn't stack with other penalties to movement from the same trigger.</p><p>You also gain a +1 circumstance bonus to checks to Grapple, Shove or Force Open in enclosed spaces such as corridors, lifts, airlocks, catwalks, or rooms no larger than a 20-foot burst.</p><br><hr><br><strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Vanguard Interdictor archetype.",
    "traits": "Archetype, Dedication",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -1002,7 +1022,7 @@
    "id": "db58ddf9-a78c-54b3-8b7a-aefc26d24ebf",
    "name": "Hold the Threshold",
    "level": 4,
-   "textDescription": "<p>When you Take Cover adjacent to a doorway, hatch, gantry rail or similar choke point, you gain a +1 circumstance bonus to AC against the first melee attack made against you before the start of your next turn. Effect: Hold the Threshold</p>",
+   "textDescription": "<p>When you Take Cover adjacent to a doorway, hatch, gantry rail or similar narrow passage, allies behind you gain standard cover (+2 circumstance bonus to AC) against attacks that pass through your position, until you move. Effect: Hold the Threshold</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -1014,7 +1034,7 @@
    "id": "53f61c8a-3382-5661-8def-b7d8064a0414",
    "name": "Shock Entry",
    "level": 6,
-   "textDescription": "<p>If you move at least 10 feet and then Strike a creature in the same turn, that creature is off-guard against the Strike. If the Strike hits, the target also takes a –1 circumstance penalty to attack rolls until the start of its next turn. Effect: Shock Entry</p>",
+   "textDescription": "<p>Once per turn, after you Stride at least 10 feet, the target of your next Strike that turn is off-guard against it. If that Strike hits, the target also takes a –1 circumstance penalty to attack rolls until the start of its next turn. Effect: Shock Entry</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -1026,7 +1046,7 @@
    "id": "3f7b95e2-fe85-51e8-a057-c5e829d2c451",
    "name": "Extraction Wall",
    "level": 8,
-   "textDescription": "<p><strong>Trigger</strong> An ally within 15 feet uses a move action to leave an enemy's reach.</p><br><hr><br><p>You Step up to 10 feet toward that enemy. If you end adjacent to it, the enemy takes a –1 circumstance penalty to any reactive Strike it makes against your ally.</p>",
+   "textDescription": "<p><strong>Trigger</strong> An ally within 15 feet uses a move action to leave an enemy's reach.</p><br><hr><br><p>You Stride up to half your Speed toward that enemy. If you end adjacent to it, your ally's movement doesn't trigger reactions from that enemy.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -1063,7 +1083,7 @@
    "id": "1212b0f3-5e6c-5314-bf20-c3b68512aa16",
    "name": "Breach Breaker",
    "level": 14,
-   "textDescription": "<p>When you successfully Shove an enemy, you can push it up to 10 feet farther than normal; on a critical success it's also knocked prone. You can follow it as normal for the extra distance.</p>",
+   "textDescription": "<p>When you successfully Shove an enemy, you can push it up to 10 feet farther than normal; on a critical success it's also knocked prone. You can follow it as normal for the extra distance. If the enemy is pushed into a wall, an obstacle or another creature, it takes bludgeoning damage equal to your level.</p>",
    "traits": "Archetype",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -1451,12 +1471,12 @@
  ],
  "listCustomSpecial": [
   {
-   "name": "Courier's Seal",
-   "id": "965510c3-1e86-5620-ad39-05a5e9b71378",
-   "description": "<p><strong>Trigger</strong> You Interact to pick up, draw, pass or secure an unattended object of 1 Bulk or less.</p><br><hr><br><p>Until the start of your next turn, attempts to identify the object at a glance, notice that it's unusual, or Recall Knowledge about its immediate significance take a –1 circumstance penalty.</p>",
-   "traits": "Darkstar",
+   "name": "Hand-Off",
+   "id": "61fee6e3-d4c4-59e9-9f71-018db18db75b",
+   "description": "<p>You Interact to pass an item of 1 Bulk or less that you're holding to an adjacent ally who has a hand free, or to take such an item from an adjacent ally who's willing to give it. This Interact doesn't trigger reactions.</p><p>Until the start of your next turn, attempts to identify the item at a glance, notice that it's unusual, or Recall Knowledge about its significance take a –2 circumstance penalty.</p>",
+   "traits": "Manipulate",
    "src": "Darkstar Campaign Setting",
-   "actions": 0,
+   "actions": 1,
    "databaseID": 1
   }
  ]

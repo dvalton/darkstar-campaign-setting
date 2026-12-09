@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>When you use Forecast Thread, allies within 30 feet also gain a +1 circumstance bonus to AC against the chosen target until the end of your next turn. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.Y9zO7j9soz3gmvOK]</p>"
+      "value": "<p>When you use Read the Pattern and succeed, you get the effect of a critical success instead.</p>"
     },
     "level": {
       "value": 14
@@ -21,11 +21,23 @@
     "prerequisites": {
       "value": [
         {
-          "value": "Forecast Thread"
+          "value": "Read the Pattern"
         }
       ]
     },
-    "rules": [],
+    "rules": [
+      {
+        "key": "AdjustDegreeOfSuccess",
+        "selector": "skill-check",
+        "predicate": [
+          "reading-the-pattern",
+          "action:recall-knowledge"
+        ],
+        "adjustment": {
+          "success": "one-degree-better"
+        }
+      }
+    ],
     "subfeatures": {
       "proficiencies": {},
       "senses": {},

@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>While in an area affected by alarms, emergency lighting, smoke, decompression, low gravity or lockdown warnings, you gain a +1 status bonus to Perception and initiative. Flat checks to target you because of concealment from those effects are DC 3 instead of DC 5.</p>"
+      "value": "<p>While in an area affected by alarms, emergency lighting, smoke, decompression, low gravity or lockdown warnings, you gain a +1 status bonus to Perception and initiative, and the flat check to target a creature that's concealed by those effects is DC 3 for you instead of DC 5.</p>"
     },
     "level": {
       "value": 8

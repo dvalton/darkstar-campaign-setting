@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<em>Black File Couriers move sensitive data, biological samples, restricted devices and living witnesses through unstable environments, trained in chain of custody, low-signature movement and denial of hostile interpretation.</em>\n<p>You gain the @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.DWXSlGmvyeFTLKT2] reaction.</p>\n<p>While carrying 1 Bulk or less of mission-critical gear, you gain a +1 circumstance bonus to checks to @UUID[Compendium.sf2e.actions.Item.qVNVSmsgpKFGk9hV], to @UUID[Compendium.sf2e.actions.Item.GkmbTGfg8KcgynOA] involving carried cargo, and to @UUID[Compendium.sf2e.actions.Item.VMozDqMMuK5kpoX4].</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Black File Courier archetype."
+      "value": "<em>Black File Couriers move sensitive data, biological samples, restricted devices and living witnesses through unstable environments, trained in chain of custody, low-signature movement and denial of hostile interpretation.</em>\n<p>You become trained in Stealth; if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p>\n<p>You gain the @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.pHtbH3glz5HOvCLo] action.</p>\n<p>While carrying 1 Bulk or less of mission-critical gear (the mission cargo), you gain a +1 circumstance bonus to checks to @UUID[Compendium.sf2e.actions.Item.qVNVSmsgpKFGk9hV], to @UUID[Compendium.sf2e.actions.Item.GkmbTGfg8KcgynOA] involving carried cargo, and to @UUID[Compendium.sf2e.actions.Item.VMozDqMMuK5kpoX4].</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Black File Courier archetype."
     },
     "level": {
       "value": 2
@@ -27,14 +27,20 @@
     },
     "rules": [
       {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.stealth.rank",
+        "value": "ternary(gte(@actor.level,7),2,1)"
+      },
+      {
         "key": "GrantItem",
-        "uuid": "Compendium.darkstar-campaign-setting.darkstar-feats.Item.DWXSlGmvyeFTLKT2"
+        "uuid": "Compendium.darkstar-campaign-setting.darkstar-feats.Item.pHtbH3glz5HOvCLo"
       },
       {
         "key": "RollOption",
         "option": "mission-cargo",
         "toggleable": true,
-        "label": "Carrying 1 Bulk or less of mission-critical gear"
+        "label": "Carrying the mission cargo (1 Bulk or less of mission-critical gear)"
       },
       {
         "key": "FlatModifier",

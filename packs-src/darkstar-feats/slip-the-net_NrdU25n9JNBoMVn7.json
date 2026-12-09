@@ -1,0 +1,54 @@
+{
+  "_id": "NrdU25n9JNBoMVn7",
+  "_key": "!items!NrdU25n9JNBoMVn7",
+  "name": "Slip the Net",
+  "type": "feat",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/black-file-courier.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 2
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>You @UUID[Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6] twice. If you're carrying the mission cargo, this movement doesn't trigger reactions, and you can move through the space of one enemy during it.</p>"
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": [
+        {
+          "value": "Black File Courier Dedication"
+        }
+      ]
+    },
+    "rules": [],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "archetype"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "slip-the-net"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

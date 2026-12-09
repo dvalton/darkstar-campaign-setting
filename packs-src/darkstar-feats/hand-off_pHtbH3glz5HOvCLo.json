@@ -1,0 +1,38 @@
+{
+  "_id": "pHtbH3glz5HOvCLo",
+  "_key": "!items!pHtbH3glz5HOvCLo",
+  "name": "Hand-Off",
+  "type": "action",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/black-file-courier.webp",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "offensive",
+    "description": {
+      "value": "<p>You Interact to pass an item of 1 Bulk or less that you're holding to an adjacent ally who has a hand free, or to take such an item from an adjacent ally who's willing to give it. This Interact doesn't trigger reactions.</p>\n<p>Until the start of your next turn, attempts to identify the item at a glance, notice that it's unusual, or @UUID[Compendium.sf2e.actions.Item.1OagaWtBpVXExToo] about its significance take a –2 circumstance penalty.</p>"
+    },
+    "rules": [],
+    "traits": {
+      "value": [
+        "manipulate"
+      ]
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "hand-off"
+  },
+  "effects": [],
+  "folder": "QcWBJzUjXyveVTRZ",
+  "flags": {}
+}

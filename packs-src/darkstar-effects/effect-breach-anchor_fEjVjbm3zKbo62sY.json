@@ -1,0 +1,67 @@
+{
+  "_id": "fEjVjbm3zKbo62sY",
+  "_key": "!items!fEjVjbm3zKbo62sY",
+  "name": "Effect: Breach Anchor",
+  "type": "effect",
+  "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/null-breach-specialist.webp",
+  "system": {
+    "description": {
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.imQFpJJyg9yRU9zs] while adjacent to the specialist. +1 circumstance bonus to checks and saving throws against environmental hazards.</p>"
+    },
+    "duration": {
+      "expiry": "turn-start",
+      "sustained": false,
+      "unit": "unlimited",
+      "value": -1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "environmental-hazard",
+        "toggleable": true,
+        "label": "Facing an environmental hazard",
+        "value": true
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "saving-throw",
+          "skill-check"
+        ],
+        "type": "circumstance",
+        "value": 1,
+        "predicate": [
+          "environmental-hazard"
+        ],
+        "label": "Breach Anchor"
+      }
+    ],
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "value": []
+    },
+    "fromSpell": false,
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Darkstar Campaign Setting"
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "slug": "effect-breach-anchor"
+  },
+  "effects": [],
+  "folder": "eFx6WJUKLHhW0FKg",
+  "flags": {}
+}

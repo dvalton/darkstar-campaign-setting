@@ -11,9 +11,9 @@
     "actions": {
       "value": null
     },
-    "category": "class",
+    "category": "skill",
     "description": {
-      "value": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p>"
+      "value": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p>\n<p>Once per round, you can Interact to draw an item from the case as a free action.</p>\n<p>At 18th level, the case holds 4 Bulk, non-specialized scans can't detect its contents at all, and a specialized scan reveals them only if its check result meets or exceeds your class DC.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat."
     },
     "level": {
       "value": 4
@@ -34,7 +34,8 @@
     "traits": {
       "rarity": "common",
       "value": [
-        "archetype"
+        "archetype",
+        "skill"
       ]
     },
     "publication": {

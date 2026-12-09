@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>When you @UUID[Compendium.sf2e.actions.Item.ust1jJSCZQUhBZIz] adjacent to a doorway, hatch, gantry rail or similar choke point, you gain a +1 circumstance bonus to AC against the first melee attack made against you before the start of your next turn. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.IRikdtUi6PiqeETB]</p>"
+      "value": "<p>When you @UUID[Compendium.sf2e.actions.Item.ust1jJSCZQUhBZIz] adjacent to a doorway, hatch, gantry rail or similar narrow passage, allies behind you gain standard cover (+2 circumstance bonus to AC) against attacks that pass through your position, until you move. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.IRikdtUi6PiqeETB]</p>"
     },
     "level": {
       "value": 4

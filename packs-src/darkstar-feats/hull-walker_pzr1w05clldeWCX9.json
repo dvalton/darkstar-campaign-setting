@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>You gain a climb Speed equal to half your Speed while in zero gravity, on compromised surfaces or on a vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations.</p>"
+      "value": "<p>You gain a climb Speed equal to half your Speed while in zero gravity, on compromised surfaces or on a vessel's exterior. If you already have a climb Speed, it increases by 10 feet in those situations.</p>\n<p>In zero gravity, you aren't untethered while you're in contact with a surface: a hull, wall, deck or ceiling.</p>"
     },
     "level": {
       "value": 4

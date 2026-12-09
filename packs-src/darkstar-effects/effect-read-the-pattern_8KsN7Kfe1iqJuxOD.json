@@ -1,15 +1,15 @@
 {
-  "_id": "Y9zO7j9soz3gmvOK",
-  "_key": "!items!Y9zO7j9soz3gmvOK",
-  "name": "Effect: Predictive Model",
+  "_id": "8KsN7Kfe1iqJuxOD",
+  "_key": "!items!8KsN7Kfe1iqJuxOD",
+  "name": "Effect: Read the Pattern",
   "type": "effect",
   "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/pattern-analyst.webp",
   "system": {
     "description": {
-      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.7pL8rBZFfIJclxLp]. You gain a +1 circumstance bonus to AC against the forecast target until the end of the analyst's next turn.</p>"
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.ImJlhv0h89xoP8Qy]. +1 circumstance bonus to saving throws against the read creature's or hazard's effects until the start of the analyst's next turn.</p>"
     },
     "duration": {
-      "expiry": "turn-end",
+      "expiry": "turn-start",
       "sustained": false,
       "unit": "rounds",
       "value": 1
@@ -19,21 +19,21 @@
     },
     "rules": [
       {
+        "key": "RollOption",
+        "option": "read-the-pattern",
+        "toggleable": true,
+        "label": "The save is against the read target",
+        "value": true
+      },
+      {
         "key": "FlatModifier",
-        "selector": "ac",
+        "selector": "saving-throw",
         "type": "circumstance",
         "value": 1,
         "predicate": [
-          "predictive-model-target"
+          "read-the-pattern"
         ],
-        "label": "Predictive Model"
-      },
-      {
-        "key": "RollOption",
-        "option": "predictive-model-target",
-        "toggleable": true,
-        "label": "Attacked by the forecast target",
-        "value": true
+        "label": "Read the Pattern"
       }
     ],
     "start": {
@@ -56,7 +56,7 @@
       "version": 0.961,
       "previous": null
     },
-    "slug": "effect-predictive-model"
+    "slug": "effect-read-the-pattern"
   },
   "effects": [],
   "folder": "eFx6WJUKLHhW0FKg",

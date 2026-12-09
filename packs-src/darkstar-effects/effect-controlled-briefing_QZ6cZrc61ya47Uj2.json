@@ -6,7 +6,7 @@
   "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/pattern-analyst.webp",
   "system": {
     "description": {
-      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.xmmYfB4zalWTWPVW]. The next time you roll initiative or Recall Knowledge about the briefed subject before the end of the day, you gain a +1 status bonus.</p>"
+      "value": "<p>Granted by @UUID[Compendium.darkstar-campaign-setting.darkstar-feats.Item.xmmYfB4zalWTWPVW]. +2 status bonus to initiative in the first encounter tied to the briefed subject (remove that bonus after rolling it) and +1 status bonus to Recall Knowledge about the subject until the end of the day.</p>"
     },
     "duration": {
       "expiry": "turn-start",
@@ -19,10 +19,20 @@
     },
     "rules": [
       {
+        "key": "RollOption",
+        "option": "briefing-initiative",
+        "toggleable": true,
+        "label": "First encounter tied to the briefed subject",
+        "value": true
+      },
+      {
         "key": "FlatModifier",
         "selector": "initiative",
         "type": "status",
-        "value": 1,
+        "value": 2,
+        "predicate": [
+          "briefing-initiative"
+        ],
         "label": "Controlled Briefing"
       },
       {

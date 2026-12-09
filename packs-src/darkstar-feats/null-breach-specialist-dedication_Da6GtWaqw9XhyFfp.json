@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<em>Null-Breach Specialists are trained for shipboard entries, failed habitats, decompression zones, radiation wash and collapsed infrastructure, where the environment is as dangerous as the opposition.</em>\n<p>You gain a +1 circumstance bonus to checks and saving throws against environmental hazards caused by vacuum, decompression, failing gravity, radiation leaks or unstable architecture. You also reduce forced movement caused by such hazards by 5 feet.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Null-Breach Specialist archetype."
+      "value": "<em>Null-Breach Specialists are trained for shipboard entries, failed habitats, decompression zones, radiation wash and collapsed infrastructure, where the environment is as dangerous as the opposition.</em>\n<p>You become trained in Athletics or Piloting (your choice); if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p>\n<p>You gain a +1 circumstance bonus to checks and saving throws against environmental hazards caused by vacuum, decompression, failing gravity, radiation leaks or unstable architecture. You also reduce forced movement caused by such hazards by 5 feet.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Null-Breach Specialist archetype."
     },
     "level": {
       "value": 2
@@ -26,6 +26,27 @@
       ]
     },
     "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "nullBreachSkill",
+        "prompt": "Choose a skill to become trained in",
+        "choices": [
+          {
+            "label": "Athletics",
+            "value": "athletics"
+          },
+          {
+            "label": "Piloting",
+            "value": "piloting"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.{item|flags.pf2e.rulesSelections.nullBreachSkill}.rank",
+        "value": "ternary(gte(@actor.level,7),2,1)"
+      },
       {
         "key": "RollOption",
         "option": "environmental-hazard",

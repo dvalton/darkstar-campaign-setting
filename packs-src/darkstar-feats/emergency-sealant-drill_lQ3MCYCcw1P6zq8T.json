@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p>You seal or stabilize a damaged door, panel, breach, hatch or console adjacent to you. Until the end of the encounter, that object gains a +2 circumstance bonus to AC and saving throws, and ongoing environmental harm from its current failure mode is paused unless the GM determines the damage is too large-scale.</p>"
+      "value": "<p>You attempt to @UUID[Compendium.sf2e.actions.Item.cYdz2grcOcRt4jk6] against an environmental hazard adjacent to you (a breach, failing seal, venting line or similar), using Crafting or Athletics instead of Thievery, with a +2 circumstance bonus. On a success, the hazard also can't act or deal damage on its next turn, in addition to the normal progress toward disabling it.</p>\n<p>The door, panel, hatch or console you sealed gains a +2 circumstance bonus to AC and saving throws until the end of the encounter.</p>"
     },
     "level": {
       "value": 6
@@ -25,7 +25,27 @@
         }
       ]
     },
-    "rules": [],
+    "rules": [
+      {
+        "key": "RollOption",
+        "option": "sealant-drill",
+        "toggleable": true,
+        "label": "Emergency Sealant Drill"
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "crafting",
+          "athletics"
+        ],
+        "type": "circumstance",
+        "value": 2,
+        "predicate": [
+          "sealant-drill"
+        ],
+        "label": "Emergency Sealant Drill"
+      }
+    ],
     "subfeatures": {
       "proficiencies": {},
       "senses": {},
@@ -36,10 +56,6 @@
       "value": [
         "archetype"
       ]
-    },
-    "frequency": {
-      "max": 1,
-      "per": "PT10M"
     },
     "publication": {
       "license": "ORC",

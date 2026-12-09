@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.0
+
+Revision of the four DSC archetypes, so none of their feats is a trap option.
+
+- **All dedications** now make you trained in a skill (expert at 7th level): Stealth (Black File Courier), Athletics or Piloting (Null-Breach Specialist), Computers, Occultism or Crafting (Pattern Analyst), Athletics or Intimidation (Vanguard Interdictor).
+- **Also skill feats**: Compartment Case, Seal the Record, Cutout Network, Baseline Deviation and Correlate Evidence can be taken in place of a skill feat.
+- **Black File Courier**: Courier's Seal is replaced by **Hand-Off** (pass or take an item without triggering reactions). Compartment Case draws an item as a free action once per round and gains the old Black File upgrade at 18th level. Ghost Transit lets you and an ally reposition when you roll Stealth or Deception for initiative. Cutout Network gains the old Dead Drop Mastery upgrade at 12th level. Seal the Record moves to 4th level. New: **Slip the Net** (10), **Cover the Package** (12) and **Package Secured** (18). Dead Drop Mastery and Black File are removed.
+- **Null-Breach Specialist**: Hull-Walker also stops you being untethered while touching a surface (applied automatically by scene gravity). Emergency Sealant Drill now uses the hazard rules (Disable a Device with Crafting or Athletics, +2) with no frequency. Ignore the Sirens now helps you, not your enemies. Hard Insertion works in any round. Breach Anchor shares your bonus against hazards with adjacent allies. Last Seal makes the drill a single action and fully disables a hazard once per day.
+- **Pattern Analyst**: once per scene instead of once per hour. **Read the Pattern** (6) replaces Forecast Thread: Recall Knowledge each round to give allies +1 to saves (and AC on a critical success) against a target. Correlate Evidence is limited to once per day per subject. Controlled Briefing gives +2 to the first initiative. Predictive Model upgrades Read the Pattern successes to critical successes.
+- **Vanguard Interdictor**: Hold the Threshold gives allies behind you standard cover. Shock Entry applies only to the first Strike after a 10-foot Stride. Extraction Wall is a half-Speed Stride that stops the enemy's reactions against your ally. Dominant Position's toggle switches itself off after one roll. Breach Breaker deals collision damage.
+- Characters who already have these feats keep the old versions until you replace them from the compendium.
+
 ## 1.4.0
 
 - Contact Index: the contact list and the dossier now scroll independently, so long dossiers can be read to the end.

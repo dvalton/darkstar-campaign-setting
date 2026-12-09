@@ -11,9 +11,9 @@
     "actions": {
       "value": null
     },
-    "category": "class",
+    "category": "skill",
     "description": {
-      "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian route that bypasses one obvious checkpoint.</p>"
+      "value": "<p><strong>Frequency</strong> once per day</p><hr /><p>During an urban, station or settlement mission, you declare that you prepared a cutout contact or dead-drop chain in advance. The GM determines the exact form, but it can do one of the following without a roll: hold a Small or smaller package for up to 24 hours, relay a brief secure message, or provide a temporary civilian route that bypasses one obvious checkpoint.</p>\n<p>At 12th level, your chains run deeper: you can use Cutout Network twice per day, the package can be Medium or smaller, and the civilian route can bypass up to two obvious checkpoints.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat."
     },
     "level": {
       "value": 8
@@ -34,7 +34,8 @@
     "traits": {
       "rarity": "common",
       "value": [
-        "archetype"
+        "archetype",
+        "skill"
       ]
     },
     "frequency": {

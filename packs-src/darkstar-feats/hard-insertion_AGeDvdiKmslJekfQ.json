@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>When you Force Open, Leap, Fly or Pilot through hazardous entry conditions as part of the first round of an encounter, you gain a +2 circumstance bonus to the relevant check. On a success, one ally within 30 feet can Step or Stride up to half their Speed as a reaction.</p>"
+      "value": "<p>When you Force Open, Leap, Fly or Pilot through a breach, a forced door or a hazard, you gain a +2 circumstance bonus to the relevant check. Whatever the result, one ally within 30 feet can Stride up to half their Speed as a reaction to follow you in.</p>"
     },
     "level": {
       "value": 10
@@ -30,7 +30,7 @@
         "key": "RollOption",
         "option": "hard-insertion",
         "toggleable": true,
-        "label": "Hazardous entry during the first round"
+        "label": "Going through a breach, forced door or hazard"
       },
       {
         "key": "FlatModifier",

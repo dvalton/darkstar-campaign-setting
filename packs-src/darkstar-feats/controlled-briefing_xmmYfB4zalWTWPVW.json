@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p>You spend 1 minute briefing allies on a target, scene or mission. Choose up to four willing creatures. The next time each chosen creature rolls initiative or Recall Knowledge about that subject before the end of the day, it gains a +1 status bonus. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.QZ6cZrc61ya47Uj2]</p>"
+      "value": "<p>You spend 1 minute briefing allies on a target, scene or mission. Choose up to four willing creatures. Each gains a +2 status bonus to initiative in the first encounter tied to that subject, and a +1 status bonus to Recall Knowledge about it until the end of the day. @UUID[Compendium.darkstar-campaign-setting.darkstar-effects.Item.QZ6cZrc61ya47Uj2]</p>"
     },
     "level": {
       "value": 10

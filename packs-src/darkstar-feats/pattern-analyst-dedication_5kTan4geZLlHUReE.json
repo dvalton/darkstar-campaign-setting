@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<em>Pattern Analysts bridge field work and signal review. They correlate fragments, identify false narratives and produce action from partial evidence before a room has reached consensus.</em>\n<p>Once per hour, when you attempt to @UUID[Compendium.sf2e.actions.Item.1OagaWtBpVXExToo], @UUID[Compendium.sf2e.actions.Item.BlAOM2X92SI6HMtJ] or @UUID[Compendium.sf2e.actions.Item.Yn4jLPVWVE1vtAaF] related to a clue, transmission, scene or device, you gain a +1 circumstance bonus to the roll. On a success, you also gain one additional narrow but useful inference chosen by the GM.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Pattern Analyst archetype."
+      "value": "<em>Pattern Analysts bridge field work and signal review. They correlate fragments, identify false narratives and produce action from partial evidence before a room has reached consensus.</em>\n<p>You become trained in Computers, Occultism or Crafting (your choice); if you were already trained, you become trained in another skill of your choice. At 7th level, you become an expert in the skill this feat trained.</p>\n<p>Once per scene, when you attempt to @UUID[Compendium.sf2e.actions.Item.1OagaWtBpVXExToo], @UUID[Compendium.sf2e.actions.Item.BlAOM2X92SI6HMtJ] or @UUID[Compendium.sf2e.actions.Item.Yn4jLPVWVE1vtAaF] related to a clue, transmission, scene or device, you gain a +1 circumstance bonus to the roll. On a success, you also gain one additional narrow but useful inference chosen by the GM.</p><hr />\n<strong>Special</strong> You can't select another dedication feat until you have gained two other feats from the Pattern Analyst archetype."
     },
     "level": {
       "value": 2
@@ -27,10 +27,35 @@
     },
     "rules": [
       {
+        "key": "ChoiceSet",
+        "flag": "patternSkill",
+        "prompt": "Choose a skill to become trained in",
+        "choices": [
+          {
+            "label": "Computers",
+            "value": "computers"
+          },
+          {
+            "label": "Occultism",
+            "value": "occultism"
+          },
+          {
+            "label": "Crafting",
+            "value": "crafting"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "upgrade",
+        "path": "system.skills.{item|flags.pf2e.rulesSelections.patternSkill}.rank",
+        "value": "ternary(gte(@actor.level,7),2,1)"
+      },
+      {
         "key": "RollOption",
         "option": "pattern-analyst",
         "toggleable": true,
-        "label": "Use Pattern Analyst (once per hour)"
+        "label": "Use Pattern Analyst (once per scene)"
       },
       {
         "key": "FlatModifier",

@@ -1,19 +1,19 @@
 {
-  "_id": "kr3nuTvpspNXBJ5e",
-  "_key": "!items!kr3nuTvpspNXBJ5e",
-  "name": "Dead Drop Mastery",
+  "_id": "KZzOUj7oQ1jJulj7",
+  "_key": "!items!KZzOUj7oQ1jJulj7",
+  "name": "Cover the Package",
   "type": "feat",
   "img": "modules/darkstar-campaign-setting/assets/icons/archetypes/black-file-courier.webp",
   "system": {
     "actionType": {
-      "value": "passive"
+      "value": "reaction"
     },
     "actions": {
       "value": null
     },
     "category": "class",
     "description": {
-      "value": "<p>Your cutout chains run deep. You can use Cutout Network twice per day, the package it holds can be Medium or smaller, and the civilian route can bypass up to two obvious checkpoints.</p>"
+      "value": "<p><strong>Trigger</strong> An ally adjacent to you who is carrying the mission cargo is targeted by a Strike.</p><hr /><p>You put yourself between the shot and the cargo. You become the target of the triggering Strike instead of your ally. If you aren't a valid target for it, this reaction has no effect.</p>"
     },
     "level": {
       "value": 12
@@ -21,7 +21,7 @@
     "prerequisites": {
       "value": [
         {
-          "value": "Cutout Network"
+          "value": "Black File Courier Dedication"
         }
       ]
     },
@@ -46,7 +46,7 @@
       "version": 0.961,
       "previous": null
     },
-    "slug": "dead-drop-mastery"
+    "slug": "cover-the-package"
   },
   "effects": [],
   "folder": "QcWBJzUjXyveVTRZ",

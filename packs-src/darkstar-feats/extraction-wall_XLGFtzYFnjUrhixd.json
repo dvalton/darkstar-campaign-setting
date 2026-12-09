@@ -13,7 +13,7 @@
     },
     "category": "class",
     "description": {
-      "value": "<p><strong>Trigger</strong> An ally within 15 feet uses a move action to leave an enemy's reach.</p><hr /><p>You Step up to 10 feet toward that enemy. If you end adjacent to it, the enemy takes a –1 circumstance penalty to any reactive Strike it makes against your ally.</p>"
+      "value": "<p><strong>Trigger</strong> An ally within 15 feet uses a move action to leave an enemy's reach.</p><hr /><p>You @UUID[Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6] up to half your Speed toward that enemy. If you end adjacent to it, your ally's movement doesn't trigger reactions from that enemy.</p>"
     },
     "level": {
       "value": 8
