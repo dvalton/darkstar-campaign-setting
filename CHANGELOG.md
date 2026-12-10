@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.7.0
+
+More of the Darkstar System Map (Astrogation 0.2.0) in the campaign tools. Without the map, everything works as before.
+
+- **View on map** in the Contact Index: a contact's whereabouts open the map on that site or world.
+- **Exact signal delay.** With the map active, the Contact Index and the Tactical Net measure delay with the map's orbits, sites included. Contacts at a site among the planets (the Helios O'Neill Habitat) now get a delay too.
+- **Photon Clock** (light-delay calculator): with the map, it offers the map's sites, uses exact orbits (travel aims at where the target will be) and gets a **View on map** button that opens the map's light ruler between the two places.
+- **Helios O'Neill Habitat**, between Earth and Mars, replaces "Helios Habitat (Venus traffic web)" in the Photon Clock and the contact editor, with its own orbit for the estimate when the map is off.
+
 ## 1.6.0
 
 Ready for the **Darkstar System Map** (Astrogation), the new 3D map of the Solar System.

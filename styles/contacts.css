@@ -302,3 +302,9 @@
 .dci-ph[data-status="detained"] .dci-ring { border-color: #ff9a6a; box-shadow: inset 0 0 0 3px rgba(4, 6, 10, 0.9), inset 0 0 0 4px rgba(255, 154, 106, 0.6); }
 .dci-ph[data-status="compromised"] .dci-ring { border-color: var(--att-hostile); }
 .dci-ph[data-status="turned"] .dci-ring { border-color: #e58ad9; }
+/* "View on map" (Darkstar System Map): a small inline link, immune to Foundry's full-width button style. */
+.dci .dci-maplink { display: inline-flex; align-items: center; gap: 4px; width: auto; height: auto; min-height: 0; margin: 0 0 0 8px; padding: 1px 8px; vertical-align: 1px;
+  border: 1px solid rgba(159, 214, 255, 0.35); border-radius: 999px; background: rgba(159, 214, 255, 0.06); box-shadow: none; color: var(--ci-ice);
+  font-family: var(--ci-mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.5; cursor: pointer; white-space: nowrap; }
+.dci .dci-maplink:hover { background: var(--ci-ice-dim); }
+.dci .dci-maplink svg { width: 11px; height: 11px; flex: none; }

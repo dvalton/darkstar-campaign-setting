@@ -10,6 +10,7 @@ const para = (s) => esc(s).split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, "<b
 
 const ICONS = {
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+  pin: '<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/>',
   net: '<circle cx="12" cy="12" r="2.2"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.6 4.6a10.4 10.4 0 0 0 0 14.8M19.4 4.6a10.4 10.4 0 0 1 0 14.8"/>',
   eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.8"/>',
   eyeoff: '<path d="M3 3l18 18M10.6 5.6A9.8 9.8 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-3 3.6M6.6 6.6A16.6 16.6 0 0 0 2.5 12S6 18.5 12 18.5a9.4 9.4 0 0 0 4.4-1.1"/>',
@@ -97,7 +98,7 @@ function section(key, f, t, gm) {
 }
 
 export function dossier(p, ctx) {
-  const { t, gm, notes = {}, lag, party, extras } = ctx;
+  const { t, gm, notes = {}, lag, party, extras, mapTo } = ctx;
   if (!p) return `<div class="dci-dossier dci-empty"><div class="dci-empty-mark">${icon("search")}</div><p>${esc(t("SelectHint"))}</p></div>`;
   const f = p.fields;
   const att = f.attitude?.value;
@@ -105,7 +106,8 @@ export function dossier(p, ctx) {
   const place = f.place;
   const tierName = t(`Tier.${tierKey(p.tier)}`);
   const loc = place?.redacted ? `<span class="dci-mini-redact">${esc(t("Redacted"))}</span>`
-    : place?.value?.label ? esc(place.value.label) : `<span class="dci-muted">${esc(t("LocUnknown"))}</span>`;
+    : place?.value?.label ? esc(place.value.label) + (mapTo ? ` <button type="button" class="dci-maplink" data-action="view-map" data-to="${esc(mapTo)}">${icon("pin")}${esc(t("ViewOnMap"))}</button>` : "")
+      : `<span class="dci-muted">${esc(t("LocUnknown"))}</span>`;
   const lagTxt = place?.redacted ? `<span class="dci-mini-redact">${esc(t("Redacted"))}</span>`
     : lag ? `<strong>${esc(fmtLag(lag.oneWay))}</strong> <span class="dci-muted">${esc(t("LagOne"))}</span> · ${esc(fmtLag(lag.roundTrip))} <span class="dci-muted">${esc(t("LagRound"))}</span>`
       : `<span class="dci-muted">${esc(t("LagNone"))}</span>`;
@@ -183,7 +185,7 @@ export function editor(c, { t, places, characters }) {
   const opt = (v, label, cur) => `<option value="${esc(v)}" ${v === cur ? "selected" : ""}>${esc(label)}</option>`;
   const txt = (name, label, value) => `<label class="dci-field"><span>${esc(label)}</span><input type="text" name="${name}" value="${esc(value ?? "")}"></label>`;
   const area = (name, label, value, rows = 3, extra = "") => `<label class="dci-field dci-field-wide"><span>${esc(label)}${extra}</span><textarea name="${name}" rows="${rows}">${esc(value ?? "")}</textarea></label>`;
-  const bodies = ["", "mercury", "venus", "earth", "mars", "ceres", "jupiter", "saturn", "uranus", "neptune"];
+  const bodies = ["", "mercury", "venus", "earth", "mars", "helios", "ceres", "jupiter", "saturn", "uranus", "neptune"];
   const known = presetIndex(places, c.place);
   const placeKnown = known >= 0 ? places[known] : null;
   return `<form class="dci-editor" data-id="${esc(c.id)}" autocomplete="off">

@@ -43,6 +43,7 @@
  "DCS.CI.Lab.loc": "LOC",
  "DCS.CI.Lab.lag": "LAG",
  "DCS.CI.Lab.net": "NET",
+ "DCS.CI.ViewOnMap": "View on map",
  "DCS.CI.LocUnknown": "Whereabouts unknown",
  "DCS.CI.LagOne": "one way",
  "DCS.CI.LagRound": "round trip",

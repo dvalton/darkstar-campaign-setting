@@ -1,9 +1,10 @@
 /**
  * Darkstar Campaign Setting — world setup, scene gravity, light-lag, mission retrieval, ancestry migration.
  */
-import { BODIES, PLACES, PROFILES, report, fmtDuration } from "./core/orbits.mjs";
+import { BODIES, PLACES, PROFILES, AU_KM, report, fmtDuration } from "./core/orbits.mjs";
 import { budget, eligibility, credits } from "./core/retrieval.mjs";
 import { gameDate } from "./core/gamedate.mjs";
+import { placePresets, presetIndex, mapApi, mapTarget } from "./core/places.mjs";
 import { ContactIndex } from "./contacts/app.mjs";
 import { registerSettings as registerContactSettings, ensurePublic, loadContacts, publishedIndex, myExtras, partyPlace, setPartyPlace } from "./contacts/store.mjs";
 
@@ -215,14 +216,36 @@ class LightLag extends ApplicationV2 {
     position: { width: 520, height: "auto" }
   };
 
-  state = { from: 0, to: 7, profile: "liner", date: gameDate() };
+  state = (() => {
+    const list = placePresets(), at = presetIndex(list, partyPlace());
+    const from = list[at >= 0 ? at : 0]?.[0] ?? "Earth";
+    return { from, to: list.find(([l, b]) => b === "mars" && l !== from)?.[0] ?? "Mars", profile: "liner", date: gameDate() };
+  })();
+
+  /** The places on offer: the System Map's sites first when it is active, then the calculator's own list. */
+  places() { return placePresets(); }
+  place(label) { const list = this.places(); return list.find(([l]) => l === label) ?? list[0]; }
+
+  /** Exact (System Map orbits, sites included) when the map is active, otherwise the circular-orbit estimate. */
+  compute() {
+    const s = this.state, A = this.place(s.from), B = this.place(s.to);
+    const where = ([label, body, site]) => ({ label, body: body || null, site: site ?? null });
+    const api = mapApi(), ta = mapTarget(where(A)), tb = mapTarget(where(B));
+    if (api?.lag && api?.travel && ta && tb) {
+      try {
+        const l = api.lag(ta, tb, s.date), tr = api.travel(ta, tb, PROFILES[s.profile].g, s.date);
+        if (l && tr) return { au: l.au, km: l.au * AU_KM, oneWay: l.seconds, roundTrip: 2 * l.seconds, travel: tr.seconds, exact: true, ta, tb, A, B };
+      } catch { /* fall back to the estimate */ }
+    }
+    const r = A[1] && B[1] ? report(A[1], B[1], s.date, s.profile) : null;
+    return r ? { ...r, exact: false, A, B } : { au: 0, km: 0, oneWay: NaN, roundTrip: NaN, travel: NaN, exact: false, A, B };
+  }
 
   _html() {
-    const s = this.state;
-    const places = PLACES.map(([n], i) => `<option value="${i}">${esc(n)}</option>`);
-    const sel = (name, v) => `<select name="${name}">${places.map((o, i) => (i === v ? o.replace("<option", "<option selected") : o)).join("")}</select>`;
+    const s = this.state, list = this.places();
+    const sel = (name, v) => `<select name="${name}">${list.map(([n]) => `<option value="${esc(n)}" ${n === v ? "selected" : ""}>${esc(n)}</option>`).join("")}</select>`;
     const prof = Object.entries(PROFILES).map(([k, p]) => `<option value="${k}" ${k === s.profile ? "selected" : ""}>${esc(p.label)}</option>`).join("");
-    const r = report(PLACES[s.from][1], PLACES[s.to][1], s.date, s.profile);
+    const r = this.compute();
     const d = s.date;
     return `<div class="darkstar-grid">
       <label>From ${sel("from", s.from)}</label><label>To ${sel("to", s.to)}</label>
@@ -234,8 +257,10 @@ class LightLag extends ApplicationV2 {
         <tr><th>Signal, one way</th><td><strong>${fmtDuration(r.oneWay)}</strong></td></tr>
         <tr><th>Signal, round trip</th><td>${fmtDuration(r.roundTrip)}</td></tr>
         <tr><th>Travel (flip and burn)</th><td><strong>${fmtDuration(r.travel)}</strong></td></tr></tbody></table>
-      <p class="hint">Circular orbits from J2000 positions; good to a few percent. Places share the orbit of their body.</p>
-      <footer><button type="button" data-action="chat-gm"><i class="fa-solid fa-user-secret"></i> Post to GM</button>
+      <p class="hint">${r.exact ? "Exact orbits from the Darkstar System Map; travel aims at where the target will be on arrival."
+        : "Circular orbits from J2000 positions; good to a few percent. Places share the orbit of their body."}</p>
+      <footer>${r.exact ? `<button type="button" data-action="view-map"><i class="fa-solid fa-satellite"></i> View on map</button>` : ""}
+        <button type="button" data-action="chat-gm"><i class="fa-solid fa-user-secret"></i> Post to GM</button>
         <button type="button" data-action="chat-all"><i class="fa-solid fa-comment"></i> Post to everyone</button></footer>`;
   }
 
@@ -248,8 +273,8 @@ class LightLag extends ApplicationV2 {
     this._wired = el;
     el.addEventListener("change", () => {
       const v = (n) => el.querySelector(`[name="${n}"]`)?.value;
-      this.state.from = Number(v("from"));
-      this.state.to = Number(v("to"));
+      this.state.from = v("from");
+      this.state.to = v("to");
       this.state.profile = v("profile");
       this.state.date = { year: Number(v("year")), month: Number(v("month")), day: Number(v("day")), hour: 12 };
       this.render();
@@ -258,13 +283,14 @@ class LightLag extends ApplicationV2 {
       const a = ev.target.closest("[data-action]")?.dataset.action;
       if (a === "today") { this.state.date = gameDate(); this.render(); }
       if (a === "chat-gm" || a === "chat-all") this.post(a === "chat-gm");
+      if (a === "view-map") { const r = this.compute(); if (r.exact) mapApi()?.measure?.(r.ta, r.tb, { tool: "ruler", when: this.state.date }); }
     });
   }
 
   post(gmOnly) {
     const s = this.state;
-    const r = report(PLACES[s.from][1], PLACES[s.to][1], s.date, s.profile);
-    const content = `<h3>${esc(PLACES[s.from][0])} → ${esc(PLACES[s.to][0])}</h3>
+    const r = this.compute();
+    const content = `<h3>${esc(r.A[0])} → ${esc(r.B[0])}</h3>
       <p>Signal: <strong>${fmtDuration(r.oneWay)}</strong> one way (${fmtDuration(r.roundTrip)} round trip).<br/>
       Travel: <strong>${fmtDuration(r.travel)}</strong> (${esc(PROFILES[s.profile].label)}).</p>`;
     ChatMessage.create({ content, whisper: gmOnly ? ChatMessage.getWhisperRecipients("GM").map((u) => u.id) : [] });

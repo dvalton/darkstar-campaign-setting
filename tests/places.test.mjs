@@ -54,3 +54,26 @@ test("the party's place carries the site; the GM can set it, players can't", asy
   assert.equal(partyPlace().site, "helious-habitat");
   game.user.isGM = true;
 });
+
+test("signal delay goes through the map's exact orbits when it is active, sites among the planets included", async () => {
+  const { placeLag, mapTarget } = await import("../scripts/core/places.mjs");
+  const { lag } = await import("../scripts/contacts/model.mjs");
+  const date = { year: 2527, month: 12, day: 10, hour: 12 };
+  const helios = { label: "Helios O'Neill Habitat", body: null, site: "helios-habitat" };
+  const party = { label: "DSC Mars Orbit Base", body: "mars", site: "dsc-mars-orbit-base" };
+  assert.equal(placeLag(helios, party, date, lag), null, "no map: a site among the planets has no estimate");
+  assert.ok(placeLag({ body: "earth" }, party, date, lag).oneWay > 0, "no map: the circular estimate");
+  assert.ok(placeLag({ label: "Helios", body: "helios" }, party, date, lag).oneWay > 0, "Helios has its own orbit in the estimate");
+  const asked = [];
+  game.modules.set("darkstar-system-map", { active: true, api: {
+    sites: () => [{ id: "helios-habitat" }, { id: "dsc-mars-orbit-base" }],
+    lag: (a, b) => (asked.push([a, b]), { seconds: 321, au: 0.6 })
+  } });
+  try {
+    assert.deepEqual(placeLag(helios, party, date, lag), { oneWay: 321, roundTrip: 642 });
+    assert.deepEqual(asked[0], ["helios-habitat", "dsc-mars-orbit-base"]);
+    assert.equal(mapTarget({ site: "prophets-cathedral", body: "earth" }), "earth", "a site this user's map doesn't know: its world");
+    assert.equal(mapTarget({ body: "helios" }), "helios-habitat");
+    assert.equal(mapTarget({ body: "sun" }), null);
+  } finally { game.modules.delete("darkstar-system-map"); }
+});

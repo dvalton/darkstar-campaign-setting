@@ -16,7 +16,9 @@ export const BODIES = {
   jupiter: [5.203, 4332.59, 34.4],
   saturn: [9.537, 10759.22, 49.94],
   uranus: [19.19, 30688.5, 313.23],
-  neptune: [30.07, 60182, 304.88]
+  neptune: [30.07, 60182, 304.88],
+  // Helios O'Neill Habitat: its own solar orbit between Earth and Mars (same elements as the System Map's site)
+  helios: [1.25, 510.47, 72]
 };
 
 /** Places of 2526 mapped to the body whose orbit they share. */
@@ -24,7 +26,7 @@ export const PLACES = [
   ["Earth", "earth"], ["Luna One (Moon)", "earth"], ["New Shanghai Orbital Station", "earth"], ["Andromeda Station", "earth"],
   ["Arecibo HQ (Earth)", "earth"], ["Glass Array Annex (Lunar far side)", "earth"], ["Temporal Observatory", "earth"],
   ["Mars", "mars"], ["Mars Central Station", "mars"], ["Halo Fortress (Mars orbit)", "mars"], ["Khepri Vault (Mars)", "mars"],
-  ["Helios Habitat (Venus traffic web)", "venus"], ["Perihelion Lab Nine (Mercury)", "mercury"],
+  ["Helios O'Neill Habitat", "helios"], ["Perihelion Lab Nine (Mercury)", "mercury"],
   ["Port Ceres (Belt)", "ceres"], ["The Quiet Dock (Ceres Transfer Ring)", "ceres"],
   ["Jupiter research stations", "jupiter"], ["Rings Manufacturing Complex (Saturn)", "saturn"],
   ["Saturn's Rings Tourist Complex", "saturn"], ["Uranus", "uranus"], ["Neptune", "neptune"]

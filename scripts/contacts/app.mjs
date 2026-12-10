@@ -9,7 +9,7 @@ import { shell, dossier, editor, netView, esc } from "./view.mjs";
 import {
   MOD, loadContacts, saveContacts, publishedIndex, publicJournal, myExtras, notesFor, saveNote, owners, partyPlace
 } from "./store.mjs";
-import { placePresets, presetIndex } from "../core/places.mjs";
+import { placePresets, presetIndex, placeLag, mapTarget, mapApi } from "../core/places.mjs";
 import { gameDate } from "../core/gamedate.mjs";
 
 const { ApplicationV2, DialogV2 } = foundry.applications.api;
@@ -94,10 +94,10 @@ export class ContactIndex extends ApplicationV2 {
       this.draft ??= foundry.utils.deepClone(this.contacts.find((c) => c.id === p.id));
       dossierHtml = editor(this.draft, { t, places: placePresets(), characters: this.characters() });
     } else {
-      const body = p?.fields.place?.value?.body;
+      const where = p?.fields.place?.value;
       dossierHtml = dossier(p, {
         t, gm: this.gmMode ? this.contacts.find((c) => c.id === p?.id) : null,
-        lag: body ? lag(body, party.body, date) : null, party: party.label,
+        lag: where ? placeLag(where, party, date, lag) : null, party: party.label, mapTo: mapTarget(where),
         notes: p && !this.gmMode ? notesFor(p.id) : {}, extras: p?.knownBy
       });
     }
@@ -136,8 +136,8 @@ export class ContactIndex extends ApplicationV2 {
     const team = (game.actors ?? []).filter((a) => a.type === "character" && (ownersMap[a.id] || this.isGM && a.hasPlayerOwner))
       .map((a) => ({ id: a.id, name: a.name, img: a.img, place: party.label, lag: 0, status: netStatus(0, state) }));
     const contacts = all.filter((p) => p.onNet).map((p) => {
-      const body = p.fields.place?.value?.body;
-      const l = body ? lag(body, party.body, date) : null;
+      const where = p.fields.place?.value;
+      const l = where ? placeLag(where, party, date, lag) : null;
       return { id: p.id, contact: true, name: p.name, img: p.img, place: p.fields.place?.value?.label ?? "",
         lag: l?.oneWay ?? null, status: netStatus(l?.oneWay ?? null, state, p.fields.status?.value) };
     });
@@ -201,6 +201,7 @@ export class ContactIndex extends ApplicationV2 {
       case "add-log": return this.editRows((d) => d.log.push({ t: new Date().toISOString().slice(0, 10), text: "", tier: d.tier }));
       case "remove-row": btn.closest(".dci-repeat")?.remove(); return;
       case "pick-img": return this.pickImage(btn);
+      case "view-map": { const to = btn.dataset.to; const api = mapApi(); if (to && api?.focus) api.focus(to); return; }
     }
   }
 

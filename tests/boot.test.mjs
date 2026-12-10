@@ -89,3 +89,32 @@ test("zero gravity applies the effect and untethered, except for fliers and Floa
   assert.ok(!walker.conditions.has("untethered"));
   assert.ok(!walker.items.some((i) => i.flags?.["darkstar-campaign-setting"]?.gravity));
 });
+
+test("Photon Clock: circular estimate alone; exact orbits, map sites and View on map with the System Map", async () => {
+  const api = game.modules.get("darkstar-campaign-setting").api;
+  let app = api.lightLag();
+  app.state.from = "Earth"; app.state.to = "Helios O'Neill Habitat";
+  let r = app.compute();
+  assert.equal(r.exact, false);
+  assert.ok(r.au > 0.1 && r.au < 2.5, String(r.au));
+  assert.ok(!app._html().includes("View on map"));
+  const calls = [];
+  game.modules.set("darkstar-system-map", { active: true, api: {
+    sites: () => [{ id: "helios-habitat", name: "Helios O'Neill Habitat", body: null }, { id: "luna-one", name: "Luna One", body: "earth" }],
+    lag: (a, b) => (calls.push(["lag", a, b]), { seconds: 500, au: 1.0027 }),
+    travel: (a, b, g) => (calls.push(["travel", a, b, g]), { seconds: 86400 * 9 }),
+    measure: (a, b, o) => calls.push(["measure", a, b, o.tool])
+  } });
+  try {
+    app = api.lightLag();
+    assert.equal(app.places()[0][0], "Helios O'Neill Habitat", "map sites first");
+    assert.equal(app.places().filter(([l]) => l === "Helios O'Neill Habitat").length, 1, "no duplicate");
+    app.state.from = "Earth"; app.state.to = "Helios O'Neill Habitat";
+    r = app.compute();
+    assert.equal(r.exact, true); assert.equal(r.oneWay, 500); assert.equal(r.travel, 86400 * 9);
+    assert.deepEqual(calls.slice(0, 2), [["lag", "earth", "helios-habitat"], ["travel", "earth", "helios-habitat", 0.0185]]);
+    assert.ok(app._html().includes("View on map"));
+    app.state.to = "Luna One";
+    assert.equal(app.compute().tb, "luna-one");
+  } finally { game.modules.delete("darkstar-system-map"); }
+});
