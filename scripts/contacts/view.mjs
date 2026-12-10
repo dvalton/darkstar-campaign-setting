@@ -52,12 +52,16 @@ const portrait = (p, cls = "") => {
   return `<span class="dci-ph ${cls} ${p.tier === 1 ? "is-archival" : ""}" data-att="${esc(att)}" data-status="${esc(statusOf(p))}">${img}<span class="dci-ring"></span></span>`;
 };
 
+/** The portrait alone (attitude ring and status), for faces in other windows. */
+export const portraitHtml = (p) => portrait(p, "dci-ph-face");
+
 /* ------------------------------------------------------------------ cards */
 
-export function card(p, { t, selected, isNew }) {
+/** A contact card. `embed`: the same card inside another module's window (it opens the Contact Index on click). */
+export function card(p, { t, selected, isNew, embed = false }) {
   const fac = p.fields.faction?.value;
-  return `<button type="button" class="dci-card ${selected ? "is-selected" : ""}" data-action="select" data-id="${esc(p.id)}"
-      data-tier="${p.tier}" data-status="${esc(statusOf(p))}" aria-pressed="${selected ? "true" : "false"}">
+  return `<button type="button" class="dci-card ${selected ? "is-selected" : ""}${embed ? " is-embed" : ""}" data-action="${embed ? "open-contact" : "select"}" data-id="${esc(p.id)}"
+      data-tier="${p.tier}" data-status="${esc(statusOf(p))}"${embed ? ` title="${esc(t("OpenInIndex"))}"` : ` aria-pressed="${selected ? "true" : "false"}"`}>
     ${portrait(p)}
     <span class="dci-card-text">
       <span class="dci-name">${esc(p.name)}</span>

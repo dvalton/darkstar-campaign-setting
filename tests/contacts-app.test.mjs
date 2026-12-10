@@ -71,3 +71,18 @@ test("a player sees only the published copy, with redactions", async () => {
   assert.ok(!html.includes('data-action="edit"'));
   assert.ok(html.includes('data-notes="private"'));
 });
+
+test("cards for other windows: the Contact Index's own card, as this user sees it (player: published copy)", async () => {
+  game.user = { id: "u1", isGM: false };
+  published.contacts = projectAll(seed.map((s) => ({ ...s, tier: s.id === "maya-torres" ? 2 : 1, status: s.id === "maya-torres" ? "missing" : s.status })));
+  const { sharedCards } = await import("../scripts/contacts/share.mjs");
+  const cards = await sharedCards();
+  assert.equal(cards.length, seed.length);
+  const maya = cards.find((c) => c.id === "maya-torres");
+  assert.equal(maya.status, "missing");
+  assert.match(maya.html, /class="dci-card[^"]* is-embed"[^>]*data-action="open-contact"[^>]*data-id="maya-torres"[^>]*data-status="missing"/);
+  assert.match(maya.face, /class="dci-ph dci-ph-face[^"]*"[^>]*data-status="missing"/);
+  assert.ok(!cards.some((c) => /Secretly funds both/.test(c.html)), "nothing a player can't see");
+  const low = cards.find((c) => c.id !== "maya-torres");
+  assert.equal(low.place, null, "a place below the trust level is unknown");
+});

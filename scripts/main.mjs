@@ -6,6 +6,7 @@ import { budget, eligibility, credits } from "./core/retrieval.mjs";
 import { gameDate } from "./core/gamedate.mjs";
 import { placePresets, presetIndex, mapApi, mapTarget } from "./core/places.mjs";
 import { ContactIndex } from "./contacts/app.mjs";
+import { sharedCards } from "./contacts/share.mjs";
 import { registerSettings as registerContactSettings, ensurePublic, loadContacts, publishedIndex, myExtras, partyPlace, setPartyPlace } from "./contacts/store.mjs";
 
 const MOD = "darkstar-campaign-setting";
@@ -477,6 +478,11 @@ function contactsAPI() {
     get: async (id) => (game.user.isGM ? (await loadContacts()).find((c) => c.id === id)
       : (myExtras()[id] ?? publishedIndex().find((p) => p.id === id))) ?? null,
     list: async () => (game.user.isGM ? loadContacts() : publishedIndex()),
+    /**
+     * The Contact Index's cards as this user sees them, for other windows: [{ id, name, role, img, status, place, html, face }].
+     * Wrap the html in an element with the class "dci-embed"; a card's data-action="open-contact" carries its id.
+     */
+    cards: () => sharedCards(),
     addActor: async (actor) => {
       if (!game.user.isGM) return null;
       const app = ContactIndex.instance ?? new ContactIndex();

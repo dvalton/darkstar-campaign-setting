@@ -19,7 +19,7 @@
 @font-face { font-family: "DCI Mono"; font-weight: 500; font-display: swap;
   src: url("../assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
 
-.dsc-contact-index {
+.dsc-contact-index, .dci-embed {
   --ci-space: #04060a;
   --ci-ink: #eef1f6;
   --ci-ink-2: #9aa5b8;
@@ -302,6 +302,20 @@
 .dci-ph[data-status="detained"] .dci-ring { border-color: #ff9a6a; box-shadow: inset 0 0 0 3px rgba(4, 6, 10, 0.9), inset 0 0 0 4px rgba(255, 154, 106, 0.6); }
 .dci-ph[data-status="compromised"] .dci-ring { border-color: var(--att-hostile); }
 .dci-ph[data-status="turned"] .dci-ring { border-color: #e58ad9; }
+/* Contact cards inside other Darkstar windows (the System Map's dossiers): same look, Foundry's button style undone. */
+.dci-embed { font-family: var(--ci-sans); color: var(--ci-ink); font-size: 14px; line-height: 1.45; display: grid; gap: 8px; }
+.dci-embed *, .dci-embed *::before, .dci-embed *::after { box-sizing: border-box; }
+.dci-embed .dci-card { width: 100%; height: auto; min-height: 0; margin: 0; font: inherit; color: inherit; line-height: 1.45; box-shadow: none; text-transform: none; letter-spacing: normal; }
+.dci-embed .dci-card:hover { box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35); }
+.dci-embed .dci-ic { width: 15px; height: 15px; flex: none; }
+.dci-embed .dci-chip .dci-ic { width: 11px; height: 11px; }
+.dci-embed.is-compact .dci-card { grid-template-columns: 44px 1fr; padding: 10px 10px 8px; gap: 2px 10px; }
+.dci-embed.is-compact .dci-ph { width: 44px; height: 44px; }
+.dci-embed.is-compact .dci-name { font-size: 14px; }
+.dci-embed.is-compact .dci-role { font-size: 12px; -webkit-line-clamp: 1; }
+/* a face alone (the map's labels): portrait, attitude ring and status, nothing else */
+.dci-embed-face { --ci-amber: #ffc98a; --ci-ice: #9fd6ff; --att-hostile: #ff4d5e; --att-unfriendly: #ff8a4c; --att-indifferent: #8a95ab; --att-friendly: #63d69a; --att-helpful: #6fe3e8; --att-unknown: #3a4356; }
+
 /* "View on map" (Darkstar System Map): a small inline link, immune to Foundry's full-width button style. */
 .dci .dci-maplink { display: inline-flex; align-items: center; gap: 4px; width: auto; height: auto; min-height: 0; margin: 0 0 0 8px; padding: 1px 8px; vertical-align: 1px;
   border: 1px solid rgba(159, 214, 255, 0.35); border-radius: 999px; background: rgba(159, 214, 255, 0.06); box-shadow: none; color: var(--ci-ice);

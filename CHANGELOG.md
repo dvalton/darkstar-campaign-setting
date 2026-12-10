@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.0
+
+- **Contact cards for the other Darkstar windows.** New `api.contacts.cards()`: the Contact Index's own cards, exactly as each user sees them there (portrait and attitude ring, name, callsign, role, status, faction, tactical net, trust). The System Map 1.1 shows them in its site dossiers; a click opens the Contact Index on that contact. The card styles now work outside the Contact Index window.
+
 ## 1.8.1
 
 - **Safer Contact Index storage.** Same safeguard as the System Map 1.0.2: the GM's contact list is looked up once at a time, and if a world ever ended up with two copies, the one with the contacts (most recently saved) is used.
