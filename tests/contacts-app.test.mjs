@@ -52,6 +52,8 @@ test("GM editor round-trips through the form", async () => {
   const d = app.readEditor();
   assert.equal(d.name, "Holt");
   assert.equal(d.place.body, "earth");
+  assert.equal(d.place.site, null, "no map site until one is chosen");
+  assert.ok(root.innerHTML.includes('name="placeSite"'));
   assert.equal(d.secrets.length, 1);
   assert.equal(d.sections.channel, seed.find((s) => s.id === "holt").sections.channel);
 });

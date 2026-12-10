@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.0
+
+Ready for the **Darkstar System Map** (Astrogation), the new 3D map of the Solar System.
+
+- **Contact whereabouts can name a map site.** With the System Map active, the place list in the contact editor starts with the map's sites (Mars Central Station, Luna One, Helious O'Neill Habitat…); picking one stores the site, so the map shows the contact right there and updates the moment you change it. Without the map, nothing changes.
+- **One party position for all three modules.** The party's place can now be a map site. Moving the party on the map updates the Contact Index (signal delay, tactical net) at once, and the Contact Index's own party selector offers the map's sites too.
+- New API: `api.party.get()` and `api.party.set({ label, body, site })` (GM).
+- For sites among the planets (an O'Neill habitat on its own orbit), the Contact Index can't measure signal delay yet; the System Map does. This arrives in the Contact Index with the next update.
+
+
 ## 1.5.0
 
 Revision of the four DSC archetypes, so none of their feats is a trap option.

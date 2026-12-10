@@ -42,6 +42,7 @@ test("init registers settings and ready exposes the API", async () => {
   await Promise.all(hooks.ready.map((f) => f()));
   const api = game.modules.get("darkstar-campaign-setting").api;
   for (const k of ["setup", "gravityDialog", "setGravity", "lightLag", "retrieval", "migration"]) assert.equal(typeof api[k], "function");
+  assert.equal(typeof api.party.get, "function"); assert.equal(typeof api.party.set, "function");
 });
 
 test("players can't add non-Darkstar ancestries while humans-only is on", () => {

@@ -197,8 +197,14 @@ export function partyPlace() {
   const s = game.settings.get(MOD, "partyPlace") ?? {};
   const scene = game.scenes?.viewed ?? globalThis.canvas?.scene;
   const fromScene = scene?.getFlag?.(MOD, "place");
-  if (s.fromScene !== false && fromScene?.body) return { ...fromScene, fromScene: true };
-  return { label: s.label ?? "Earth", body: s.body ?? "earth", fromScene: s.fromScene !== false };
+  if (s.fromScene !== false && fromScene?.body) return { site: null, ...fromScene, fromScene: true };
+  return { label: s.label ?? "Earth", body: s.body === undefined ? "earth" : s.body, site: s.site ?? null, fromScene: s.fromScene !== false };
+}
+
+/** GM: move the party (the System Map does this too). body: the planet lag is measured from, or null. */
+export async function setPartyPlace({ label, body = null, site = null }) {
+  if (!game.user.isGM) return;
+  await game.settings.set(MOD, "partyPlace", { label: label ?? "Earth", body: body ?? null, site: site ?? null, fromScene: false });
 }
 
 export { project };

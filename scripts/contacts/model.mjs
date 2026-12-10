@@ -44,7 +44,7 @@ export function normalize(raw = {}) {
     img: str(c.img),
     role: str(c.role),
     faction: FACTIONS.includes(c.faction) ? c.faction : "other",
-    place: { label: c.place?.label ? str(c.place.label) : null, body: c.place?.body ? str(c.place.body) : null },
+    place: { label: c.place?.label ? str(c.place.label) : null, body: c.place?.body ? str(c.place.body) : null, site: c.place?.site ? str(c.place.site) : null },
     tier: clampTier(c.tier ?? 1),
     attitude: ATTITUDES.includes(c.attitude) ? c.attitude : "indifferent",
     status: STATUSES.includes(c.status) ? c.status : "active",

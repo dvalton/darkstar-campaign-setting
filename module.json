@@ -2,7 +2,7 @@
   "id": "darkstar-campaign-setting",
   "title": "Darkstar Campaign Setting",
   "description": "Turns a Starfinder Second Edition world into the Darkstar setting of 2526: human ancestries, the 28 languages of 2526, DSC archetypes, class feats, spells and gear, backgrounds, NPCs, space hazards, scene gravity, a light-lag calculator, mission retrieval and setting journals.",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "authors": [
     {
       "name": "dvalton"
@@ -24,6 +24,10 @@
     "recommends": [
       {
         "id": "darkstar-solar-line",
+        "type": "module"
+      },
+      {
+        "id": "darkstar-system-map",
         "type": "module"
       }
     ]
@@ -237,7 +241,7 @@
   "readme": "https://github.com/dvalton/darkstar-campaign-setting/blob/main/README.md",
   "license": "LICENSE",
   "manifest": "https://github.com/dvalton/darkstar-campaign-setting/releases/latest/download/module.json",
-  "download": "https://github.com/dvalton/darkstar-campaign-setting/releases/download/v1.5.0/darkstar-campaign-setting.zip",
+  "download": "https://github.com/dvalton/darkstar-campaign-setting/releases/download/v1.6.0/darkstar-campaign-setting.zip",
   "languages": [
     {
       "lang": "en",

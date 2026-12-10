@@ -2,6 +2,7 @@
  * DSC Contact Index: HTML builders. Pure functions of their arguments (no Foundry), so the same markup
  * renders in Foundry and in the visual test harness.
  */
+import { presetIndex } from "../core/places.mjs";
 import { TIERS, ATTITUDES, FACTIONS, FIELD_TIER, SECTIONS, NET_STATES, STATUSES, fmtLag } from "./model.mjs";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
@@ -183,7 +184,8 @@ export function editor(c, { t, places, characters }) {
   const txt = (name, label, value) => `<label class="dci-field"><span>${esc(label)}</span><input type="text" name="${name}" value="${esc(value ?? "")}"></label>`;
   const area = (name, label, value, rows = 3, extra = "") => `<label class="dci-field dci-field-wide"><span>${esc(label)}${extra}</span><textarea name="${name}" rows="${rows}">${esc(value ?? "")}</textarea></label>`;
   const bodies = ["", "mercury", "venus", "earth", "mars", "ceres", "jupiter", "saturn", "uranus", "neptune"];
-  const placeKnown = places.find(([label]) => label === c.place.label);
+  const known = presetIndex(places, c.place);
+  const placeKnown = known >= 0 ? places[known] : null;
   return `<form class="dci-editor" data-id="${esc(c.id)}" autocomplete="off">
     <div class="dci-gmbar"><strong>${esc(t("Gm.edit"))}</strong><span class="dci-spacer"></span>
       <button type="button" data-action="cancel-edit" class="dci-btn">${icon("x")}${esc(t("Gm.cancel"))}</button>
@@ -195,7 +197,7 @@ export function editor(c, { t, places, characters }) {
       <label class="dci-field"><span>${esc(t("Gm.status"))}</span><select name="status">${STATUSES.map((x) => opt(x, t(`Status.${x}`), c.status)).join("")}</select></label>
       <label class="dci-field"><span>${esc(t("Gm.faction"))}</span><select name="faction">${FACTIONS.map((x) => opt(x, t(`Fac.${x}`), c.faction)).join("")}</select></label>
       <label class="dci-field"><span>${esc(t("Gm.place"))}</span><select name="placePreset"><option value="">—</option>${places.map(([label], i) => opt(String(i), label, placeKnown ? String(places.indexOf(placeKnown)) : "")).join("")}<option value="custom" ${c.place.label && !placeKnown ? "selected" : ""}>${esc(t("Gm.placeLabel"))}…</option></select></label>
-      ${txt("placeLabel", t("Gm.placeLabel"), c.place.label)}
+      ${txt("placeLabel", t("Gm.placeLabel"), c.place.label)}<input type="hidden" name="placeSite" value="${esc(c.place.site ?? "")}">
       <label class="dci-field"><span>${esc(t("Gm.body"))}</span><select name="placeBody">${bodies.map((b) => opt(b, b ? b[0].toUpperCase() + b.slice(1) : t("Gm.unknownBody"), c.place.body ?? "")).join("")}</select></label>
     </div>
     ${SECTIONS.map((k) => area(`sections.${k}`, t(`Sec.${k}`), c.sections[k], k === "profile" ? 4 : 3,

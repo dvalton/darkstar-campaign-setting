@@ -9,7 +9,7 @@ import { shell, dossier, editor, netView, esc } from "./view.mjs";
 import {
   MOD, loadContacts, saveContacts, publishedIndex, publicJournal, myExtras, notesFor, saveNote, owners, partyPlace
 } from "./store.mjs";
-import { PLACES } from "../core/orbits.mjs";
+import { placePresets, presetIndex } from "../core/places.mjs";
 import { gameDate } from "../core/gamedate.mjs";
 
 const { ApplicationV2, DialogV2 } = foundry.applications.api;
@@ -92,7 +92,7 @@ export class ContactIndex extends ApplicationV2 {
     let dossierHtml;
     if (this.gmMode && this.state.editing && p) {
       this.draft ??= foundry.utils.deepClone(this.contacts.find((c) => c.id === p.id));
-      dossierHtml = editor(this.draft, { t, places: PLACES, characters: this.characters() });
+      dossierHtml = editor(this.draft, { t, places: placePresets(), characters: this.characters() });
     } else {
       const body = p?.fields.place?.value?.body;
       dossierHtml = dossier(p, {
@@ -123,7 +123,9 @@ export class ContactIndex extends ApplicationV2 {
   metaHtml(party, date) {
     const d = `${date.year}-${String(date.month).padStart(2, "0")}-${String(date.day).padStart(2, "0")}`;
     if (!this.gmMode) return `<span>${esc(t("PartyAt"))} <b>${esc(party.label)}</b></span><span>${d}</span>`;
-    const opts = PLACES.map(([label], i) => `<option value="${i}" ${label === party.label ? "selected" : ""}>${esc(label)}</option>`).join("");
+    const presets = placePresets(), cur = presetIndex(presets, party);
+    const opts = presets.map(([label], i) => `<option value="${i}" ${i === cur ? "selected" : ""}>${esc(label)}</option>`).join("")
+      + (cur < 0 ? `<option value="" selected>${esc(party.label)}</option>` : "");
     return `<label title="${esc(t("Gm.partyLocation"))}">${esc(t("PartyAt"))} <select data-quick="partyPlace">${opts}</select></label><span>${d}</span>`;
   }
 
@@ -220,15 +222,18 @@ export class ContactIndex extends ApplicationV2 {
       case "status": return this.mutate(this.contacts.find((c) => c.id === this.state.selected), (c) => setStatus(c, el.value));
       case "netState": await game.settings.set(MOD, "netState", el.value); return this.render();
       case "partyPlace": {
-        const [label, body] = PLACES[Number(el.value)] ?? ["Earth", "earth"];
-        await game.settings.set(MOD, "partyPlace", { label, body, fromScene: false });
+        const p = placePresets()[Number(el.value)];
+        if (!p) return;
+        const [label, body, site] = p;
+        await game.settings.set(MOD, "partyPlace", { label, body: body || null, site: site ?? null, fromScene: false });
         return this.render();
       }
     }
     if (el.name === "placePreset") {
       const form = el.form;
-      const pl = PLACES[Number(el.value)];
-      if (pl) { form.elements.placeLabel.value = pl[0]; form.elements.placeBody.value = pl[1]; }
+      const pl = placePresets()[Number(el.value)];
+      if (pl) { form.elements.placeLabel.value = pl[0]; form.elements.placeBody.value = pl[1] ?? ""; }
+      if (form.elements.placeSite) form.elements.placeSite.value = pl?.[2] ?? "";
     }
   }
 
@@ -289,7 +294,7 @@ export class ContactIndex extends ApplicationV2 {
     d.img = v("img").trim();
     d.faction = v("faction");
     d.status = v("status") || d.status;
-    d.place = { label: v("placeLabel").trim() || null, body: v("placeBody") || null };
+    d.place = { label: v("placeLabel").trim() || null, body: v("placeBody") || null, site: v("placeSite") || null };
     for (const k of SECTIONS) d.sections[k] = v(`sections.${k}`);
     d.uses = {
       abilities: v("uses.abilities").split(",").map((s) => s.trim()).filter(Boolean),

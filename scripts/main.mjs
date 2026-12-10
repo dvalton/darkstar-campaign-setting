@@ -5,7 +5,7 @@ import { BODIES, PLACES, PROFILES, report, fmtDuration } from "./core/orbits.mjs
 import { budget, eligibility, credits } from "./core/retrieval.mjs";
 import { gameDate } from "./core/gamedate.mjs";
 import { ContactIndex } from "./contacts/app.mjs";
-import { registerSettings as registerContactSettings, ensurePublic, loadContacts, publishedIndex, myExtras } from "./contacts/store.mjs";
+import { registerSettings as registerContactSettings, ensurePublic, loadContacts, publishedIndex, myExtras, partyPlace, setPartyPlace } from "./contacts/store.mjs";
 
 const MOD = "darkstar-campaign-setting";
 const SYS = () => game.system.id;
@@ -428,6 +428,8 @@ Hooks.once("ready", async () => {
     setGravity,
     lightLag: () => new LightLag().render({ force: true }),
     contacts: contactsAPI(),
+    /** The party's place, shared with the Darkstar System Map and the Solar Line: { label, body, site, fromScene }. */
+    party: Object.freeze({ get: () => partyPlace(), set: (p) => setPartyPlace(p) }),
     retrieval: () => new Retrieval().render({ force: true }),
     migration
   };
@@ -472,6 +474,13 @@ async function initContacts() {
 }
 
 Hooks.on("createUser", () => { if (isLeadGM()) ensurePublic(); });
+
+// The party can move from the System Map: the Contact Index's lag and net follow.
+Hooks.on("updateSetting", (setting) => {
+  if (setting.key !== `${MOD}.partyPlace`) return;
+  const app = ContactIndex.instance;
+  if (app?.rendered) app.render();
+});
 
 let contactsRender;
 Hooks.on("updateJournalEntryPage", (page) => {
