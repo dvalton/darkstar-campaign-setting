@@ -34,21 +34,39 @@ async function masterPack() {
   }
 }
 
-let masterDoc = null;
+let masterDoc = null, masterLoading = null;
 
-export async function master() {
-  if (!game.user.isGM) return null;
-  if (masterDoc && !masterDoc._destroyed) return masterDoc;
+/**
+ * The master list's document. Only one lookup runs at a time: two at once (the first-run setup and a hook reacting to
+ * it) could create two "Master" documents, and a reload could then pick the wrong one.
+ */
+export function master() {
+  if (!game.user.isGM) return Promise.resolve(null);
+  if (masterDoc && !masterDoc._destroyed) return Promise.resolve(masterDoc);
+  masterLoading ??= findMaster().finally(() => { masterLoading = null; });
+  return masterLoading;
+}
+
+/** Where saves went last: the Master with contacts, most recently modified. */
+export function pickMaster(docs) {
+  const n = (d) => (d.getFlag(MOD, "contacts") ?? []).length;
+  const t = (d) => d._stats?.modifiedTime ?? d._stats?.createdTime ?? 0;
+  return [...docs].sort((a, b) => (n(b) > 0) - (n(a) > 0) || t(b) - t(a) || n(b) - n(a))[0] ?? null;
+}
+
+async function findMaster() {
   const pack = await masterPack();
   if (pack) {
     await pack.getIndex();
-    const entry = pack.index.find((e) => e.name === "Master");
-    masterDoc = entry ? await pack.getDocument(entry._id)
-      : await JournalEntry.create({ name: "Master", flags: { [MOD]: { [FLAG]: "master", contacts: [], schema: SCHEMA } } }, { pack: pack.collection });
+    const entries = pack.index.filter((e) => e.name === "Master");
+    const docs = (await Promise.all(entries.map((e) => pack.getDocument(e._id)))).filter(Boolean);
+    if (docs.length > 1) console.warn(`${MOD} | ${docs.length} "Master" documents in the Contact Index (GM) compendium; using the one with the latest contacts`);
+    masterDoc = pickMaster(docs)
+      ?? await JournalEntry.create({ name: "Master", flags: { [MOD]: { [FLAG]: "master", contacts: [], schema: SCHEMA } } }, { pack: pack.collection });
     return masterDoc;
   }
   ui.notifications?.warn(game.i18n.localize("DCS.CI.Storage.weak"));
-  masterDoc = game.journal.find((j) => marker(j) === "master-fallback")
+  masterDoc = pickMaster(game.journal.filter((j) => marker(j) === "master-fallback"))
     ?? await JournalEntry.create({ name: "DSC Contact Index (GM)", ownership: { default: NONE },
       flags: { [MOD]: { [FLAG]: "master-fallback", contacts: [], schema: SCHEMA } } });
   return masterDoc;

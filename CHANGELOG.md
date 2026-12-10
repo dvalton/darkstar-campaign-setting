@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.1
+
+- **Safer Contact Index storage.** Same safeguard as the System Map 1.0.2: the GM's contact list is looked up once at a time, and if a world ever ended up with two copies, the one with the contacts (most recently saved) is used.
+
 ## 1.8.0
 
 - **English only.** The Portuguese translation of the Contact Index and the other windows is gone: they appear in English for everyone, whatever language each player's Foundry uses. (The interface of Foundry itself and of the Starfinder system follows each player's own language setting.)
