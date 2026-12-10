@@ -24,7 +24,7 @@
       }
     },
     "description": {
-      "value": "<p>You protected facilities, shipments and executives for one of the specialized corporations of 2526. You were well paid and seldom asked who benefited.</p>\n<p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Intimidation skill and the Corporate Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.ar2DUlvDK4LDcH9J] skill feat.</p>"
+      "value": "<p>You protected facilities, shipments and executives for one of the specialised corporations of 2526. You were well paid and seldom asked who benefited.</p>\n<p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Intimidation skill and the Corporate Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.ar2DUlvDK4LDcH9J] skill feat.</p>"
     },
     "items": {
       "qsshR": {

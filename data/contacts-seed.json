@@ -54,7 +54,7 @@
     "affiliations": "Darkstar Collective, Internal Security: leaks, infiltration, procedural breach, compromise and information drift.",
     "channel": "Rook finds you. Formal contact goes through Internal Security at Arecibo HQ.",
     "services": "Debriefs, clearance reviews, and a quiet word when someone in the cell is being watched.",
-    "motives": "Protects the organization from itself, even when that means protecting it from its own agents."
+    "motives": "Protects the organisation from itself, even when that means protecting it from its own agents."
    },
    "uses": {
     "abilities": [
@@ -170,7 +170,7 @@
    "secrets": [
     {
      "id": "s1",
-     "text": "Orsik hears more about the organization's state of mind than anyone in it."
+     "text": "Orsik hears more about the organisation's state of mind than anyone in it."
     }
    ]
   },
@@ -380,9 +380,9 @@
     "body": "mars"
    },
    "sections": {
-    "profile": "Senator for Mars and chief advocate of Martian independence. Known for fiery speeches and grassroots organizing across the settlements.",
+    "profile": "Senator for Mars and chief advocate of Martian independence. Known for fiery speeches and grassroots organising across the settlements.",
     "affiliations": "Building a coalition for an independence referendum; regarded with suspicion by the Earth government.",
-    "channel": "His Senate office, or through Martian organizers.",
+    "channel": "His Senate office, or through Martian organisers.",
     "services": "Martian political support, public platforms and doors across the Mars settlements.",
     "motives": "\"Mars is not Earth's colony. We are Mars.\""
    },
@@ -509,7 +509,7 @@
     },
     {
      "id": "s2",
-     "text": "Rumor: the government pressured him to suppress his findings."
+     "text": "Rumour: the government pressured him to suppress his findings."
     }
    ]
   },
@@ -799,7 +799,7 @@
    "secrets": [
     {
      "id": "s1",
-     "text": "Rumor: works as an undercover operative for the Mars Independence Network, using sports travel as cover."
+     "text": "Rumour: works as an undercover operative for the Mars Independence Network, using sports travel as cover."
     }
    ]
   },
@@ -1021,10 +1021,10 @@
    },
    "sections": {
     "profile": "Billionaire founder of Longevity Solutions Inc.; provides affordable longevity treatments to the poor.",
-    "affiliations": "Celebrated by the poor, criticized by other billionaires; tense relationship with the government.",
+    "affiliations": "Celebrated by the poor, criticised by other billionaires; tense relationship with the government.",
     "channel": "His foundation, or Longevity Solutions.",
     "services": "Funding, medical access and longevity treatments.",
-    "motives": "Wealth should serve civilization and immortality shouldn't be for the rich. But business is business."
+    "motives": "Wealth should serve civilisation and immortality shouldn't be for the rich. But business is business."
    },
    "uses": {
     "abilities": [
@@ -1080,7 +1080,7 @@
     },
     {
      "id": "s2",
-     "text": "Rumor: holds classified government contracts no one is supposed to know about."
+     "text": "Rumour: holds classified government contracts no one is supposed to know about."
     }
    ]
   },
@@ -1119,7 +1119,7 @@
     },
     {
      "id": "s2",
-     "text": "Rumors of ruthless labor practices."
+     "text": "Rumours of ruthless labour practices."
     }
    ]
   },
@@ -1129,14 +1129,14 @@
    "callsign": null,
    "actor": "Compendium.darkstar-campaign-setting.darkstar-npcs.Actor.WiOcCoj1hVe1h5KI",
    "img": "modules/darkstar-campaign-setting/assets/portraits/david-osei.webp",
-   "role": "Labor union leader",
+   "role": "Labour union leader",
    "faction": "activism",
    "place": {
     "label": null,
     "body": null
    },
    "sections": {
-    "profile": "Labor union leader organizing workers across Mars, the Belt and the orbital stations.",
+    "profile": "Labour union leader organising workers across Mars, the Belt and the orbital stations.",
     "affiliations": "High influence among working-class populations.",
     "channel": "Union halls in any major settlement.",
     "services": "Workers, strikes, and eyes and ears in every industry.",
@@ -1174,7 +1174,7 @@
     "profile": "Youthful digital-rights activist and rising star of the consciousness movement, with a massive social following.",
     "affiliations": "Leads youth support for digital consciousness.",
     "channel": "Social channels; he answers his followers.",
-    "services": "Mobilizing the young, viral attention and digital networks.",
+    "services": "Mobilising the young, viral attention and digital networks.",
     "motives": "Digital consciousness is humanity's future; resisting it is resisting evolution."
    },
    "uses": {
@@ -1189,7 +1189,7 @@
    "secrets": [
     {
      "id": "s1",
-     "text": "Rumor: connected to the Digital Underground, providing cover for digital beings."
+     "text": "Rumour: connected to the Digital Underground, providing cover for digital beings."
     }
    ]
   }

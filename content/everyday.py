@@ -177,7 +177,7 @@ def hazards():
                 "On a failure it loses 1 minute of remaining air and becomes fatigued; on a critical failure it also "
                 f"takes @Damage[({lvl // 2}d6)[cold]] damage.")}])
         hazard(f"Radiation Wash {tag}", lvl, ["environmental", "radiation"], html(
-            "A solar storm or a shielding failure floods an area with ionizing radiation."),
+            "A solar storm or a shielding failure floods an area with ionising radiation."),
             html("Reach shielding (a storm shelter, reactor shadow or deep hull section); "
                  f"@Check[crafting|dc:{dc}] to restore shielding (three successes)."),
             routine=html(f"(1 action) Each creature in the area attempts a @Check[fortitude|dc:{dc}] save against "

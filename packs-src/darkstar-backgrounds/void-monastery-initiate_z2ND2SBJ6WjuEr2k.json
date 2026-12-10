@@ -24,7 +24,7 @@
       }
     },
     "description": {
-      "value": "<p>You trained among the Void Mystics on a remote asteroid, meditating in microgravity and cosmic radiation. You returned to civilization with a cosmic perspective and difficult questions.</p>\n<p>Choose two attribute boosts. One must be to <strong>Wisdom</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Occultism skill and the Void Mysticism Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.hDGosy2ZTwnyctEP] skill feat.</p>"
+      "value": "<p>You trained among the Void Mystics on a remote asteroid, meditating in microgravity and cosmic radiation. You returned to civilisation with a cosmic perspective and difficult questions.</p>\n<p>Choose two attribute boosts. One must be to <strong>Wisdom</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p>\n<p>You're trained in the Occultism skill and the Void Mysticism Lore skill. You gain the @UUID[Compendium.sf2e.feats.Item.hDGosy2ZTwnyctEP] skill feat.</p>"
     },
     "items": {
       "0csBD": {

@@ -5,7 +5,7 @@ LANGUAGES = [
     ("kesuun", "Kesuun", "The Common Tongue – Solar Standard", "common",
      "Neutral lingua franca for guaranteed inter-system communication; taught in schools, used in the military, emergency channels and formal legal proceedings.",
      "Everywhere as a second language; everyone learns it by age 10; mandatory in military, corporate and emergency services.",
-     "~100% passive fluency, ~60% native. Synthetic hybrid of Mandarin grammar, Arabic vocabulary and English phonetics, simplified and standardized.",
+     "~100% passive fluency, ~60% native. Synthetic hybrid of Mandarin grammar, Arabic vocabulary and English phonetics, simplified and standardised.",
      [("kesaa", "hello (formal-neutral)"), ("kesai", "hi (casual)"), ("shai", "yes"), ("nai", "no"), ("malak?", "understand?"),
       ("malak-shai", "I understand"), ("malak-nai", "I don't understand"), ("kelur", "thank you"), ("sharem", "sorry"),
       ("shen-mar?", "what? / say again?"), ("sol-point", "reference point / baseline / standard"), ("void-safe", "confirmed safe"),

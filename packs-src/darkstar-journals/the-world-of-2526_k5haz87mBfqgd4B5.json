@@ -13,7 +13,7 @@
         "level": 1
       },
       "text": {
-        "content": "<em>This is a story about darkness.</em>\n<p>Humanity spans the Solar System. Twenty-six billion people live across multiple worlds and habitats. Disease is conquered, human life is extended, and civilization is a marvel of technology.</p>\n<h2>Population and Settlement</h2>\n<p><strong>Earth:</strong> About 6 billion. Restored after centuries of damage; the cultural and historical centre, home of most Solar Federation administration.</p>\n<p><strong>Mars:</strong> About 3 billion. Four centuries of terraformation produced breathable air, oceans and vast farmland. Young, ambitious and increasingly assertive about autonomy.</p>\n<p><strong>O'Neill Habitats:</strong> 25 major rotating cylinders, 10–30 km long, housing about 12 billion people, each with its own culture and governance.</p>\n<p><strong>The Moon:</strong> About 1.2 billion in underground cities: mining, research and low-gravity manufacturing.</p>\n<p><strong>The Asteroid Belt:</strong> About 1.8 billion across thousands of settlements: humanity's economic engine.</p>\n<p><strong>Jupiter and Saturn:</strong> About 2 billion: research stations, exploration bases and zero-g manufacturing in Saturn's rings.</p>",
+        "content": "<em>This is a story about darkness.</em>\n<p>Humanity spans the Solar System. Twenty-six billion people live across multiple worlds and habitats. Disease is conquered, human life is extended, and civilisation is a marvel of technology.</p>\n<h2>Population and Settlement</h2>\n<p><strong>Earth:</strong> About 6 billion. Restored after centuries of damage; the cultural and historical centre, home of most Solar Federation administration.</p>\n<p><strong>Mars:</strong> About 3 billion. Four centuries of terraformation produced breathable air, oceans and vast farmland. Young, ambitious and increasingly assertive about autonomy.</p>\n<p><strong>O'Neill Habitats:</strong> 25 major rotating cylinders, 10–30 km long, housing about 12 billion people, each with its own culture and governance.</p>\n<p><strong>The Moon:</strong> About 1.2 billion in underground cities: mining, research and low-gravity manufacturing.</p>\n<p><strong>The Asteroid Belt:</strong> About 1.8 billion across thousands of settlements: humanity's economic engine.</p>\n<p><strong>Jupiter and Saturn:</strong> About 2 billion: research stations, exploration bases and zero-g manufacturing in Saturn's rings.</p>",
         "format": 1
       },
       "sort": 100000,
@@ -73,7 +73,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p>The Solar Federation was established in 2340: a President elected by Solar-wide vote and a Parliament representing settlements. Settlements keep local autonomy. In recent decades the government has centralized, military presence in civilian areas has grown, and budgets have shifted toward classified projects — officially for generation ships and long-term expansion.</p>",
+        "content": "<p>The Solar Federation was established in 2340: a President elected by Solar-wide vote and a Parliament representing settlements. Settlements keep local autonomy. In recent decades the government has centralised, military presence in civilian areas has grown, and budgets have shifted toward classified projects — officially for generation ships and long-term expansion.</p>",
         "format": 1
       },
       "sort": 400000,

@@ -216,7 +216,7 @@
   {
    "id": "366d80dc-0fa0-5314-8028-ccd171ed0a0d",
    "name": "Dome-Born Martian Human",
-   "textDescription": "<p>You grew up in a pressurized dome where politics happens in the corridors. You become trained in Society and gain the Group Impression skill feat.</p>",
+   "textDescription": "<p>You grew up in a pressurised dome where politics happens in the corridors. You become trained in Society and gain the Group Impression skill feat.</p>",
    "traits": "Martian Human",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -717,7 +717,7 @@
    "id": "2c4b9547-9e7c-5533-9cc6-7267d1e724ff",
    "name": "Compartment Case",
    "level": 4,
-   "textDescription": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p><p>Once per round, you can Interact to draw an item from the case as a free action.</p><p>At 18th level, the case holds 4 Bulk, non-specialized scans can't detect its contents at all, and a specialized scan reveals them only if its check result meets or exceeds your class DC.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
+   "textDescription": "<p>During your daily preparations, designate a reinforced case, courier sling or sealable container you're carrying. You can store up to 2 Bulk of items in it. Casual inspection and non-specialized scans take a –2 circumstance penalty to detect those items. As a 1-minute activity, you can lock the container; opening it without your permission requires a successful Thievery or Computers check against your class DC.</p><p>Once per round, you can Interact to draw an item from the case as a free action.</p><p>At 18th level, the case holds 4 Bulk, non-specialized scans can't detect its contents at all, and a specialised scan reveals them only if its check result meets or exceeds your class DC.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
    "traits": "Archetype, Skill",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -925,7 +925,7 @@
    "id": "1052f570-317c-55a2-8b3e-a1cd5898cb43",
    "name": "Baseline Deviation",
    "level": 4,
-   "textDescription": "<p>You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
+   "textDescription": "<p>You can attempt a Perception check in place of a specialised analysis skill or Lore to determine whether a scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't yet know how it was altered.</p><strong>Special</strong> This feat is also a skill feat: you can take it in place of a skill feat.",
    "traits": "Archetype, Skill",
    "src": "Darkstar Campaign Setting",
    "databaseID": 1,
@@ -1292,13 +1292,13 @@
    "freeFeatID": "GENERAL_Quick Coercion",
    "skill": "Intimidation",
    "lore": "Corporate",
-   "description": "<p>You protected facilities, shipments and executives for one of the specialized corporations of 2526. You were well paid and seldom asked who benefited.</p><p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p><p>You're trained in the Intimidation skill and the Corporate Lore skill. You gain the Quick Coercion skill feat.</p>",
+   "description": "<p>You protected facilities, shipments and executives for one of the specialised corporations of 2526. You were well paid and seldom asked who benefited.</p><p>Choose two attribute boosts. One must be to <strong>Strength</strong> or <strong>Charisma</strong>, and one is a free attribute boost.</p><p>You're trained in the Intimidation skill and the Corporate Lore skill. You gain the Quick Coercion skill feat.</p>",
    "src": "Darkstar Campaign Setting"
   },
   {
    "databaseID": 1,
-   "id": "f33708b8-52ee-5230-814f-1896b4f90d5a",
-   "name": "Mars Defense Veteran",
+   "id": "e66e3d72-d889-585d-ae4a-0e838f12d090",
+   "name": "Mars Defence Veteran",
    "traits": "Darkstar",
    "boost_ref_1": "0",
    "boost_ref_2": "2",
@@ -1349,8 +1349,8 @@
   },
   {
    "databaseID": 1,
-   "id": "532161e7-db89-5b6f-8a07-8bc331f898ac",
-   "name": "Martian Organizer",
+   "id": "d80c7130-33cb-51c7-933c-15ffe730a2dd",
+   "name": "Martian Organiser",
    "traits": "Darkstar",
    "boost_ref_1": "5",
    "boost_ref_2": "4",
@@ -1370,7 +1370,7 @@
    "freeFeatID": "GENERAL_Oddity Identification",
    "skill": "Occultism",
    "lore": "Void Mysticism",
-   "description": "<p>You trained among the Void Mystics on a remote asteroid, meditating in microgravity and cosmic radiation. You returned to civilization with a cosmic perspective and difficult questions.</p><p>Choose two attribute boosts. One must be to <strong>Wisdom</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p><p>You're trained in the Occultism skill and the Void Mysticism Lore skill. You gain the Oddity Identification skill feat.</p>",
+   "description": "<p>You trained among the Void Mystics on a remote asteroid, meditating in microgravity and cosmic radiation. You returned to civilisation with a cosmic perspective and difficult questions.</p><p>Choose two attribute boosts. One must be to <strong>Wisdom</strong> or <strong>Constitution</strong>, and one is a free attribute boost.</p><p>You're trained in the Occultism skill and the Void Mysticism Lore skill. You gain the Oddity Identification skill feat.</p>",
    "src": "Darkstar Campaign Setting"
   },
   {

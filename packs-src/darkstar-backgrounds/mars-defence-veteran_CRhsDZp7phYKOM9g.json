@@ -1,7 +1,7 @@
 {
   "_id": "CRhsDZp7phYKOM9g",
   "_key": "!items!CRhsDZp7phYKOM9g",
-  "name": "Mars Defense Veteran",
+  "name": "Mars Defence Veteran",
   "type": "background",
   "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/mars-defense-veteran.webp",
   "system": {
@@ -56,7 +56,7 @@
       "version": 0.961,
       "previous": null
     },
-    "slug": "mars-defense-veteran"
+    "slug": "mars-defence-veteran"
   },
   "effects": [],
   "folder": "glkfBLVCtHxqYQtj",

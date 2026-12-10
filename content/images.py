@@ -5,7 +5,7 @@ file keeps its default system icon, so a missing image never breaks the build.
 """
 import os
 
-from lib import MOD, ROOT, REG, slug
+from lib import MOD, ROOT, REG, slug, _id_part
 
 ASSET = f"modules/{MOD}/assets"
 
@@ -16,7 +16,7 @@ def _path(rel):
 
 
 def _icon(cat, name):
-    return _path(f"icons/{cat}/{slug(name)}.webp")
+    return _path(f"icons/{cat}/{slug(_id_part(name))}.webp")  # art files keep their first (US-spelling) names
 
 
 def _set(doc, img, token=False):
@@ -95,6 +95,6 @@ def apply():
         done += _set(doc, _icon("hazards", name.rsplit(" (", 1)[0]), token=True)
 
     for name, doc in REG.docs.get("darkstar-npcs", {}).items():
-        done += _set(doc, _path(f"portraits/{slug(name)}.webp"), token=True)
+        done += _set(doc, _path(f"portraits/{slug(_id_part(name))}.webp"), token=True)
 
     return done

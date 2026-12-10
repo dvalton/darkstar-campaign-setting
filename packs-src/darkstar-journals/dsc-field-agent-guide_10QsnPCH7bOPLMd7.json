@@ -13,7 +13,7 @@
         "level": 1
       },
       "text": {
-        "content": "<em>Recovered from Orientation Buffer 03 / Authorized for Provisional Cell Use</em>\n<p>The first sign that your life has changed is not fear. It is admin. A door that opens because it should not know your name. A transit flag that turns green while everyone else waits. A blank message that means report now. Then, one day, you look up at a starfield you have seen all your life and realize it no longer means distance. It means attention.</p>",
+        "content": "<em>Recovered from Orientation Buffer 03 / Authorised for Provisional Cell Use</em>\n<p>The first sign that your life has changed is not fear. It is admin. A door that opens because it should not know your name. A transit flag that turns green while everyone else waits. A blank message that means report now. Then, one day, you look up at a starfield you have seen all your life and realise it no longer means distance. It means attention.</p>",
         "format": 1
       },
       "sort": 100000,
@@ -33,7 +33,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p>A covert interplanetary network built to identify, interpret and manage threats that exceed the response speed of ordinary institutions. It works with governments, militaries, science and private infrastructure when interests align, and through compartmented channels, cutouts, black budgets and deniable assets when they don't. It is organized around continuity, preparation and decisive action under incomplete information.</p>\n<ul><li>Humanity has entered a new strategic era.</li><li>The largest dangers ahead are real, but not fully understood.</li><li>Delay compounds risk faster than controlled error.</li></ul>\n<em>The Collective does not promise certainty. It promises preparation.</em>",
+        "content": "<p>A covert interplanetary network built to identify, interpret and manage threats that exceed the response speed of ordinary institutions. It works with governments, militaries, science and private infrastructure when interests align, and through compartmented channels, cutouts, black budgets and deniable assets when they don't. It is organised around continuity, preparation and decisive action under incomplete information.</p>\n<ul><li>Humanity has entered a new strategic era.</li><li>The largest dangers ahead are real, but not fully understood.</li><li>Delay compounds risk faster than controlled error.</li></ul>\n<em>The Collective does not promise certainty. It promises preparation.</em>",
         "format": 1
       },
       "sort": 200000,
@@ -53,7 +53,7 @@
         "level": 1
       },
       "text": {
-        "content": "<ul><li>Humanity has drawn the attention of at least one advanced non-human civilization.</li><li>That fact has already altered covert planning, secured infrastructure and long-range policy.</li><li>The DSC prepares for observation, coercion, infiltration, indirect conflict, technological asymmetry and controlled contact.</li><li>Senior personnel know more than newly cleared agents.</li><li>Information is released according to need, reliability and survivability.</li></ul>",
+        "content": "<ul><li>Humanity has drawn the attention of at least one advanced non-human civilisation.</li><li>That fact has already altered covert planning, secured infrastructure and long-range policy.</li><li>The DSC prepares for observation, coercion, infiltration, indirect conflict, technological asymmetry and controlled contact.</li><li>Senior personnel know more than newly cleared agents.</li><li>Information is released according to need, reliability and survivability.</li></ul>",
         "format": 1
       },
       "sort": 300000,
@@ -153,7 +153,7 @@
         "level": 1
       },
       "text": {
-        "content": "<h2></h2>\n<p><strong>MAC:</strong> Primary negotiation and command-facing asset; converts uncertain situations into an actionable plan.</p>\n<p><strong>DUCHESS:</strong> Mobility-forward field operative with strong transport and ranged-response value.</p>\n<p><strong>DOC:</strong> Stabilizing scientific and medical presence when people are frightened or need interpretation.</p>\n<p><strong>NOVA:</strong> Adaptable support operator who keeps the structure moving when lanes collapse.</p>\n<p><strong>GLITCH:</strong> Primary anomaly-linked technical specialist with nonstandard observations.</p>\n<p><strong>PATCH:</strong> Systems access, records work, quiet intrusion and procedural control.</p>",
+        "content": "<h2></h2>\n<p><strong>MAC:</strong> Primary negotiation and command-facing asset; converts uncertain situations into an actionable plan.</p>\n<p><strong>DUCHESS:</strong> Mobility-forward field operative with strong transport and ranged-response value.</p>\n<p><strong>DOC:</strong> Stabilising scientific and medical presence when people are frightened or need interpretation.</p>\n<p><strong>NOVA:</strong> Adaptable support operator who keeps the structure moving when lanes collapse.</p>\n<p><strong>GLITCH:</strong> Primary anomaly-linked technical specialist with nonstandard observations.</p>\n<p><strong>PATCH:</strong> Systems access, records work, quiet intrusion and procedural control.</p>",
         "format": 1
       },
       "sort": 800000,
@@ -173,7 +173,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p>A DSC field agent is measured by whether they can carry partial truth without distorting it, protect the cell without abandoning the objective, and return with something the rest of the organization can still use.</p>",
+        "content": "<p>A DSC field agent is measured by whether they can carry partial truth without distorting it, protect the cell without abandoning the objective, and return with something the rest of the organisation can still use.</p>",
         "format": 1
       },
       "sort": 900000,

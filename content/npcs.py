@@ -474,8 +474,8 @@ def build():
            "consciousness technology against her board.",
            {"computers": "extreme", "crafting": "high", "society": "high", "consciousness-technology-lore": "extreme"},
            ("kesuun", "huoxinghua", "sabihaat"), [], fld=biz, role="scholar")
-    social("David Osei", 10, "Labor union leader",
-           "Age 58. Organizes workers across Mars, the Belt and orbital stations: post-scarcity doesn't mean freedom from "
+    social("David Osei", 10, "Labour union leader",
+           "Age 58. Organises workers across Mars, the Belt and orbital stations: post-scarcity doesn't mean freedom from "
            "exploitation.",
            {"diplomacy": "extreme", "intimidation": "high", "society": "high", "labor-lore": "extreme"},
            ("kesuun", "jamaa-lugha", "hausa-net", "beltere"), [])

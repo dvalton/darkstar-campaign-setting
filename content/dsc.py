@@ -1,7 +1,7 @@
 """DSC Field Agent Guide: archetypes, class feats, spells, weapons, effects.
 
 Faithful to the guide's text, with these conversions to SF2e terms:
-  Mysticism -> Occultism, Physical Science -> Crafting, Analyze Data -> Access Infosphere,
+  Mysticism -> Occultism, Physical Science -> Crafting, Analyse Data -> Access Infosphere,
   Identify a Creature -> Recall Knowledge, "stellar mode / fully attuned" -> SF2e solarian attunement,
   Abjuration/Divination traits (removed by the remaster) -> no school trait.
 Feats at 12th level and above are new: the guide covers levels 6–10 and the campaign runs to 20.
@@ -113,7 +113,7 @@ def courier(fld, ef):
         "without your permission requires a successful Thievery or Computers check against your class DC.",
         "Once per round, you can Interact to draw an item from the case as a free action.",
         "At 18th level, the case holds 4 Bulk, non-specialized scans can't detect its contents at all, and a "
-        "specialized scan reveals them only if its check result meets or exceeds your class DC."),
+        "specialised scan reveals them only if its check result meets or exceeds your class DC."),
         archetype=A, skill_feat=True)
     arch(fld, "Seal the Record", 4, html(
         "When you succeed at a Computers or Thievery check to encrypt, erase, disable or spoof records tied to your "
@@ -247,7 +247,7 @@ def pattern(fld, ef):
               label="Pattern Analyst")],
         dedication=True, prereqs=["trained in Computers, Occultism or Crafting"], archetype=A)
     arch(fld, "Baseline Deviation", 4, html(
-        "You can attempt a Perception check in place of a specialized analysis skill or Lore to determine whether a "
+        "You can attempt a Perception check in place of a specialised analysis skill or Lore to determine whether a "
         "scene, object or transmission has been manipulated. On a success, you know it isn't normal, even if you don't "
         "yet know how it was altered."), archetype=A, skill_feat=True)
     effect("Effect: Read the Pattern", html(

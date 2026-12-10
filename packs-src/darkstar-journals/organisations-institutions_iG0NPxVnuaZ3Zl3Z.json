@@ -1,7 +1,7 @@
 {
   "_id": "iG0NPxVnuaZ3Zl3Z",
   "_key": "!journal!iG0NPxVnuaZ3Zl3Z",
-  "name": "Organizations & Institutions",
+  "name": "Organisations & Institutions",
   "pages": [
     {
       "_id": "YFS9wxQhje7iUVCO",
@@ -13,7 +13,7 @@
         "level": 1
       },
       "text": {
-        "content": "<h2></h2>\n<p><strong>What it is:</strong> The centralized democratic government of twenty-six billion humans.</p>\n<p><strong>Structure:</strong> President + Parliament + Military Command + Regional Governors.</p>\n<p><strong>Reality:</strong> Increasingly bureaucratic and militarized; budgets shift toward classified projects.</p>\n<p><strong>How it affects you:</strong> Government workers have income and access; civilians see a government that is increasingly present and increasingly mysterious.</p>",
+        "content": "<h2></h2>\n<p><strong>What it is:</strong> The centralised democratic government of twenty-six billion humans.</p>\n<p><strong>Structure:</strong> President + Parliament + Military Command + Regional Governors.</p>\n<p><strong>Reality:</strong> Increasingly bureaucratic and militarised; budgets shift toward classified projects.</p>\n<p><strong>How it affects you:</strong> Government workers have income and access; civilians see a government that is increasingly present and increasingly mysterious.</p>",
         "format": 1
       },
       "sort": 100000,
@@ -53,7 +53,7 @@
         "level": 1
       },
       "text": {
-        "content": "<h2></h2>\n<p><strong>What it is:</strong> Premier institution for consciousness studies, longevity medicine and the nature of identity.</p>\n<p><strong>Research</strong></p><ul><li>Consciousness architecture</li><li>Memory persistence and backup protocols</li><li>Longevity treatment optimization</li><li>Consciousness transfer (theoretical)</li><li>Identity and continuity</li></ul>\n<p><strong>Public perception:</strong> Aloof and a little unnerving, but respected as humanity's best minds.</p>",
+        "content": "<h2></h2>\n<p><strong>What it is:</strong> Premier institution for consciousness studies, longevity medicine and the nature of identity.</p>\n<p><strong>Research</strong></p><ul><li>Consciousness architecture</li><li>Memory persistence and backup protocols</li><li>Longevity treatment optimisation</li><li>Consciousness transfer (theoretical)</li><li>Identity and continuity</li></ul>\n<p><strong>Public perception:</strong> Aloof and a little unnerving, but respected as humanity's best minds.</p>",
         "format": 1
       },
       "sort": 300000,
@@ -93,7 +93,7 @@
         "level": 1
       },
       "text": {
-        "content": "<h2></h2>\n<p><strong>Orbital Manufacturing Consortium:</strong> Zero-gravity factories; highly profitable.</p>\n<p><strong>Mars Agricultural Collective:</strong> About 60% of Mars' food; politically influential.</p>\n<p><strong>Belt Mining Cartel:</strong> Not officially a cartel, but functions as one.</p>\n<p><strong>Longevity Solutions Inc.:</strong> Cellular regeneration treatments; controversial pricing.</p>\n<p><strong>Consciousness Systems Ltd.:</strong> Neural interfaces and backup servers.</p>\n<p><strong>Void Propulsion Technologies:</strong> Spacecraft propulsion; tied to generation ships; increasingly militarized.</p>",
+        "content": "<h2></h2>\n<p><strong>Orbital Manufacturing Consortium:</strong> Zero-gravity factories; highly profitable.</p>\n<p><strong>Mars Agricultural Collective:</strong> About 60% of Mars' food; politically influential.</p>\n<p><strong>Belt Mining Cartel:</strong> Not officially a cartel, but functions as one.</p>\n<p><strong>Longevity Solutions Inc.:</strong> Cellular regeneration treatments; controversial pricing.</p>\n<p><strong>Consciousness Systems Ltd.:</strong> Neural interfaces and backup servers.</p>\n<p><strong>Void Propulsion Technologies:</strong> Spacecraft propulsion; tied to generation ships; increasingly militarised.</p>",
         "format": 1
       },
       "sort": 500000,
@@ -106,7 +106,7 @@
     {
       "_id": "WcCuBgxJPJIPXyep",
       "_key": "!journal.pages!iG0NPxVnuaZ3Zl3Z.WcCuBgxJPJIPXyep",
-      "name": "Guilds & Professional Organizations",
+      "name": "Guilds & Professional Organisations",
       "type": "text",
       "title": {
         "show": true,

@@ -37,7 +37,7 @@
       }
     },
     "details": {
-      "description": "<p>A solar storm or a shielding failure floods an area with ionizing radiation.</p>",
+      "description": "<p>A solar storm or a shielding failure floods an area with ionising radiation.</p>",
       "disable": "<p>Reach shielding (a storm shelter, reactor shadow or deep hull section); @Check[crafting|dc:31] to restore shielding (three successes).</p>",
       "isComplex": true,
       "level": {

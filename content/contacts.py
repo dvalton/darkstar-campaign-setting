@@ -38,7 +38,7 @@ c("Rook", "dsc", ARECIBO,
   "Darkstar Collective, Internal Security: leaks, infiltration, procedural breach, compromise and information drift.",
   "Rook finds you. Formal contact goes through Internal Security at Arecibo HQ.",
   "Debriefs, clearance reviews, and a quiet word when someone in the cell is being watched.",
-  "Protects the organization from itself, even when that means protecting it from its own agents.",
+  "Protects the organisation from itself, even when that means protecting it from its own agents.",
   ["Every debrief Rook runs is also an audit."], callsign="Rook")
 c("Vale", "dsc", ("Perihelion Lab Nine (Mercury)", "mercury"),
   "Signal and anomaly analyst. Particularly protective of evidence integrity.",
@@ -60,7 +60,7 @@ c("Orsik", "dsc", ARECIBO,
   "Open door at Arecibo HQ; agents can ask for him by name.",
   "Counsel, a confidential ear and help carrying what an operation leaves behind.",
   "Agents who carry partial truth need somewhere to set it down.",
-  ["Orsik hears more about the organization's state of mind than anyone in it."], callsign="Orsik")
+  ["Orsik hears more about the organisation's state of mind than anyone in it."], callsign="Orsik")
 
 # ------------------------------------------------------------------ powers
 c("Admiral Marcus Chen", "military", UNKNOWN,
@@ -110,9 +110,9 @@ c("Dr. Helena Voss", "federation", UNKNOWN,
   uses=["Narrative Collapse"])
 c("Senator Marco Delgado", "mars", MARS,
   "Senator for Mars and chief advocate of Martian independence. Known for fiery speeches and grassroots "
-  "organizing across the settlements.",
+  "organising across the settlements.",
   "Building a coalition for an independence referendum; regarded with suspicion by the Earth government.",
-  "His Senate office, or through Martian organizers.",
+  "His Senate office, or through Martian organisers.",
   "Martian political support, public platforms and doors across the Mars settlements.",
   "\"Mars is not Earth's colony. We are Mars.\"",
   ["Actively working with the Independence Network, while officially denying any connection."])
@@ -143,7 +143,7 @@ c("Dr. Richard Sharma", "science", UNKNOWN,
   "Unpublished research on consciousness continuity, and the names of the people who worked on it.",
   "Published controversial findings suggesting consciousness identity is problematic.",
   ["He went silent: no publications for six months, and researchers are worried.",
-   "Rumor: the government pressured him to suppress his findings."], uses=["Narrative Collapse"])
+   "Rumour: the government pressured him to suppress his findings."], uses=["Narrative Collapse"])
 c("Dr. Priya Mohan", "faith", UNKNOWN,
   "Leading Dataism philosopher and consciousness theorist; author of \"Information as Sacred\".",
   "Teaches at the Academy despite her radical philosophy; Dataism's growth owes much to her.",
@@ -212,7 +212,7 @@ c("Marcus \"Max\" Rodriguez", "culture", UNKNOWN,
   "His team, sponsors or the void-sports circuit.",
   "Travel cover across the system, crowds and access to the circuit.",
   "\"Gravity is a limitation we've outgrown. Real sport happens in the void.\"",
-  ["Rumor: works as an undercover operative for the Mars Independence Network, using sports travel as cover."],
+  ["Rumour: works as an undercover operative for the Mars Independence Network, using sports travel as cover."],
   uses=["Cutout Network"])
 c("Isabella Santos", "culture", UNKNOWN,
   "Fashion designer and creator of void-fashion: clothing that works in zero-g and high gravity and looks "
@@ -266,10 +266,10 @@ c("Thich Nhat Minh", "faith", ("The Void Monastery (remote asteroid)", "ceres"),
 # ------------------------------------------------------------------ industry and activism
 c("Soren Eriksen", "industry", UNKNOWN,
   "Billionaire founder of Longevity Solutions Inc.; provides affordable longevity treatments to the poor.",
-  "Celebrated by the poor, criticized by other billionaires; tense relationship with the government.",
+  "Celebrated by the poor, criticised by other billionaires; tense relationship with the government.",
   "His foundation, or Longevity Solutions.",
   "Funding, medical access and longevity treatments.",
-  "Wealth should serve civilization and immortality shouldn't be for the rich. But business is business.",
+  "Wealth should serve civilisation and immortality shouldn't be for the rich. But business is business.",
   ["Publicly advocates equality; privately pursues profit. The contradiction bothers him more than he admits.",
    "Considering funding consciousness research outside official channels."])
 c("Rajesh Patel", "industry", UNKNOWN,
@@ -280,7 +280,7 @@ c("Rajesh Patel", "industry", UNKNOWN,
   "Manufacturing capacity, industrial access and logistics.",
   "\"Progress requires pushing boundaries. Ethics are secondary to innovation.\"",
   ["Ruthless business practices masked by philanthropic work.",
-   "Rumor: holds classified government contracts no one is supposed to know about."], uses=["Narrative Collapse"])
+   "Rumour: holds classified government contracts no one is supposed to know about."], uses=["Narrative Collapse"])
 c("Maya Torres", "industry", MARS,
   "CEO of the Mars Agricultural Collective; feeds the Solar System.",
   "Controls Mars economic development. Publicly neutral.",
@@ -288,9 +288,9 @@ c("Maya Torres", "industry", MARS,
   "Food, Martian logistics and economic leverage.",
   "\"Agriculture is power. I control the future.\"",
   ["Secretly funds both the Earth government and Mars independence, depending on the situation.",
-   "Rumors of ruthless labor practices."], uses=["Narrative Collapse"])
+   "Rumours of ruthless labour practices."], uses=["Narrative Collapse"])
 c("David Osei", "activism", UNKNOWN,
-  "Labor union leader organizing workers across Mars, the Belt and the orbital stations.",
+  "Labour union leader organising workers across Mars, the Belt and the orbital stations.",
   "High influence among working-class populations.",
   "Union halls in any major settlement.",
   "Workers, strikes, and eyes and ears in every industry.",
@@ -300,9 +300,9 @@ c("Rajah Sinha", "activism", UNKNOWN,
   "Youthful digital-rights activist and rising star of the consciousness movement, with a massive social following.",
   "Leads youth support for digital consciousness.",
   "Social channels; he answers his followers.",
-  "Mobilizing the young, viral attention and digital networks.",
+  "Mobilising the young, viral attention and digital networks.",
   "Digital consciousness is humanity's future; resisting it is resisting evolution.",
-  ["Rumor: connected to the Digital Underground, providing cover for digital beings."], uses=["Cutout Network"])
+  ["Rumour: connected to the Digital Underground, providing cover for digital beings."], uses=["Cutout Network"])
 
 
 def build():

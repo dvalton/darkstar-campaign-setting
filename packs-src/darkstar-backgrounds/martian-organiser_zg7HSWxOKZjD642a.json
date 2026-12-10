@@ -1,7 +1,7 @@
 {
   "_id": "zg7HSWxOKZjD642a",
   "_key": "!items!zg7HSWxOKZjD642a",
-  "name": "Martian Organizer",
+  "name": "Martian Organiser",
   "type": "background",
   "img": "modules/darkstar-campaign-setting/assets/icons/backgrounds/martian-organizer.webp",
   "system": {
@@ -56,7 +56,7 @@
       "version": 0.961,
       "previous": null
     },
-    "slug": "martian-organizer"
+    "slug": "martian-organiser"
   },
   "effects": [],
   "folder": "glkfBLVCtHxqYQtj",

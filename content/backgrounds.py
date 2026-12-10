@@ -19,9 +19,9 @@ BACKGROUNDS = [
      "programme. You know how forms, budgets and clearances really move, and you're increasingly troubled by what "
      "they hide."),
     ("Corporate Enforcer", ("str", "cha"), "intimidation", "Corporate Lore", "Quick Coercion",
-     "You protected facilities, shipments and executives for one of the specialized corporations of 2526. You were "
+     "You protected facilities, shipments and executives for one of the specialised corporations of 2526. You were "
      "well paid and seldom asked who benefited."),
-    ("Mars Defense Veteran", ("str", "con"), "athletics", "Military Lore", "Combat Climber",
+    ("Mars Defence Veteran", ("str", "con"), "athletics", "Military Lore", "Combat Climber",
      "You served in Martian planetary defence, fighting across canyon walls, dome scaffolds and orbital platforms. "
      "You're skilled, experienced and quietly sympathetic to Martian independence."),
     ("Spacers Union Hand", ("dex", "con"), "piloting", "Spacers Union Lore", "Quick Starter",
@@ -33,12 +33,12 @@ BACKGROUNDS = [
     ("Investigative Journalist", ("int", "cha"), "computers", "Journalism Lore", "Open-Source Research",
      "You belong to the Investigative Reporters Association, tracking budget anomalies and classified projects "
      "through the Net. Your clearance may have been revoked; your sources have not."),
-    ("Martian Organizer", ("cha", "wis"), "diplomacy", "Mars Lore", "Group Impression",
+    ("Martian Organiser", ("cha", "wis"), "diplomacy", "Mars Lore", "Group Impression",
      "You built coalitions in the domes of Mars, speaking to crowds, negotiating with authorities and keeping "
      "movements together under pressure."),
     ("Void Monastery Initiate", ("wis", "con"), "occultism", "Void Mysticism Lore", "Oddity Identification",
      "You trained among the Void Mystics on a remote asteroid, meditating in microgravity and cosmic radiation. You "
-     "returned to civilization with a cosmic perspective and difficult questions."),
+     "returned to civilisation with a cosmic perspective and difficult questions."),
     ("Academy Consciousness Researcher", ("int", "wis"), "medicine", "Consciousness Technology Lore",
      "Nanomedical Safeguards",
      "You studied at the Mind Academy of Earth: neural interfaces, backups and the nature of identity. The "

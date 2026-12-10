@@ -29,8 +29,17 @@ ICON = {
 ALPHA = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
 
 
+# Ids were first made from US spellings; the text is now international English. Hashing the old spelling keeps every
+# id (and every link, and every item already dragged into a world) the same.
+_ID_SPELLING = {'Analyse': 'Analyze', 'Authorised': 'Authorized', 'Defence': 'Defense', 'Labour': 'Labor', 'Mobilising': 'Mobilizing', 'Organisations': 'Organizations', 'Organiser': 'Organizer', 'Organises': 'Organizes', 'Rumour': 'Rumor', 'Rumours': 'Rumors', 'Stabilising': 'Stabilizing', 'Theatre': 'Theater', 'authorised': 'authorized', 'centralised': 'centralized', 'civilisation': 'civilization', 'colonisation': 'colonization', 'criticised': 'criticized', 'dialogue': 'dialog', 'emphasises': 'emphasizes', 'ionising': 'ionizing', 'labour': 'labor', 'militarised': 'militarized', 'optimisation': 'optimization', 'organisation': 'organization', 'organise': 'organize', 'organised': 'organized', 'organiser': 'organizer', 'organisers': 'organizers', 'organising': 'organizing', 'pressurised': 'pressurized', 'realise': 'realize', 'specialised': 'specialized', 'standardised': 'standardized'}
+
+
+def _id_part(part):
+    return re.sub(r"[A-Za-z]+", lambda m: _ID_SPELLING.get(m.group(0), m.group(0)), part)
+
+
 def make_id(*parts):
-    h = hashlib.sha256(("darkstar:" + "/".join(parts)).encode()).digest()
+    h = hashlib.sha256(("darkstar:" + "/".join(_id_part(p) for p in parts)).encode()).digest()
     return "".join(ALPHA[b % 62] for b in h[:16])
 
 

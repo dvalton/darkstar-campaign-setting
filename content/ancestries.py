@@ -444,7 +444,7 @@ def martian(fa, fh, ff):
          flat("athletics", 1, predicate=[{"or": ["action:high-jump", "action:long-jump"]}], label="Low-Gravity Frame")], ff)
 
     heritage("Martian Human", "Dome-Born Martian Human", html(
-        "You grew up in a pressurized dome where politics happens in the corridors. You become trained in Society and "
+        "You grew up in a pressurised dome where politics happens in the corridors. You become trained in Society and "
         f"gain the {sys_link('feats', 'Group Impression')} skill feat."),
         [rank("society"), grant(sys_uuid("feats", "Group Impression"))], fh)
     heritage("Martian Human", "Canyon-Born Martian Human", html(

@@ -142,7 +142,7 @@
       "resistances": []
     },
     "details": {
-      "blurb": "Labor union leader",
+      "blurb": "Labour union leader",
       "languages": {
         "details": "",
         "value": [
@@ -156,7 +156,7 @@
         "value": 10
       },
       "privateNotes": "",
-      "publicNotes": "<p>Age 58. Organizes workers across Mars, the Belt and orbital stations: post-scarcity doesn't mean freedom from exploitation.</p>",
+      "publicNotes": "<p>Age 58. Organises workers across Mars, the Belt and orbital stations: post-scarcity doesn't mean freedom from exploitation.</p>",
       "publication": {
         "license": "ORC",
         "remaster": true,

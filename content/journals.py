@@ -73,7 +73,7 @@ def using(fld):
             "(levels 8, 12 and 16).</li>"
             "<li><strong>Darkstar Journals</strong> and <strong>Darkstar Macros</strong>.</li></ul>")),
         ("World Setup", html(
-            "The first time a GM opens the world, a dialog offers to apply the Darkstar setup:",
+            "The first time a GM opens the world, a dialogue offers to apply the Darkstar setup:",
             "<ul><li><strong>Languages</strong> — Kesuun becomes the common tongue; the 27 other languages of 2526 get "
             "their rarities; alien languages become unavailable.</li>"
             "<li><strong>Humans only</strong> — players can't see or add non-human ancestries and versatile heritages "
@@ -124,7 +124,7 @@ def using(fld):
             "(<code>game.modules.get('darkstar-campaign-setting').api</code>).")),
         ("Notes on Conversion", html(
             "The DSC Field Agent Guide used some Starfinder First Edition terms. They were converted: Mysticism → "
-            "Occultism, Physical Science → Crafting, Analyze Data → Access Infosphere, Identify a Creature → Recall "
+            "Occultism, Physical Science → Crafting, Analyse Data → Access Infosphere, Identify a Creature → Recall "
             "Knowledge; spell schools (removed by the remaster) were dropped; solarian “stellar mode” and “fully "
             "attuned” use SF2e attunement. Archetype feats of 12th level and above are new, because the guide covers "
             "levels 6–10 and the campaign runs to 20.",
@@ -140,7 +140,7 @@ def world_journals(fld):
         ("Welcome to 2526", html(
             "<em>This is a story about darkness.</em>",
             "Humanity spans the Solar System. Twenty-six billion people live across multiple worlds and habitats. "
-            "Disease is conquered, human life is extended, and civilization is a marvel of technology.",
+            "Disease is conquered, human life is extended, and civilisation is a marvel of technology.",
             entries([("Population and Settlement", {
                 "Earth": "About 6 billion. Restored after centuries of damage; the cultural and historical centre, "
                          "home of most Solar Federation administration.",
@@ -169,7 +169,7 @@ def world_journals(fld):
         ("Government", html(
             "The Solar Federation was established in 2340: a President elected by Solar-wide vote and a Parliament "
             "representing settlements. Settlements keep local autonomy. In recent decades the government has "
-            "centralized, military presence in civilian areas has grown, and budgets have shifted toward classified "
+            "centralised, military presence in civilian areas has grown, and budgets have shifted toward classified "
             "projects — officially for generation ships and long-term expansion.")),
         ("Religion and Philosophy", html(
             "Islam (~30%), Christianity (~28%), Hinduism (~15%), Buddhism (~7%), secular or unaffiliated (~12%). New "
@@ -183,11 +183,11 @@ def world_journals(fld):
             "education have reorganized around the programme.")),
     ], fld, 1)
 
-    journal("Organizations & Institutions", [
+    journal("Organisations & Institutions", [
         ("The Solar Federation Government", entries([("", {
-            "What it is": "The centralized democratic government of twenty-six billion humans.",
+            "What it is": "The centralised democratic government of twenty-six billion humans.",
             "Structure": "President + Parliament + Military Command + Regional Governors.",
-            "Reality": "Increasingly bureaucratic and militarized; budgets shift toward classified projects.",
+            "Reality": "Increasingly bureaucratic and militarised; budgets shift toward classified projects.",
             "How it affects you": "Government workers have income and access; civilians see a government that is "
                                   "increasingly present and increasingly mysterious."})])),
         ("International AI Control Authority (IACA)", entries([("", {
@@ -200,7 +200,7 @@ def world_journals(fld):
         ("The Mind Academy of Earth", entries([("", {
             "What it is": "Premier institution for consciousness studies, longevity medicine and the nature of identity.",
             "Research": ["Consciousness architecture", "Memory persistence and backup protocols",
-                         "Longevity treatment optimization", "Consciousness transfer (theoretical)",
+                         "Longevity treatment optimisation", "Consciousness transfer (theoretical)",
                          "Identity and continuity"],
             "Public perception": "Aloof and a little unnerving, but respected as humanity's best minds."})])),
         ("Military Command", entries([("", {
@@ -214,8 +214,8 @@ def world_journals(fld):
             "Belt Mining Cartel": "Not officially a cartel, but functions as one.",
             "Longevity Solutions Inc.": "Cellular regeneration treatments; controversial pricing.",
             "Consciousness Systems Ltd.": "Neural interfaces and backup servers.",
-            "Void Propulsion Technologies": "Spacecraft propulsion; tied to generation ships; increasingly militarized."})])),
-        ("Guilds & Professional Organizations", entries([
+            "Void Propulsion Technologies": "Spacecraft propulsion; tied to generation ships; increasingly militarised."})])),
+        ("Guilds & Professional Organisations", entries([
             ("Spacers Union", {"": "Nearly every space worker is a member: guild halls, standards and emergency "
                                    "assistance. Spacers notice military movements and unusual cargo, and government-"
                                    "contract spacers increasingly clash with independents."}),
@@ -232,13 +232,13 @@ def world_journals(fld):
                                                                     "militarization."})])),
     ], fld, 2)
 
-    journal("Secret Societies & Rumors", [
-        ("The Darkstar Collective (Rumor)", html(
-            "<strong>What people say:</strong> a secret organization of scientists and officials working on something "
+    journal("Secret Societies & Rumours", [
+        ("The Darkstar Collective (Rumour)", html(
+            "<strong>What people say:</strong> a secret organisation of scientists and officials working on something "
             "massive and classified. Its rumoured purpose is too fragmented to make sense. The government denies it "
-            "exists, but the pattern of meetings and money suggests something organized.")),
+            "exists, but the pattern of meetings and money suggests something organised.")),
         ("The Mars Independence Network", html(
-            "Known but underground. Small cells organize, spread information and run safe houses for Martian "
+            "Known but underground. Small cells organise, spread information and run safe houses for Martian "
             "independence. The Federation barely tolerates it; the Martian government is split.")),
         ("The Digital Underground", html(
             "Digital consciousnesses on isolated servers beyond government and corporate control. Rumours say they use "
@@ -268,7 +268,7 @@ def world_journals(fld):
 
     places = [
         ("The Arcadian Habitat (O'Neill #7)", "Earth–Mars Lagrange point, 800,000 people. Artistic hub: galleries, "
-         "consciousness art museums, experimental music, philosophy forums and the Grand Theater Complex."),
+         "consciousness art museums, experimental music, philosophy forums and the Grand Theatre Complex."),
         ("Valles Marineris Mining Settlement", "Mars, 2 million people. Working-class heart of the Martian economy: the "
          "richest deposits, the most accidents, the strongest unions and the most resistance to Earth."),
         ("The Rings Manufacturing Complex", "Saturn's rings, 100,000 shift workers. Zero-g manufacturing impossible "
@@ -293,7 +293,7 @@ def world_journals(fld):
         ("Earth's Recovered Rainforests", "Heritage sites of the great restoration; zero-tech retreats."),
         ("Memory Palace Museums", "In every major settlement: experience recorded memories through your interface."),
         ("The Generation Ships", "Shipyards across the system; the Odyssey is nearly complete."),
-        ("The Solar Collection Grid", "Between Earth and the Sun: the power source of civilization, visible from Earth."),
+        ("The Solar Collection Grid", "Between Earth and the Sun: the power source of civilisation, visible from Earth."),
         ("The Halo Fortress", "Mars orbit. Primary military space command; access restricted."),
         ("The Digital Archive", "Distributed backup of all consciousness backups. Rumours say the military holds copies."),
         ("The Shipwrecks", "Asteroid Belt derelicts of earlier, failed expansion attempts."),
@@ -333,7 +333,7 @@ def world_journals(fld):
         ("2522", "Katherine Wu is elected President and soon finds herself losing ground to the military."),
         ("2523", "The Consciousness Rights Act grants digital consciousnesses basic legal personhood."),
         ("2525", "Ambassador Yuki Tanaka requests asylum on Mars, then withdraws the request days later."),
-        ("2526", "Now: the Odyssey nears completion and fifty more ships are authorized."),
+        ("2526", "Now: the Odyssey nears completion and fifty more ships are authorised."),
     ]
     journal("Timeline", [("Timeline of 2526", "<dl>" + "".join(f"<dt><strong>{y}</strong></dt><dd>{t}</dd>" for y, t in timeline)
                           + "</dl><p><em>Where sources disagreed, the later date was kept.</em></p>")], fld, 6)
@@ -372,13 +372,13 @@ def world_journals(fld):
     ], fld, 8)
 
     classes = [
-        ("Soldier", "Military personnel, security operatives, mercenaries and expedition guards. Training emphasizes "
+        ("Soldier", "Military personnel, security operatives, mercenaries and expedition guards. Training emphasises "
                     "zero-g combat and tactical coordination. Concepts: government operative, corporate enforcer, Mars "
                     "defence veteran, enhanced trooper, explorer's guard."),
-        ("Envoy", "Diplomats, negotiators, organizers and media personalities. Improvisations are trained social "
+        ("Envoy", "Diplomats, negotiators, organisers and media personalities. Improvisations are trained social "
                   "techniques, sometimes boosted by empathy-reading interfaces. Concepts: government negotiator, Martian "
-                  "organizer, corporate deal-maker, investigative journalist, digital influencer."),
-        ("Mechanic", "Engineers who keep a technological civilization alive. The \"AI\" drone is sophisticated "
+                  "organiser, corporate deal-maker, investigative journalist, digital influencer."),
+        ("Mechanic", "Engineers who keep a technological civilisation alive. The \"AI\" drone is sophisticated "
                      "automation within IACA rules, controlled through the neural interface. Concepts: generation ship "
                      "engineer, spacer mechanic, consciousness technician, corporate innovator, Belt tinkerer."),
         ("Mystic", "Spiritual advisers and consciousness researchers. Spells are trained consciousness control through "
@@ -404,21 +404,21 @@ def world_journals(fld):
 def dsc_journals(fld):
     journal("DSC Field Agent Guide", [
         ("Entry Fragment", html(
-            "<em>Recovered from Orientation Buffer 03 / Authorized for Provisional Cell Use</em>",
+            "<em>Recovered from Orientation Buffer 03 / Authorised for Provisional Cell Use</em>",
             "The first sign that your life has changed is not fear. It is admin. A door that opens because it should not "
             "know your name. A transit flag that turns green while everyone else waits. A blank message that means "
-            "report now. Then, one day, you look up at a starfield you have seen all your life and realize it no longer "
+            "report now. Then, one day, you look up at a starfield you have seen all your life and realise it no longer "
             "means distance. It means attention.")),
         ("The Darkstar Collective", html(
             "A covert interplanetary network built to identify, interpret and manage threats that exceed the response "
             "speed of ordinary institutions. It works with governments, militaries, science and private infrastructure "
             "when interests align, and through compartmented channels, cutouts, black budgets and deniable assets when "
-            "they don't. It is organized around continuity, preparation and decisive action under incomplete information.",
+            "they don't. It is organised around continuity, preparation and decisive action under incomplete information.",
             "<ul><li>Humanity has entered a new strategic era.</li><li>The largest dangers ahead are real, but not fully "
             "understood.</li><li>Delay compounds risk faster than controlled error.</li></ul>",
             "<em>The Collective does not promise certainty. It promises preparation.</em>")),
         ("What You Know", html(
-            "<ul><li>Humanity has drawn the attention of at least one advanced non-human civilization.</li>"
+            "<ul><li>Humanity has drawn the attention of at least one advanced non-human civilisation.</li>"
             "<li>That fact has already altered covert planning, secured infrastructure and long-range policy.</li>"
             "<li>The DSC prepares for observation, coercion, infiltration, indirect conflict, technological asymmetry and "
             "controlled contact.</li><li>Senior personnel know more than newly cleared agents.</li><li>Information is "
@@ -452,13 +452,13 @@ def dsc_journals(fld):
         ("Redacted Field Files", entries([("", {
             "MAC": "Primary negotiation and command-facing asset; converts uncertain situations into an actionable plan.",
             "DUCHESS": "Mobility-forward field operative with strong transport and ranged-response value.",
-            "DOC": "Stabilizing scientific and medical presence when people are frightened or need interpretation.",
+            "DOC": "Stabilising scientific and medical presence when people are frightened or need interpretation.",
             "NOVA": "Adaptable support operator who keeps the structure moving when lanes collapse.",
             "GLITCH": "Primary anomaly-linked technical specialist with nonstandard observations.",
             "PATCH": "Systems access, records work, quiet intrusion and procedural control."})])),
         ("Closing Note", html(
             "A DSC field agent is measured by whether they can carry partial truth without distorting it, protect the "
-            "cell without abandoning the objective, and return with something the rest of the organization can still use.")),
+            "cell without abandoning the objective, and return with something the rest of the organisation can still use.")),
     ], fld, 1)
 
     rows = "".join(f"<tr><td>{lv}</td><td>{v:,}</td><td>{v // 10:,}</td><td>{v // 10 * 4:,}</td></tr>"
@@ -539,7 +539,7 @@ def everyday(fld):
 
 def phrasebook(fld):
     pages = [("Languages of 2526", html(
-        "Five centuries of colonization reshaped human language: isolation drove divergence while mixed crews drove "
+        "Five centuries of colonisation reshaped human language: isolation drove divergence while mixed crews drove "
         "simplification, producing prestige languages, stable creoles and spiritual registers. Machine translation is "
         "everywhere, but people keep their languages as identity.",
         "<strong>Kesuun</strong> is the common tongue in this module: every character speaks it. Switching to Kesuun "

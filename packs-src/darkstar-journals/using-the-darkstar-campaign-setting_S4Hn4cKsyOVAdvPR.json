@@ -33,7 +33,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p>The first time a GM opens the world, a dialog offers to apply the Darkstar setup:</p>\n<ul><li><strong>Languages</strong> — Kesuun becomes the common tongue; the 27 other languages of 2526 get their rarities; alien languages become unavailable.</li><li><strong>Humans only</strong> — players can't see or add non-human ancestries and versatile heritages (the system's ancestry and heritage compendiums are hidden from players and drops are refused). GMs keep full access.</li></ul>\n<p>You can reopen it from <em>Game Settings → Darkstar Campaign Setting → Darkstar Setup</em>, and undo it there.</p>",
+        "content": "<p>The first time a GM opens the world, a dialogue offers to apply the Darkstar setup:</p>\n<ul><li><strong>Languages</strong> — Kesuun becomes the common tongue; the 27 other languages of 2526 get their rarities; alien languages become unavailable.</li><li><strong>Humans only</strong> — players can't see or add non-human ancestries and versatile heritages (the system's ancestry and heritage compendiums are hidden from players and drops are refused). GMs keep full access.</li></ul>\n<p>You can reopen it from <em>Game Settings → Darkstar Campaign Setting → Darkstar Setup</em>, and undo it there.</p>",
         "format": 1
       },
       "sort": 200000,
@@ -113,7 +113,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p>The DSC Field Agent Guide used some Starfinder First Edition terms. They were converted: Mysticism → Occultism, Physical Science → Crafting, Analyze Data → Access Infosphere, Identify a Creature → Recall Knowledge; spell schools (removed by the remaster) were dropped; solarian “stellar mode” and “fully attuned” use SF2e attunement. Archetype feats of 12th level and above are new, because the guide covers levels 6–10 and the campaign runs to 20.</p>\n<p>Universal Basic Income (₡3,000/month) is setting flavour, not in-game income; the game uses Starfinder credits and Mission Retrieval.</p>",
+        "content": "<p>The DSC Field Agent Guide used some Starfinder First Edition terms. They were converted: Mysticism → Occultism, Physical Science → Crafting, Analyse Data → Access Infosphere, Identify a Creature → Recall Knowledge; spell schools (removed by the remaster) were dropped; solarian “stellar mode” and “fully attuned” use SF2e attunement. Archetype feats of 12th level and above are new, because the guide covers levels 6–10 and the campaign runs to 20.</p>\n<p>Universal Basic Income (₡3,000/month) is setting flavour, not in-game income; the game uses Starfinder credits and Mission Retrieval.</p>",
         "format": 1
       },
       "sort": 600000,

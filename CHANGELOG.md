@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.0
+
+- **English only.** The Portuguese translation of the Contact Index and the other windows is gone: they appear in English for everyone, whatever language each player's Foundry uses. (The interface of Foundry itself and of the Starfinder system follows each player's own language setting.)
+- **International English spelling** in the setting's text (journals, backgrounds, NPCs, contacts): organisation, civilisation, rumour, labour, defence… Starfinder rule terms keep the system's spelling (Maneuver in Flight, Critical Specialization). Every compendium id and image stays the same, so links and items already in a world keep working. Contacts already in a world keep the text they were seeded with.
+
 ## 1.7.0
 
 More of the Darkstar System Map (Astrogation 0.2.0) in the campaign tools. Without the map, everything works as before.
@@ -66,4 +71,4 @@ Revision of the four DSC archetypes, so none of their feats is a trap option.
 - Everyday life: scene gravity (standard, low, zero, high) with automatic effects and untethered handling, five space hazards at levels 8, 12 and 16, and daily gear.
 - Twelve backgrounds, three philosophies and 33 NPC stat blocks (levels 9–19).
 - Tools: world setup (languages, humans only), light-lag calculator, mission retrieval budget and checker (to level 20), ancestry migration.
-- Setting journals: the world of 2526, organizations, secret societies, people, places, timeline, curiosities, culture, classes, the DSC Field Agent Guide, mission retrieval, everyday life and the phrasebook.
+- Setting journals: the world of 2526, organisations, secret societies, people, places, timeline, curiosities, culture, classes, the DSC Field Agent Guide, mission retrieval, everyday life and the phrasebook.
