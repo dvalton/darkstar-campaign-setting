@@ -10,6 +10,7 @@ import {
   MOD, loadContacts, saveContacts, publishedIndex, publicJournal, myExtras, notesFor, saveNote, owners, partyPlace
 } from "./store.mjs";
 import { placePresets, presetIndex, placeLag, mapTarget, mapApi } from "../core/places.mjs";
+import { importPack } from "./pack.mjs";
 import { gameDate } from "../core/gamedate.mjs";
 
 const { ApplicationV2, DialogV2 } = foundry.applications.api;
@@ -188,6 +189,7 @@ export class ContactIndex extends ApplicationV2 {
       case "import-seed": return this.importSeed();
       case "export": return this.exportJSON();
       case "import": return this.importJSON();
+      case "open-actor": { const a = await fromUuid(cur()?.actor ?? ""); if (a) a.sheet.render(true); else ui.notifications.warn(t("Gm.noSheet")); return; }
       case "edit": this.state.editing = true; this.draft = null; return this.render();
       case "cancel-edit": this.state.editing = false; this.draft = null; return this.render();
       case "delete": return this.deleteContact();
@@ -403,12 +405,10 @@ export class ContactIndex extends ApplicationV2 {
       if (!file) return;
       try {
         const data = JSON.parse(await file.text());
-        const incoming = (data.contacts ?? []).map(normalize);
-        const byId = new Map(this.contacts.map((c) => [c.id, c]));
-        for (const c of incoming) byId.set(c.id, c);
-        this.contacts = [...byId.values()];
+        const { contacts, counts } = await importPack(data, this.contacts);
+        this.contacts = contacts;
         await saveContacts(this.contacts, { announce: false });
-        ui.notifications.info(t("Imported", { n: incoming.length }));
+        ui.notifications.info(t(counts.actors || counts.images ? "ImportedPack" : "Imported", { n: counts.contacts, a: counts.actors, i: counts.images }));
         this.render();
       } catch (err) { ui.notifications.error(String(err)); }
     });

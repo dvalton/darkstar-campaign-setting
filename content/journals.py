@@ -111,7 +111,12 @@ def using(fld):
             "blackout.</li>"
             "<li><strong>Party location</strong> (top right, GM view) drives the signal delay shown in every dossier.</li>"
             "<li>Reveals post a short message in chat (can be turned off in settings). Export and import a backup from "
-            "the toolbar.</li></ul>")),
+            "the toolbar.</li>"
+            "<li><strong>Private NPC packs.</strong> Import also accepts packs with stat blocks and portraits for "
+            "adventure NPCs. Their portraits are uploaded to the world folder, their actors go to the "
+            "<em>Darkstar: Private NPCs</em> folder (GM only), and the contacts arrive hidden until you reveal them. "
+            "Re-importing a pack replaces its actors and keeps the table's notes, knowledge and record. Use "
+            "<strong>Stat block</strong> in the dossier to open a contact's sheet.</li></ul>")),
         ("Tools", html(
             "<ul><li><strong>Light-Lag Calculator</strong> — signal delay and travel time between bodies of the Solar "
             "System for the current game date, using the calendar of the world.</li>"

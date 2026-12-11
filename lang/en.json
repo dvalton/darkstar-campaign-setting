@@ -138,5 +138,8 @@
  "DCS.CI.Lab.sts": "STS",
  "DCS.CI.AllStatuses": "Any status",
  "DCS.CI.Gm.status": "Status",
- "DCS.CI.Net.unavailable": "{name} can't join the net: {status}."
+ "DCS.CI.Net.unavailable": "{name} can't join the net: {status}.",
+ "DCS.CI.Gm.sheet": "Stat block",
+ "DCS.CI.Gm.noSheet": "This contact's actor was not found.",
+ "DCS.CI.ImportedPack": "{n} contacts, {a} stat blocks and {i} portraits imported."
 }

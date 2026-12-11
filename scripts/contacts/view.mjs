@@ -151,6 +151,7 @@ export function dossier(p, ctx) {
       <button type="button" data-action="toggle-hidden" class="dci-btn ${gm.hidden ? "is-warn" : ""}">${icon(gm.hidden ? "eyeoff" : "eye")}${esc(t(gm.hidden ? "Gm.hidden" : "Gm.visible"))}</button>
       <button type="button" data-action="toggle-net" class="dci-btn ${gm.onNet ? "is-on" : ""}">${icon("net")}${esc(t(gm.onNet ? "OnNet" : "OffNet"))}</button>
       <span class="dci-spacer"></span>
+      ${gm.actor ? `<button type="button" data-action="open-actor" class="dci-btn">${icon("edit")}${esc(t("Gm.sheet"))}</button>` : ""}
       <button type="button" data-action="edit" class="dci-btn">${icon("edit")}${esc(t("Gm.edit"))}</button></div>` : "";
 
   return `<article class="dci-dossier" data-att="${esc(att ?? "unknown")}" data-id="${esc(p.id)}">

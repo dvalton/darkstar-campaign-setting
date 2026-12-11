@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.10.0
+
+- Contact Index: **private NPC packs**. Import now also accepts a pack with stat blocks and portraits. Portraits are uploaded to the world folder, actors are created in a GM-only *Darkstar: Private NPCs* folder, and contacts arrive as the pack sets them (usually hidden). Importing again replaces the pack's actors and keeps notes, who-knows-whom and the record. Adventure NPCs and their secrets never ship in the public module.
+- The GM dossier has a **Stat block** button that opens the contact's actor.
+
 ## 1.9.0
 
 - **Contact cards for the other Darkstar windows.** New `api.contacts.cards()`: the Contact Index's own cards, exactly as each user sees them there (portrait and attitude ring, name, callsign, role, status, faction, tactical net, trust). The System Map 1.1 shows them in its site dossiers; a click opens the Contact Index on that contact. The card styles now work outside the Contact Index window.
