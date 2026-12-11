@@ -11,7 +11,7 @@ import { loadContacts, publishedIndex, myExtras } from "./store.mjs";
 const t = (k, d) => (d ? game.i18n.format(`DCS.CI.${k}`, d) : game.i18n.localize(`DCS.CI.${k}`));
 
 export async function viewerProjections() {
-  if (game.user.isGM) return (await loadContacts()).filter((c) => !c.hidden).map((c) => ({ ...project(c, 4), tier: c.tier }));
+  if (game.user.isGM) return (await loadContacts()).filter((c) => c.tier >= 1).map((c) => ({ ...project(c, 4), tier: c.tier }));
   const extras = myExtras();
   return publishedIndex().map((p) => extras[p.id] ?? p);
 }

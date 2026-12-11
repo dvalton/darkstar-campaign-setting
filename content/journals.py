@@ -91,12 +91,13 @@ def using(fld):
             "The <strong>Contact Index</strong> (address-book button in the token controls, the Journal sidebar, the "
             "<em>Contact Index</em> macro or <kbd>Shift</kbd>+<kbd>C</kbd>) lists the people the party knows. The 33 "
             "NPCs of the setting are loaded the first time a GM opens the world, all at <em>Heard of</em>.",
-            "<ul><li><strong>Clearance</strong>: Heard of (name, portrait, role, public profile), Known (affiliations, "
+            "<ul><li><strong>Clearance</strong>: Unknown (the party hasn't heard of them: not on the players' list "
+            "at all), Heard of (name, portrait, role, public profile), Known (affiliations, "
             "whereabouts and signal delay, attitude), Close (contact channel, what they can do for the party, Will and "
             "Perception DCs), Active (motives and secrets). Everything above the party's clearance is shown redacted; "
             "the text never reaches the players' computers.</li>"
-            "<li><strong>GM view</strong>: click the four segments to set clearance, pick the attitude, reveal a single "
-            "field or secret early (eye and switch icons), hide a contact, put it on the tactical net, or <em>Edit</em> "
+            "<li><strong>GM view</strong>: click the four segments to set clearance (the crossed eye before them "
+            "is Unknown), pick the attitude, reveal a single field or secret early (eye and switch icons), put it on the tactical net, or <em>Edit</em> "
             "everything. <em>Player view</em> shows exactly what the players see.</li>"
             "<li><strong>New contacts</strong>: drag an actor into the window, use <em>Add to Contact Index</em> on an "
             "actor sheet or in the Actors sidebar, or click <em>New contact</em>.</li>"
@@ -114,7 +115,7 @@ def using(fld):
             "the toolbar.</li>"
             "<li><strong>Private NPC packs.</strong> Import also accepts packs with stat blocks and portraits for "
             "adventure NPCs. Their portraits are uploaded to the world folder, their actors go to the "
-            "<em>Darkstar: Private NPCs</em> folder (GM only), and the contacts arrive hidden until you reveal them. "
+            "<em>Darkstar: Private NPCs</em> folder (GM only), and the contacts arrive as Unknown until you raise them to Heard of. "
             "Re-importing a pack replaces its actors and keeps the table's notes, knowledge and record. Use "
             "<strong>Stat block</strong> in the dossier to open a contact's sheet.</li></ul>")),
         ("Tools", html(

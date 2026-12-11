@@ -26,7 +26,8 @@ export const FIELD_TIER = {
 export const SECRET_TIER = 4;
 export const SECTIONS = ["profile", "affiliations", "channel", "services", "motives"];
 
-const clampTier = (t) => Math.min(4, Math.max(1, Math.round(Number(t) || 1)));
+/* Tier 0 is Unknown: the party hasn't even heard of them, so players never see the contact. */
+const clampTier = (t, min = 0) => Math.min(4, Math.max(min, Math.round(Number.isFinite(Number(t)) ? Number(t) : 1)));
 const str = (v) => (v == null ? "" : String(v));
 const idOf = (s) => str(s).toLowerCase().replace(/['"]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "contact";
 
@@ -45,10 +46,10 @@ export function normalize(raw = {}) {
     role: str(c.role),
     faction: FACTIONS.includes(c.faction) ? c.faction : "other",
     place: { label: c.place?.label ? str(c.place.label) : null, body: c.place?.body ? str(c.place.body) : null, site: c.place?.site ? str(c.place.site) : null },
-    tier: clampTier(c.tier ?? 1),
+    tier: c.hidden ? 0 : clampTier(c.tier ?? 1),
     attitude: ATTITUDES.includes(c.attitude) ? c.attitude : "indifferent",
     status: STATUSES.includes(c.status) ? c.status : "active",
-    hidden: !!c.hidden,
+    hidden: !!c.hidden || clampTier(c.tier ?? 1) === 0,
     onNet: !!c.onNet && !OFF_NET.has(c.status),
     sections,
     uses: {
@@ -60,8 +61,8 @@ export function normalize(raw = {}) {
       id: str(s.id) || `s${i + 1}`, text: str(s.text), reveal: !!s.reveal
     })).filter((s) => s.text),
     reveal: Object.fromEntries(Object.entries(c.reveal ?? {}).filter(([k, v]) => k in FIELD_TIER && v)),
-    knownBy: Object.fromEntries(Object.entries(c.knownBy ?? {}).map(([k, v]) => [k, clampTier(v)])),
-    log: (Array.isArray(c.log) ? c.log : []).map((e) => ({ t: str(e.t), text: str(e.text), tier: clampTier(e.tier ?? 1) }))
+    knownBy: Object.fromEntries(Object.entries(c.knownBy ?? {}).map(([k, v]) => [k, clampTier(v, 1)])),
+    log: (Array.isArray(c.log) ? c.log : []).map((e) => ({ t: str(e.t), text: str(e.text), tier: clampTier(e.tier ?? 1, 1) }))
       .filter((e) => e.text),
     gmNotes: str(c.gmNotes),
     updated: Number.isFinite(c.updated) ? c.updated : 0
@@ -103,7 +104,7 @@ export function project(raw, tier = raw?.tier) {
 
 /** Projections for every visible contact at the party's tier. */
 export function projectAll(contacts) {
-  return contacts.map(normalize).filter((c) => !c.hidden).map((c) => project(c, c.tier));
+  return contacts.map(normalize).filter((c) => c.tier >= 1).map((c) => project(c, c.tier));
 }
 
 /**
@@ -113,7 +114,6 @@ export function projectAll(contacts) {
 export function projectExtras(contacts, owners) {
   const out = {};
   for (const c of contacts.map(normalize)) {
-    if (c.hidden) continue;
     for (const [actorId, t] of Object.entries(c.knownBy)) {
       if (t <= c.tier) continue;
       const who = owners[actorId];
@@ -156,10 +156,13 @@ export function canJoinNet(contacts, id, limit) {
   return list.filter((x) => x.onNet).length < Math.max(0, Number(limit) || 0);
 }
 
+/** The newest batch in data/contacts-seed.json (1: setting NPCs; 2: Act III, Adventure 1). */
+export const SEED_BATCH = 2;
+
 /** Add seed contacts that aren't there yet; existing contacts are never overwritten. */
-export function mergeSeed(contacts, seed, { tier = 1, hidden = false } = {}) {
+export function mergeSeed(contacts, seed, { tier = 1, after = 0 } = {}) {
   const have = new Set(contacts.map((c) => c.id));
-  const added = seed.filter((s) => !have.has(s.id)).map((s) => normalize({ ...s, tier, hidden }));
+  const added = seed.filter((s) => !have.has(s.id) && (s.batch ?? 1) > after).map((s) => normalize({ ...s, tier: s.tier ?? tier }));
   return { contacts: [...contacts.map(normalize), ...added], added: added.length };
 }
 

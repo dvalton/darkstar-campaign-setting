@@ -327,6 +327,8 @@ def build():
                      "will": 10 + st["saves"]["will"]["value"], "perception": 10 + st["perception"]["mod"]},
             "secrets": [{"id": f"s{i + 1}", "text": t} for i, t in enumerate(d["secrets"])],
         })
+    import adventures
+    out += adventures.CONTACTS
     path = os.path.join(ROOT, "data", "contacts-seed.json")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump({"version": 1, "source": "Player's Guide; DSC Field Agent Guide", "contacts": out}, open(path, "w"),

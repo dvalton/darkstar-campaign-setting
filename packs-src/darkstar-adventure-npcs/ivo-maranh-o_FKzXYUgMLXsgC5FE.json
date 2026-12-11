@@ -1,0 +1,332 @@
+{
+  "_id": "FKzXYUgMLXsgC5FE",
+  "_key": "!actors!FKzXYUgMLXsgC5FE",
+  "name": "Ivo Maranhão",
+  "type": "npc",
+  "folder": "BLtqeScUNEs20rdc",
+  "flags": {},
+  "img": "modules/darkstar-campaign-setting/assets/portraits/ivo-maranhao.webp",
+  "effects": [],
+  "items": [
+    {
+      "name": "Utility Knife",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 14
+        },
+        "damageRolls": {
+          "IiNMqEES4r9uSaMa": {
+            "damage": "2d10+2",
+            "damageType": "slashing"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": null,
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "agile",
+            "finesse"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "utility-knife",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "Scnbh5BtW8LSqbJV",
+      "_key": "!actors.items!FKzXYUgMLXsgC5FE.Scnbh5BtW8LSqbJV",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Speak Plainly",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Ivo addresses one creature within 30 feet that understands him. It attempts a @Check[will|dc:28] save. On a failure, it can't use hostile actions against Ivo until the end of its next turn unless Ivo or his allies attack first. Once per creature per day.</p>"
+        },
+        "traits": {
+          "value": [
+            "auditory",
+            "linguistic",
+            "mental"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "speak-plainly",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "1dV6OYmh7Y32F5rR",
+      "_key": "!actors.items!FKzXYUgMLXsgC5FE.1dV6OYmh7Y32F5rR",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Market Ghost",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>In the Meridiane underground market Ivo can Hide and Sneak without cover or concealment, and allies of the League warn him of anyone searching for him.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "market-ghost",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "aYedcLehLeBEFEuF",
+      "_key": "!actors.items!FKzXYUgMLXsgC5FE.aYedcLehLeBEFEuF",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Mars Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 22
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "mars-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "SrZQOYPMeswhwAR1",
+      "_key": "!actors.items!FKzXYUgMLXsgC5FE.SrZQOYPMeswhwAR1",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Water Engineering Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 18
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "water-engineering-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "oTgWYqv1OI75bKKH",
+      "_key": "!actors.items!FKzXYUgMLXsgC5FE.oTgWYqv1OI75bKKH",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Ivo Maranhão",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/ivo-maranhao.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 1
+      },
+      "dex": {
+        "mod": 2
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 4
+      },
+      "wis": {
+        "mod": 4
+      },
+      "cha": {
+        "mod": 5
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 24
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 105,
+        "temp": 0,
+        "value": 105
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Negotiator, Valles Water League",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun"
+        ]
+      },
+      "level": {
+        "value": 9
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Negotiator for the Valles Water League, which claims control of the Martian aquifers. Hiding in Meridiane while two DSC teams look for him.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 19,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 12
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 15
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 21
+      }
+    },
+    "skills": {
+      "diplomacy": {
+        "base": 22,
+        "special": []
+      },
+      "deception": {
+        "base": 15,
+        "special": []
+      },
+      "society": {
+        "base": 18,
+        "special": []
+      },
+      "stealth": {
+        "base": 15,
+        "special": []
+      },
+      "survival": {
+        "base": 15,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

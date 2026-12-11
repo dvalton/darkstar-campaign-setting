@@ -1,0 +1,372 @@
+{
+  "_id": "KSx6fTj4k9GeggRk",
+  "_key": "!actors!KSx6fTj4k9GeggRk",
+  "name": "Renata Quaresma",
+  "type": "npc",
+  "folder": "BLtqeScUNEs20rdc",
+  "flags": {},
+  "img": "modules/darkstar-campaign-setting/assets/portraits/renata-quaresma.webp",
+  "effects": [],
+  "items": [
+    {
+      "name": "Service Pistol",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 25
+        },
+        "damageRolls": {
+          "kd0HMu3AlsFjuI5a": {
+            "damage": "3d8+12",
+            "damageType": "piercing"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": {
+          "increment": 60,
+          "max": 600
+        },
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "tech",
+            "agile",
+            "range-increment-60"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "service-pistol",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "9mtDrD4oPizLqJkC",
+      "_key": "!actors.items!KSx6fTj4k9GeggRk.9mtDrD4oPizLqJkC",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Deniable Orders",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Quaresma gains a +2 circumstance bonus to her Will DC against attempts to make her reveal DSC operations. Records of her orders show only the official version unless a creature succeeds at a DC 34 Computers or Society check.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "deniable-orders",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "ZdpOd6hvoKu1dx7u",
+      "_key": "!actors.items!KSx6fTj4k9GeggRk.ZdpOd6hvoKu1dx7u",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Clipped Command",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>One ally within 30 feet who can hear Quaresma gains a +1 status bonus to its next attack roll or skill check before the end of its next turn.</p>"
+        },
+        "traits": {
+          "value": [
+            "auditory"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "clipped-command",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "XnX7T53azRzGuBFY",
+      "_key": "!actors.items!KSx6fTj4k9GeggRk.XnX7T53azRzGuBFY",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Hard Call",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<strong>Trigger</strong> An ally within 60 feet fails a saving throw.<hr />Quaresma shouts a correction: the ally gains a +2 circumstance bonus to that save, possibly changing the result. Once per hour."
+        },
+        "traits": {
+          "value": [
+            "auditory"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "hard-call",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "prYi7wioaERgHrup",
+      "_key": "!actors.items!KSx6fTj4k9GeggRk.prYi7wioaERgHrup",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Dsc Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 28
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "dsc-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "Kfza6tGDIZ7fax4L",
+      "_key": "!actors.items!KSx6fTj4k9GeggRk.Kfza6tGDIZ7fax4L",
+      "sort": 400000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Mars Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 24
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "mars-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "FBOWfqIzsNlrLaJv",
+      "_key": "!actors.items!KSx6fTj4k9GeggRk.FBOWfqIzsNlrLaJv",
+      "sort": 500000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Renata Quaresma",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/renata-quaresma.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 2
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 5
+      },
+      "wis": {
+        "mod": 5
+      },
+      "cha": {
+        "mod": 5
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 34
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 215,
+        "temp": 0,
+        "value": 215
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Commander, DSC Orbital Detachment Kestrel-9",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun"
+        ]
+      },
+      "level": {
+        "value": 13
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Commands the DSC base in low Mars orbit, a post central command treats as the periphery. Hands out deniable operations with no backup and acts on her own judgement, because nobody else gives her orders.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 25,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 24
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 21
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 27
+      }
+    },
+    "skills": {
+      "diplomacy": {
+        "base": 24,
+        "special": []
+      },
+      "intimidation": {
+        "base": 24,
+        "special": []
+      },
+      "society": {
+        "base": 24,
+        "special": []
+      },
+      "deception": {
+        "base": 21,
+        "special": []
+      },
+      "piloting": {
+        "base": 21,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

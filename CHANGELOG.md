@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11.0
+
+- **Act III, Adventure 1 NPCs** in the module: Renata Quaresma, Ivo Maranhão, Teo Alvarenga, Adaeze Brandt, Jennifer (and James, as a contact only), with portraits, plus the Corvo Team Operative for Brandt's encounter. Stat blocks are in the new **Darkstar Adventure NPCs (GM)** compendium, which players can't open.
+- **Unknown clearance.** Below *Heard of* there is now *Unknown* (the crossed eye before the clearance segments): the contact isn't on the players' list at all. Raising it to *Heard of* shows it. This replaces the separate hide button; contacts that were hidden become Unknown.
+- The adventure contacts arrive as Unknown in existing worlds when the module updates, without touching the contacts already there (a contact you deleted doesn't come back).
+
 ## 1.10.0
 
 - Contact Index: **private NPC packs**. Import now also accepts a pack with stat blocks and portraits. Portraits are uploaded to the world folder, actors are created in a GM-only *Darkstar: Private NPCs* folder, and contacts arrive as the pack sets them (usually hidden). Importing again replaces the pack's actors and keeps notes, who-knows-whom and the record. Adventure NPCs and their secrets never ship in the public module.

@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   normalize, project, projectAll, projectExtras, mergeSeed, fromActor, canJoinNet, netStatus, lag, revealed, fmtLag,
-  search, FIELD_TIER, SECTIONS
+  search, FIELD_TIER, SECTIONS, SEED_BATCH
 } from "../scripts/contacts/model.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -94,7 +94,34 @@ test("seed merge adds missing contacts at Heard of and never overwrites", () => 
   const { contacts, added } = mergeSeed([mine], seed);
   assert.equal(added, seed.length - 1);
   assert.equal(contacts.find((c) => c.id === seed[0].id).name, "Edited");
-  assert.ok(contacts.filter((c) => c.id !== seed[0].id).every((c) => c.tier === 1 && !c.hidden));
+  const setting = contacts.filter((c) => c.id !== seed[0].id && (seed.find((s) => s.id === c.id).batch ?? 1) === 1);
+  assert.equal(setting.length, 32);
+  assert.ok(setting.every((c) => c.tier === 1 && !c.hidden));
+});
+
+test("seed batches: an update adds only the new batch, and adventure NPCs start Unknown", () => {
+  assert.equal(Math.max(...seed.map((s) => s.batch ?? 1)), SEED_BATCH);
+  const first = mergeSeed([], seed.filter((s) => (s.batch ?? 1) === 1)).contacts;
+  first.find((c) => c.id === "rook").tier = 3;
+  const { contacts, added } = mergeSeed(first.filter((c) => c.id !== "vale"), seed, { after: 1 });
+  assert.equal(added, seed.filter((s) => s.batch === 2).length, "deleted setting contacts don't come back");
+  assert.ok(!contacts.some((c) => c.id === "vale"));
+  assert.equal(contacts.find((c) => c.id === "rook").tier, 3);
+  const adv = contacts.filter((c) => seed.find((s) => s.id === c.id)?.batch === 2);
+  assert.ok(adv.length >= 5 && adv.every((c) => c.tier === 0));
+  assert.equal(projectAll(contacts).filter((p) => adv.some((c) => c.id === p.id)).length, 0, "players never see Unknown contacts");
+  assert.ok(contacts.find((c) => c.id === "james").status === "deceased");
+});
+
+test("tier 0 Unknown: hidden from the players' list, shown once raised to Heard of; old hidden flag maps to 0", () => {
+  const c = normalize({ id: "x", name: "X", tier: 0, sections: { profile: "p" } });
+  assert.equal(c.tier, 0);
+  assert.equal(c.hidden, true);
+  assert.equal(projectAll([c]).length, 0);
+  assert.equal(projectAll([{ ...c, tier: 1, hidden: false }]).length, 1);
+  assert.equal(normalize({ id: "y", name: "Y", tier: 3, hidden: true }).tier, 0);
+  assert.equal(normalize({ id: "z", name: "Z" }).tier, 1, "missing tier defaults to Heard of");
+  assert.equal(normalize({ id: "k", name: "K", knownBy: { a1: 0 } }).knownBy.a1, 1);
 });
 
 test("contacts made from actors get unique ids", () => {
@@ -104,18 +131,19 @@ test("contacts made from actors get unique ids", () => {
 });
 
 test("search filters by text, faction, tier and net", () => {
-  const p = projectAll(seed.map((s) => ({ ...s, tier: 1 })));
+  const p = projectAll(seed.filter((s) => (s.batch ?? 1) === 1).map((s) => ({ ...s, tier: 1 })));
   assert.equal(search(p, { q: "okoye" }).length, 1);
   assert.ok(search(p, { faction: "dsc" }).length === 5);
 });
 
-test("seed: all 33 setting NPCs, fully filled, linked to their actors and portraits", () => {
-  assert.equal(seed.length, 33);
-  const npcDir = path.join(ROOT, "packs-src/darkstar-npcs");
-  const actorIds = new Set(fs.readdirSync(npcDir).filter((f) => !f.startsWith("folder-"))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(npcDir, f), "utf8"))._id));
+test("seed: all 33 setting NPCs and the adventure NPCs, fully filled, linked to their actors and portraits", () => {
+  assert.equal(seed.filter((s) => (s.batch ?? 1) === 1).length, 33);
+  const actorIds = new Set(["darkstar-npcs", "darkstar-adventure-npcs"].flatMap((p) => {
+    const dir = path.join(ROOT, "packs-src", p);
+    return fs.readdirSync(dir).filter((f) => !f.startsWith("folder-")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))._id);
+  }));
   const ids = new Set();
-  for (const s of seed) {
+  for (const s of seed.filter((x) => x.actor)) {
     const c = normalize(s);
     assert.ok(!ids.has(c.id), `unique id ${c.id}`); ids.add(c.id);
     for (const k of SECTIONS) assert.ok(c.sections[k].length > 10, `${c.name}: ${k}`);

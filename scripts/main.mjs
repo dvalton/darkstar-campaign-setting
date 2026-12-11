@@ -6,6 +6,7 @@ import { budget, eligibility, credits } from "./core/retrieval.mjs";
 import { gameDate } from "./core/gamedate.mjs";
 import { placePresets, presetIndex, mapApi, mapTarget } from "./core/places.mjs";
 import { ContactIndex } from "./contacts/app.mjs";
+import { SEED_BATCH } from "./contacts/model.mjs";
 import { sharedCards } from "./contacts/share.mjs";
 import { registerSettings as registerContactSettings, ensurePublic, loadContacts, publishedIndex, myExtras, partyPlace, setPartyPlace } from "./contacts/store.mjs";
 
@@ -495,10 +496,14 @@ function contactsAPI() {
 async function initContacts() {
   try {
     await ensurePublic();
-    if (!game.settings.get(MOD, "contactsSeeded")) {
+    // Seed contacts come in batches; a module update adds the new batches without touching existing contacts.
+    const seeded = game.settings.get(MOD, "contactsSeeded");
+    const done = seeded ? Math.max(1, game.settings.get(MOD, "contactsSeedBatch")) : 0;
+    if (done < SEED_BATCH) {
       const app = new ContactIndex();
-      await app.importSeed({ quiet: true });
+      await app.importSeed({ quiet: true, after: done });
       await game.settings.set(MOD, "contactsSeeded", true);
+      await game.settings.set(MOD, "contactsSeedBatch", SEED_BATCH);
     }
   } catch (err) {
     console.error(`${MOD} | Contact Index setup failed`, err);

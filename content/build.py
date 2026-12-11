@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import ROOT, write_packs  # noqa: E402
 
 MODULES = ["ancestries"]
-for extra in ["dsc", "everyday", "backgrounds", "philosophies", "npcs", "journals", "macros"]:
+for extra in ["dsc", "everyday", "backgrounds", "philosophies", "npcs", "adventures", "journals", "macros"]:
     if os.path.exists(os.path.join(ROOT, "content", f"{extra}.py")):
         MODULES.append(extra)
 

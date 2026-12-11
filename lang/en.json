@@ -87,7 +87,7 @@
  "DCS.CI.Gm.import": "Import",
  "DCS.CI.Gm.delete": "Delete contact",
  "DCS.CI.Gm.deleteConfirm": "Delete {name} from the Contact Index? This can't be undone.",
- "DCS.CI.Gm.hidden": "Hidden from players",
+ "DCS.CI.Gm.hidden": "Unknown to the party",
  "DCS.CI.Gm.visible": "Visible to players",
  "DCS.CI.Gm.revealEarly": "Reveal before the tier",
  "DCS.CI.Gm.seenFrom": "Players see this from {tier}",
@@ -141,5 +141,7 @@
  "DCS.CI.Net.unavailable": "{name} can't join the net: {status}.",
  "DCS.CI.Gm.sheet": "Stat block",
  "DCS.CI.Gm.noSheet": "This contact's actor was not found.",
- "DCS.CI.ImportedPack": "{n} contacts, {a} stat blocks and {i} portraits imported."
+ "DCS.CI.ImportedPack": "{n} contacts, {a} stat blocks and {i} portraits imported.",
+ "DCS.CI.Tier.unknown": "Unknown",
+ "DCS.CI.Tier.unknownHint": "Unknown: not on the players' list"
 }

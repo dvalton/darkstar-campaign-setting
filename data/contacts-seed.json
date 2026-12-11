@@ -1192,6 +1192,236 @@
      "text": "Rumour: connected to the Digital Underground, providing cover for digital beings."
     }
    ]
+  },
+  {
+   "id": "renata-quaresma",
+   "batch": 2,
+   "name": "Renata Quaresma",
+   "role": "Commander, DSC Orbital Detachment Kestrel-9",
+   "faction": "dsc",
+   "place": {
+    "label": "Kestrel-9, low Mars orbit",
+    "body": "mars"
+   },
+   "attitude": "friendly",
+   "sections": {
+    "profile": "Commands the DSC base in low Mars orbit, which central command treats as the periphery. Gives deniable briefings with no backup, and acts on her own judgement because nobody else gives her orders.",
+    "affiliations": "DSC Mars Detachment; answers, on paper, to Arecibo. Works with Ethan. In practice opposed to Arecibo's Corvo Team.",
+    "channel": "Briefings and direct orders at Kestrel-9; Ethan relays her orders in the field.",
+    "services": "Missions, authorisations and institutional cover. The one to hand proof of the pipeline or of the ships' manifest to.",
+    "motives": "Keep the generation-ship yard alive and spare her people. Believes in the ships and hates what she does for them. Wants Maranhão before Brandt gets him."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 37,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "She knows about Project Continuity and signed off its water allocation."
+    },
+    {
+     "id": "s2",
+     "text": "The water is logged as reactor coolant stock for Kestrel-9."
+    }
+   ],
+   "gmNotes": "Level 13. Episode 1 briefing; the summons and the final conversation of Episode 2; the authorisation in Episode 3. The players must not learn about Continuity from her before they find it themselves.",
+   "tier": 0,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-adventure-npcs.Actor.KSx6fTj4k9GeggRk",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/renata-quaresma.webp"
+  },
+  {
+   "id": "ivo-maranhao",
+   "batch": 2,
+   "name": "Ivo Maranhão",
+   "role": "Negotiator, Valles Water League",
+   "faction": "mars",
+   "place": {
+    "label": "Meridiane (hiding in the underground market)",
+    "body": "mars"
+   },
+   "sections": {
+    "profile": "Negotiator for the Valles Water League, which claims control of the Martian aquifers. Hiding in Meridiane while Quaresma and the Corvo Team look for him.",
+    "affiliations": "Valles Water League, including its militant wing. Wanted by Quaresma and by Brandt.",
+    "channel": "Through the Meridiane underground market: the water-ration clinic, the League's print shop, a singer's stall.",
+    "services": "Can confirm the aquifer depletion, give access to the deep aquifer and lead the party to the song.",
+    "motives": "Stop the depletion without a war."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network",
+     "Narrative Collapse"
+    ],
+    "will": 31,
+    "perception": 29
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "The League's militant wing stole the aquifer maps."
+    },
+    {
+     "id": "s2",
+     "text": "He knows a folk song that describes an aquifer no survey has found."
+    }
+   ],
+   "gmNotes": "Level 9. Target of Episode 2. Outcomes: Quaresma's extraction, freedom, or Corvo Team custody. The choice sets the League's tone in Episode 3.",
+   "tier": 0,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-adventure-npcs.Actor.FKzXYUgMLXsgC5FE",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/ivo-maranhao.webp"
+  },
+  {
+   "id": "teo-alvarenga",
+   "batch": 2,
+   "name": "Teo Alvarenga",
+   "role": "Night-shift supervisor, Pump 7",
+   "faction": "mars",
+   "place": {
+    "label": "Pump 7, Meridiane",
+    "body": "mars"
+   },
+   "sections": {
+    "profile": "Young supervisor of the night shift at Pump 7 in Meridiane. The civilian face of the pipeline operation.",
+    "affiliations": "Pump 7. No known link to the League or the DSC.",
+    "channel": "At Pump 7, on the night shift.",
+    "services": "Can confirm the pipeline and Lift schedule if he is treated as a person.",
+    "motives": "Keep his shift safe."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Narrative Collapse"
+    ],
+    "will": 22,
+    "perception": 20
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "He saw the Lift schedule and lied about it."
+    }
+   ],
+   "gmNotes": "Level 3. Episode 1. At the end he asks the party not to tell what they saw while the pump keeps running: he makes the cost of sealing the pipeline concrete.",
+   "tier": 0,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-adventure-npcs.Actor.xBvn4PCFbxTKzJdM",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/teo-alvarenga.webp"
+  },
+  {
+   "id": "adaeze-brandt",
+   "batch": 2,
+   "name": "Adaeze Brandt",
+   "role": "Captain, Corvo Team (Arecibo security)",
+   "faction": "dsc",
+   "place": {
+    "label": "Meridiane (from Arecibo)",
+    "body": "mars"
+   },
+   "attitude": "unfriendly",
+   "sections": {
+    "profile": "Leads the Corvo Team, sent by Arecibo to Mars on a warrant nobody on Mars signed. Arrives in Meridiane the night before the festival.",
+    "affiliations": "Arecibo security, but not loyal to its chief. Quaresma's rival in the hunt for Maranhão.",
+    "channel": "Through the market and the operations in Meridiane.",
+    "services": "Can be fought, avoided, or turned into an ally who wants an honest Detachment.",
+    "motives": "Find the DSC's weak joint. She doesn't know about the ships and won't say why Arecibo sent her."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression"
+    ],
+    "will": 28,
+    "perception": 35
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "She is not loyal to the security chief who sent her."
+    },
+    {
+     "id": "s2",
+     "text": "She knows nothing about Project Continuity."
+    }
+   ],
+   "gmNotes": "Level 11. Returns in Flash Burn as ally or enemy. Her team is the Episode 2 100 XP encounter: Brandt (11) and two Corvo Team Operatives (10). Fighting her costs on the dashboard.",
+   "tier": 0,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-adventure-npcs.Actor.32RaAPmmZ5yLhlLh",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/adaeze-brandt.webp"
+  },
+  {
+   "id": "jennifer",
+   "batch": 2,
+   "name": "Jennifer",
+   "callsign": "Marisol Vega",
+   "role": "Engineer recruited in Act I; arrives as Marisol Vega",
+   "faction": "dsc",
+   "place": {
+    "label": "Kestrel-9, cargo bay",
+    "body": "mars"
+   },
+   "attitude": "friendly",
+   "sections": {
+    "profile": "The engineer who diverted medicine in Act I and was recruited. She has been trying to reach the party for months while DSC logistics reassigned her on thin excuses.",
+    "affiliations": "DSC (recruited). A friend who lent her an identity. The party.",
+    "channel": "Arrives at the Kestrel-9 cargo bay at the end of Episode 3, as Marisol Vega.",
+    "services": "Engineer. What she needs from the party is for Adventure 2.",
+    "motives": "Reach the party and ask for their help."
+   },
+   "uses": {
+    "abilities": [
+     "Request",
+     "Make an Impression",
+     "Cutout Network",
+     "Narrative Collapse"
+    ],
+    "will": 26,
+    "perception": 27
+   },
+   "secrets": [
+    {
+     "id": "s1",
+     "text": "She is travelling as Marisol Vega, an identity swapped with a friend."
+    },
+    {
+     "id": "s2",
+     "text": "The DSC kept her away from the party with successive reassignments."
+    }
+   ],
+   "gmNotes": "Level 8. Only appears in the final scene of Episode 3. What she knows and asks is still open; her full name is not defined.",
+   "tier": 0,
+   "actor": "Compendium.darkstar-campaign-setting.darkstar-adventure-npcs.Actor.OhaskXuVe4xRjfSd",
+   "img": "modules/darkstar-campaign-setting/assets/portraits/jennifer.webp"
+  },
+  {
+   "id": "james",
+   "batch": 2,
+   "name": "James",
+   "role": "Man whose revelation about a threat to the Sun the party stopped",
+   "faction": "media",
+   "place": {
+    "label": null,
+    "body": null
+   },
+   "status": "deceased",
+   "sections": {
+    "profile": "His actions and his death weigh on the party and the witnesses. What he knew is tier 5, out of context, and the party was asked to forget it.",
+    "affiliations": "",
+    "channel": "",
+    "services": "",
+    "motives": ""
+   },
+   "uses": {
+    "abilities": []
+   },
+   "gmNotes": "Mentioned in passing; consequences unfold across the act. Not the same person as James Okoye unless you decide so.",
+   "tier": 0
   }
  ]
 }

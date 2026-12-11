@@ -39,7 +39,7 @@ test("GM sees every contact with full detail and edit controls", async () => {
   assert.ok(html.includes("Maya Torres"));
   assert.ok(html.includes("Secretly funds both"), "GM reads secrets");
   assert.ok(html.includes('data-action="edit"'));
-  assert.equal((html.match(/class="dci-card /g) ?? []).length, 33);
+  assert.equal((html.match(/class="dci-card /g) ?? []).length, seed.length);
 });
 
 test("GM editor round-trips through the form", async () => {

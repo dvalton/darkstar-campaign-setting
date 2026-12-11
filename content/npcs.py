@@ -70,13 +70,13 @@ def item_key(actor_id, item_id):
 
 
 def npc(name, level, role, *, title, bio, attrs, skills, abilities=(), strikes=None, langs=("kesuun",),
-        speed=25, traits=("human", "humanoid"), extra_notes="", senses=(), fld=None, resist=None, immun=None):
+        speed=25, traits=("human", "humanoid"), extra_notes="", senses=(), fld=None, resist=None, immun=None, pack=P):
     t = ROLES[role]
-    _id = make_id(P, name)
+    _id = make_id(pack, name)
     items = []
 
     def add(item):
-        iid = make_id(P, name, item["name"])
+        iid = make_id(pack, name, item["name"])
         item.update({"_id": iid, "_key": item_key(_id, iid), "img": item.get("img") or "systems/sf2e/icons/default-icons/action.svg",
                      "sort": len(items) * 100000, "effects": [], "flags": {}})
         item["system"].setdefault("publication", dict(PUB))
@@ -147,7 +147,7 @@ def npc(name, level, role, *, title, bio, attrs, skills, abilities=(), strikes=N
             "_migration": dict(MIGRATION),
         },
     }
-    REG.docs.setdefault(P, {})[name] = doc
+    REG.docs.setdefault(pack, {})[name] = doc
     return doc
 
 

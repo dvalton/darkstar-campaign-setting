@@ -1,0 +1,286 @@
+{
+  "_id": "xBvn4PCFbxTKzJdM",
+  "_key": "!actors!xBvn4PCFbxTKzJdM",
+  "name": "Teo Alvarenga",
+  "type": "npc",
+  "folder": "BLtqeScUNEs20rdc",
+  "flags": {},
+  "img": "modules/darkstar-campaign-setting/assets/portraits/teo-alvarenga.webp",
+  "effects": [],
+  "items": [
+    {
+      "name": "Pipe Wrench",
+      "type": "melee",
+      "img": "systems/sf2e/icons/default-icons/melee.svg",
+      "system": {
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 4
+        },
+        "damageRolls": {
+          "iXK7zXcNdJ6XQWEf": {
+            "damage": "1d10+0",
+            "damageType": "bludgeoning"
+          }
+        },
+        "description": {
+          "value": ""
+        },
+        "range": null,
+        "subjectToMAP": true,
+        "traits": {
+          "config": {},
+          "value": [
+            "shove"
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "pipe-wrench",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "ZByCcUUQVssgWcdq",
+      "_key": "!actors.items!xBvn4PCFbxTKzJdM.ZByCcUUQVssgWcdq",
+      "sort": 0,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Knows the Plant",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Teo gains a +2 circumstance bonus to checks to operate, shut down or find his way through Pump 7, and to Recall Knowledge about its schedule.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "knows-the-plant",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "TTX0u7WMSMybpiEj",
+      "_key": "!actors.items!xBvn4PCFbxTKzJdM.TTX0u7WMSMybpiEj",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Station Alarm",
+      "type": "action",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Teo triggers the plant alarm. Station security arrives in 1d4 rounds and the pumps go to safe mode. Once per day.</p>"
+        },
+        "traits": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "station-alarm",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "9TyWlRvKwdOcUsSq",
+      "_key": "!actors.items!xBvn4PCFbxTKzJdM.9TyWlRvKwdOcUsSq",
+      "img": "systems/sf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "effects": [],
+      "flags": {}
+    },
+    {
+      "name": "Pump 7 Lore",
+      "type": "lore",
+      "img": "systems/sf2e/icons/default-icons/lore.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "mod": {
+          "value": 14
+        },
+        "proficient": {
+          "value": 0
+        },
+        "variants": {},
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Darkstar Campaign Setting"
+        },
+        "rules": [],
+        "slug": "pump-7-lore",
+        "_migration": {
+          "version": 0.961,
+          "previous": null
+        }
+      },
+      "_id": "WwESqo1qEMhaFgiN",
+      "_key": "!actors.items!xBvn4PCFbxTKzJdM.WwESqo1qEMhaFgiN",
+      "sort": 300000,
+      "effects": [],
+      "flags": {}
+    }
+  ],
+  "prototypeToken": {
+    "name": "Teo Alvarenga",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "modules/darkstar-campaign-setting/assets/portraits/teo-alvarenga.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "mod": 1
+      },
+      "dex": {
+        "mod": 1
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 3
+      },
+      "wis": {
+        "mod": 2
+      },
+      "cha": {
+        "mod": 1
+      }
+    },
+    "attributes": {
+      "ac": {
+        "details": "",
+        "value": 16
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "hp": {
+        "details": "",
+        "max": 38,
+        "temp": 0,
+        "value": 38
+      },
+      "speed": {
+        "otherSpeeds": [],
+        "value": 25
+      },
+      "immunities": [],
+      "resistances": []
+    },
+    "details": {
+      "blurb": "Night-shift supervisor, Pump 7, Meridiane",
+      "languages": {
+        "details": "",
+        "value": [
+          "kesuun"
+        ]
+      },
+      "level": {
+        "value": 3
+      },
+      "privateNotes": "",
+      "publicNotes": "<p>Young supervisor of the night shift at Pump 7 in Meridiane. The civilian face of the pipeline operation.</p>",
+      "publication": {
+        "license": "ORC",
+        "remaster": true,
+        "title": "Darkstar Campaign Setting"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "perception": {
+      "details": "",
+      "mod": 10,
+      "senses": []
+    },
+    "resources": {},
+    "saves": {
+      "fortitude": {
+        "saveDetail": "",
+        "value": 3
+      },
+      "reflex": {
+        "saveDetail": "",
+        "value": 6
+      },
+      "will": {
+        "saveDetail": "",
+        "value": 12
+      }
+    },
+    "skills": {
+      "crafting": {
+        "base": 10,
+        "special": []
+      },
+      "computers": {
+        "base": 7,
+        "special": []
+      },
+      "athletics": {
+        "base": 4,
+        "special": []
+      }
+    },
+    "traits": {
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      },
+      "value": [
+        "human",
+        "humanoid"
+      ]
+    },
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    }
+  }
+}

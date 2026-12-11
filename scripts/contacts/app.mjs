@@ -58,7 +58,7 @@ export class ContactIndex extends ApplicationV2 {
   /** What the current viewer sees: GM (everything), GM preview or a player (published copy + own extras). */
   projections() {
     if (this.gmMode) {
-      return this.contacts.map((c) => ({ ...project(c, 4), tier: c.tier, gmHidden: c.hidden }));
+      return this.contacts.map((c) => ({ ...project(c, 4), tier: c.tier, gmHidden: c.tier === 0 }));
     }
     const base = this.isGM ? projectAll(this.contacts) : publishedIndex();
     const extras = this.isGM ? {} : myExtras();
@@ -193,9 +193,8 @@ export class ContactIndex extends ApplicationV2 {
       case "edit": this.state.editing = true; this.draft = null; return this.render();
       case "cancel-edit": this.state.editing = false; this.draft = null; return this.render();
       case "delete": return this.deleteContact();
-      case "set-tier": return this.mutate(cur(), (c) => { c.tier = Number(btn.dataset.tier); });
+      case "set-tier": return this.mutate(cur(), (c) => { c.tier = Number(btn.dataset.tier); c.hidden = c.tier === 0; });
       case "reveal-field": return this.mutate(cur(), (c) => { c.reveal[btn.dataset.field] = !c.reveal[btn.dataset.field]; });
-      case "toggle-hidden": return this.mutate(cur(), (c) => { c.hidden = !c.hidden; });
       case "toggle-net": return this.toggleNet(this.state.selected);
       case "net-remove": return this.toggleNet(id, false);
       case "add-secret": return this.editRows((d) => d.secrets.push({ id: foundry.utils.randomID(8), text: "", reveal: false }));
@@ -381,10 +380,10 @@ export class ContactIndex extends ApplicationV2 {
     return this.render();
   }
 
-  async importSeed({ quiet = false } = {}) {
+  async importSeed({ quiet = false, after = 0 } = {}) {
     const seed = await (await fetch(SEED_URL)).json();
     if (!this.contacts.length) this.contacts = await loadContacts();
-    const { contacts, added } = mergeSeed(this.contacts, seed.contacts, { tier: 1 });
+    const { contacts, added } = mergeSeed(this.contacts, seed.contacts, { tier: 1, after });
     this.contacts = contacts;
     await saveContacts(this.contacts, { announce: false });
     if (!quiet) ui.notifications.info(t("Imported", { n: added }));

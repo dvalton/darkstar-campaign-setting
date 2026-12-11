@@ -27,7 +27,7 @@ const ICONS = {
 };
 export const icon = (n) => `<svg class="dci-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICONS[n] ?? ""}</svg>`;
 
-const tierKey = (n) => TIERS[n - 1];
+const tierKey = (n) => (n >= 1 ? TIERS[n - 1] : "unknown");
 
 export function meter(tier, label) {
   const segs = [1, 2, 3, 4].map((i) => `<i class="${i <= tier ? "on" : ""}"></i>`).join("");
@@ -118,7 +118,7 @@ export function dossier(p, ctx) {
   const attTxt = f.attitude?.redacted ? `<span class="dci-mini-redact">${esc(t("Redacted"))}</span>`
     : `<span class="dci-att" data-att="${esc(att)}"><i></i>${esc(t(`Att.${att}`))}</span>`;
 
-  const gmTier = gm ? `<span class="dci-tierpick" role="group" aria-label="${esc(t("Gm.tier"))}">${[1, 2, 3, 4].map((n) =>
+  const gmTier = gm ? `<span class="dci-tierpick" role="group" aria-label="${esc(t("Gm.tier"))}"><button type="button" data-action="set-tier" data-tier="0" class="dci-tier0 ${gm.tier === 0 ? "on" : ""}" title="${esc(t("Tier.unknownHint"))}">${icon("eyeoff")}</button>${[1, 2, 3, 4].map((n) =>
     `<button type="button" data-action="set-tier" data-tier="${n}" class="${n <= gm.tier ? "on" : ""}" title="${esc(t(`Tier.${tierKey(n)}`))}"></button>`).join("")}</span>` : meter(p.tier, tierName);
   const gmAtt = gm ? `<select data-quick="attitude" aria-label="${esc(t("Gm.attitude"))}">${ATTITUDES.map((a) =>
     `<option value="${a}" ${a === gm.attitude ? "selected" : ""}>${esc(t(`Att.${a}`))}</option>`).join("")}</select>${gmEye("attitude", gm, t)}` : attTxt;
@@ -148,7 +148,6 @@ export function dossier(p, ctx) {
       <textarea data-notes="group" rows="3" placeholder="${esc(t("NoNotes"))}">${esc(notes.group ?? "")}</textarea></section>`;
 
   const gmBar = gm ? `<div class="dci-gmbar">
-      <button type="button" data-action="toggle-hidden" class="dci-btn ${gm.hidden ? "is-warn" : ""}">${icon(gm.hidden ? "eyeoff" : "eye")}${esc(t(gm.hidden ? "Gm.hidden" : "Gm.visible"))}</button>
       <button type="button" data-action="toggle-net" class="dci-btn ${gm.onNet ? "is-on" : ""}">${icon("net")}${esc(t(gm.onNet ? "OnNet" : "OffNet"))}</button>
       <span class="dci-spacer"></span>
       ${gm.actor ? `<button type="button" data-action="open-actor" class="dci-btn">${icon("edit")}${esc(t("Gm.sheet"))}</button>` : ""}
@@ -170,7 +169,7 @@ export function dossier(p, ctx) {
     </header>
     <dl class="dci-data">
       ${dataRow(t("Lab.sts"), stHtml)}
-      ${dataRow(t("Lab.clr"), `${gmTier}<span class="dci-tiername">${esc(tierName)}</span>`)}
+      ${dataRow(t("Lab.clr"), `${gmTier}<span class="dci-tiername">${esc(gm ? t(`Tier.${tierKey(gm.tier)}`) : tierName)}</span>`)}
       ${dataRow(t("Lab.att"), gmAtt)}
       ${dataRow(t("Lab.loc"), loc + (gm ? gmEye("place", gm, t) : ""))}
       ${dataRow(t("Lab.lag"), lagTxt + (party ? ` <span class="dci-muted dci-from">· ${esc(t("PartyAt"))} ${esc(party)}</span>` : ""))}

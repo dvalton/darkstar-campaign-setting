@@ -198,6 +198,9 @@
 .dci-eye:disabled { cursor: default; opacity: 0.75; }
 .dci-tierpick { display: inline-flex; gap: 3px; }
 .dci-tierpick button { width: 22px; height: 10px; padding: 0; border: 1px solid var(--ci-line-2); border-radius: 2px; background: rgba(150, 175, 215, 0.08); cursor: pointer; }
+.dci-tierpick button.dci-tier0 { width: 18px; height: 14px; margin-right: 4px; display: inline-grid; place-items: center; color: var(--ci-dim, #7f8da3); background: transparent; }
+.dci-tierpick button.dci-tier0 .dci-ic { width: 12px; height: 12px; }
+.dci-tierpick button.dci-tier0.on { background: rgba(255, 170, 90, 0.18); border-color: #e0a060; color: #e0a060; box-shadow: none; }
 .dci-tierpick button.on { background: var(--ci-ice); border-color: var(--ci-ice); box-shadow: 0 0 6px rgba(159, 214, 255, 0.5); }
 .dci-switch { position: relative; display: inline-block; width: 30px; height: 17px; flex: none; cursor: pointer; }
 .dci-switch input { opacity: 0; width: 0; height: 0; position: absolute; }
