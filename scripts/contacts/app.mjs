@@ -154,6 +154,10 @@ export class ContactIndex extends ApplicationV2 {
     if (this._wired === el) return;
     this._wired = el;
     el.addEventListener("click", (ev) => this.onClick(ev));
+    el.addEventListener("keydown", (ev) => {
+      const card = ev.target.closest?.('.dci-card[role="button"]');
+      if (card && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); card.click(); }
+    });
     el.addEventListener("change", (ev) => this.onChange(ev));
     el.addEventListener("input", (ev) => this.onInput(ev));
     el.addEventListener("submit", (ev) => { ev.preventDefault(); this.saveEditor(); });

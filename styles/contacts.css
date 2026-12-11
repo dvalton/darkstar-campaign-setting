@@ -100,6 +100,7 @@
 .dci-card::before, .dci-card::after { content: ""; position: absolute; width: 9px; height: 9px; border-color: var(--ci-line-2); border-style: solid; pointer-events: none; transition: border-color 0.16s; }
 .dci-card::before { top: 5px; left: 5px; border-width: 1px 0 0 1px; }
 .dci-card::after { bottom: 5px; right: 5px; border-width: 0 1px 1px 0; }
+.dci-card:focus-visible { outline: 1px solid var(--ci-ice); outline-offset: 2px; }
 .dci-card:hover { transform: translateY(-2px); border-color: rgba(159, 214, 255, 0.35); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35); }
 .dci-card:hover::before, .dci-card:hover::after, .dci-card.is-selected::before, .dci-card.is-selected::after { border-color: var(--ci-ice); }
 .dci-card.is-selected { border-color: rgba(159, 214, 255, 0.55); box-shadow: 0 0 0 1px rgba(159, 214, 255, 0.25), 0 12px 28px rgba(0, 0, 0, 0.4); background: linear-gradient(160deg, rgba(34, 46, 66, 0.95), rgba(13, 18, 28, 0.95)); }
@@ -328,9 +329,9 @@
 .dci .dci-maplink:hover { background: var(--ci-ice-dim); }
 .dci .dci-maplink svg { width: 11px; height: 11px; flex: none; }
 
-/* Foundry styles every <button> (fixed height, centred flex): the contact cards are buttons, so pin them down. */
-.dsc-contact-index .dci-grid > button.dci-card { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-rows: 1fr auto; align-items: start; justify-content: stretch;
+/* Contact cards are not <button>s (Foundry forces button height); keep their layout explicit anyway. */
+.dsc-contact-index .dci-grid > .dci-card { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-rows: 1fr auto; align-items: start; justify-content: stretch;
   width: auto; height: auto; min-height: 104px; margin: 0; padding: 12px 12px 10px; line-height: 1.45; text-align: left; font: inherit; color: inherit; text-transform: none; letter-spacing: normal; }
-.dsc-contact-index .dci-grid > button.dci-card:not(:hover):not(.is-selected) { box-shadow: none; }
-.dsc-contact-index .dci-grid > button.dci-card .dci-card-text, .dsc-contact-index .dci-grid > button.dci-card .dci-card-text * { text-align: left; }
-.dsc-contact-index .dci-grid > button.dci-card .dci-meter { align-self: end; justify-self: start; }
+.dsc-contact-index .dci-grid > .dci-card:not(:hover):not(.is-selected) { box-shadow: none; }
+.dsc-contact-index .dci-grid > .dci-card .dci-card-text, .dsc-contact-index .dci-grid > .dci-card .dci-card-text * { text-align: left; }
+.dsc-contact-index .dci-grid > .dci-card .dci-meter { align-self: end; justify-self: start; }

@@ -61,7 +61,7 @@ export const portraitHtml = (p) => portrait(p, "dci-ph-face");
 /** A contact card. `embed`: the same card inside another module's window (it opens the Contact Index on click). */
 export function card(p, { t, selected, isNew, embed = false }) {
   const fac = p.fields.faction?.value;
-  return `<button type="button" class="dci-card ${selected ? "is-selected" : ""}${embed ? " is-embed" : ""}" data-action="${embed ? "open-contact" : "select"}" data-id="${esc(p.id)}"
+  return `<div role="button" tabindex="0" class="dci-card ${selected ? "is-selected" : ""}${embed ? " is-embed" : ""}" data-action="${embed ? "open-contact" : "select"}" data-id="${esc(p.id)}"
       data-tier="${p.tier}" data-status="${esc(statusOf(p))}"${embed ? ` title="${esc(t("OpenInIndex"))}"` : ` aria-pressed="${selected ? "true" : "false"}"`}>
     ${portrait(p)}
     <span class="dci-card-text">
@@ -77,7 +77,7 @@ export function card(p, { t, selected, isNew, embed = false }) {
     </span>
     ${meter(p.tier, t(`Tier.${tierKey(p.tier)}`))}
     ${isNew ? `<span class="dci-new" title="${esc(t("New"))}"></span>` : ""}
-  </button>`;
+  </div>`;
 }
 
 /* ------------------------------------------------------------------ dossier */

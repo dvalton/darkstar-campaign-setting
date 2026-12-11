@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.13.1
+
+- Contact cards are no longer buttons, so Foundry's button style can't squeeze them: long names, callsigns and roles keep the clearance bars inside the card. Cards still open with a click, Enter or Space.
+
 ## 1.13.0
 
 - **Sort the contact list** by clearance (default), name, recently updated, faction or status. Each user's choice is remembered. The GM's clearance filter also offers *Unknown*.
