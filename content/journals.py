@@ -121,8 +121,8 @@ def using(fld):
         ("Tools", html(
             "<ul><li><strong>Light-Lag Calculator</strong> — signal delay and travel time between bodies of the Solar "
             "System for the current game date, using the calendar of the world.</li>"
-            "<li><strong>Mission Retrieval</strong> — the DSC budget for the party's level and size (to level 20), and "
-            "an eligibility check for any dropped item.</li>"
+            "<li><strong>DSC Quartermaster</strong> — the cell's shared requisition for a mission (see the "
+            "Mission Retrieval journal). Token controls, <code>Shift+Q</code>, the macro or the Solar Line menu.</li>"
             "<li><strong>Ancestry Migration</strong> — converts an existing character (for example a shirren built "
             "with the Player's Guide reskin) to a Darkstar ancestry and heritage, replacing ancestry feats one by one "
             "while keeping everything else.</li></ul>",
@@ -488,6 +488,25 @@ def dsc_journals(fld):
             "resupply operation.</li><li>One item can be a <strong>mission-critical find</strong>: free, but turned in at "
             "debrief unless command releases it.</li></ul>",
             "<em>Finding equipment feels good. Escaping with it feels earned.</em>")),
+        ("The DSC Quartermaster", html(
+            "One window shared by the whole cell, open from the token controls, <code>Shift+Q</code>, the macro or the "
+            "Solar Line menu (Quartermaster Drop). A GM must be connected: every request is checked on the GM's side.",
+            "<ul><li><strong>Command opens the mission.</strong> The GM gives it a name and codename, writes the "
+            "<em>DSC Intelligence</em> the players see while choosing, sets the party level, the budget percentage "
+            "(cut it when the Crisis says so), uncommon access, the characters and the cell leader. Until then players "
+            "see <em>No authorised mission</em>. Drop an item on <em>Cleared by Command</em> to allow it past rarity "
+            "and level.</li>"
+            "<li><strong>Each player drags items</strong> from a compendium or the Items directory onto their own "
+            "column. Rarity, level and budget are checked; the item is charged to that character's share (per-PC "
+            "budget × the mission's percentage).</li>"
+            "<li><strong>Over a share</strong>, the item waits for the <strong>cell leader</strong>, who authorises or "
+            "declines it. Authorised, the excess comes equally from the other characters' shares (whoever runs short "
+            "gives what they have). If the cell can't cover it, <strong>Command refuses it</strong> outright. The "
+            "leader's own overruns need no request. Returning an item refunds everyone who paid for it.</li>"
+            "<li>The soft limits above are shown as notes; they never block.</li>"
+            "<li><strong>The leader signs the authorisation</strong> (no requests pending): every item goes to its "
+            "character's sheet, a requisition order is posted in chat, and unspent credits expire with the mission. "
+            "The GM can strike any item or cancel the mission, and closes it after signing.</li></ul>")),
     ], fld, 2)
 
 

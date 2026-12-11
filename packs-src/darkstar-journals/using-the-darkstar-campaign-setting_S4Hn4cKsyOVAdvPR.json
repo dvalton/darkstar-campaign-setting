@@ -93,7 +93,7 @@
         "level": 1
       },
       "text": {
-        "content": "<ul><li><strong>Light-Lag Calculator</strong> — signal delay and travel time between bodies of the Solar System for the current game date, using the calendar of the world.</li><li><strong>Mission Retrieval</strong> — the DSC budget for the party's level and size (to level 20), and an eligibility check for any dropped item.</li><li><strong>Ancestry Migration</strong> — converts an existing character (for example a shirren built with the Player's Guide reskin) to a Darkstar ancestry and heritage, replacing ancestry feats one by one while keeping everything else.</li></ul>\n<p>All three are in the Darkstar Macros compendium and in the module's API (<code>game.modules.get('darkstar-campaign-setting').api</code>).</p>",
+        "content": "<ul><li><strong>Light-Lag Calculator</strong> — signal delay and travel time between bodies of the Solar System for the current game date, using the calendar of the world.</li><li><strong>DSC Quartermaster</strong> — the cell's shared requisition for a mission (see the Mission Retrieval journal). Token controls, <code>Shift+Q</code>, the macro or the Solar Line menu.</li><li><strong>Ancestry Migration</strong> — converts an existing character (for example a shirren built with the Player's Guide reskin) to a Darkstar ancestry and heritage, replacing ancestry feats one by one while keeping everything else.</li></ul>\n<p>All three are in the Darkstar Macros compendium and in the module's API (<code>game.modules.get('darkstar-campaign-setting').api</code>).</p>",
         "format": 1
       },
       "sort": 500000,

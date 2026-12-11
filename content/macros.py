@@ -4,7 +4,7 @@ from lib import make_id, REG
 P = "darkstar-macros"
 MACROS = [
     ("Light-Lag Calculator", "game.modules.get('darkstar-campaign-setting')?.api?.lightLag();", "icons/magic/time/clock-stopwatch-white-blue.webp"),
-    ("Mission Retrieval", "game.modules.get('darkstar-campaign-setting')?.api?.retrieval();", "icons/containers/boxes/crate-reinforced-grey.webp"),
+    ("DSC Quartermaster", "game.modules.get('darkstar-campaign-setting')?.api?.quartermaster();", "icons/containers/boxes/crate-reinforced-grey.webp"),
     ("Ancestry Migration", "game.modules.get('darkstar-campaign-setting')?.api?.migration();", "icons/magic/life/heart-cross-strong-flame-purple-orange.webp"),
     ("Darkstar Setup", "game.modules.get('darkstar-campaign-setting')?.api?.setup();", "icons/sundries/documents/document-sealed-signatures-red.webp"),
     ("Contact Index", "game.modules.get('darkstar-campaign-setting')?.api?.contacts?.open();", "icons/svg/book.svg"),

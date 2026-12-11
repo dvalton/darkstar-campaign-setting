@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.12.0
+
+**DSC Quartermaster**: the Mission Retrieval window becomes one requisition shared by the whole cell.
+
+- **Command opens the mission**: name, codename, *DSC Intelligence* shown to the players, party level, budget percentage, uncommon access, characters and cell leader (Mac by default). Until then players see *No authorised mission*. Items dropped on *Cleared by Command* are allowed past rarity and level.
+- **Each player drags items** onto their character. Rarity, level and budget are checked on the GM's side, and the item is charged to that character's share.
+- **Over a share**, the cell leader authorises or declines. The excess comes equally from the other shares; if the cell can't cover it, Command refuses it. The leader's own overruns need no request. Returning an item refunds everyone who paid for it.
+- **The leader signs the authorisation**: each item goes to its character's sheet (with quantity, and marked with the order), and a requisition order is posted in chat. Unspent credits expire.
+- The guide's soft limits (one permanent item each, two top-level items, consumables at most half) are shown as notes.
+- Open it from the token controls, `Shift+Q`, the *DSC Quartermaster* macro, the Solar Line menu (Quartermaster Drop) or `api.quartermaster()`. A GM must be connected.
+
 ## 1.11.0
 
 - **Act III, Adventure 1 NPCs** in the module: Renata Quaresma, Ivo Maranhão, Teo Alvarenga, Adaeze Brandt, Jennifer (and James, as a contact only), with portraits, plus the Corvo Team Operative for Brandt's encounter. Stat blocks are in the new **Darkstar Adventure NPCs (GM)** compendium, which players can't open.

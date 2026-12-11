@@ -1,0 +1,14 @@
+{
+  "_id": "ibiTQQJWbwBqqXn8",
+  "_key": "!macros!ibiTQQJWbwBqqXn8",
+  "name": "DSC Quartermaster",
+  "type": "script",
+  "command": "game.modules.get('darkstar-campaign-setting')?.api?.quartermaster();",
+  "img": "icons/containers/boxes/crate-reinforced-grey.webp",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "ownership": {
+    "default": 2
+  }
+}

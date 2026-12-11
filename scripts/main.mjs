@@ -1,8 +1,9 @@
 /**
- * Darkstar Campaign Setting — world setup, scene gravity, light-lag, mission retrieval, ancestry migration.
+ * Darkstar Campaign Setting — world setup, scene gravity, light-lag, DSC Quartermaster, ancestry migration.
  */
 import { BODIES, PLACES, PROFILES, AU_KM, report, fmtDuration } from "./core/orbits.mjs";
-import { budget, eligibility, credits } from "./core/retrieval.mjs";
+import { Quartermaster } from "./quartermaster/app.mjs";
+import { registerSettings as registerQmSettings, listen as listenQm, mission as qmMission } from "./quartermaster/service.mjs";
 import { gameDate } from "./core/gamedate.mjs";
 import { placePresets, presetIndex, mapApi, mapTarget } from "./core/places.mjs";
 import { ContactIndex } from "./contacts/app.mjs";
@@ -41,8 +42,14 @@ async function fromPack(pack, name) {
 
 /* ====================================================================== settings & setup */
 
+let qmLast = null;
 Hooks.once("init", () => {
   registerContactSettings();
+  registerQmSettings({ onChange: (v) => { const prev = qmLast; qmLast = v; Quartermaster.changed(v, prev); } });
+  game.keybindings?.register(MOD, "openQuartermaster", {
+    name: "DSC Quartermaster", editable: [{ key: "KeyQ", modifiers: ["Shift"] }],
+    onDown: () => { if (game.ready) Quartermaster.open(); return true; }
+  });
   game.keybindings?.register(MOD, "openContacts", {
     name: "DCS.CI.Key.open", editable: [{ key: "KeyC", modifiers: ["Shift"] }],
     onDown: () => { if (game.ready) ContactIndex.open(); return true; }
@@ -197,8 +204,12 @@ Hooks.on("getSceneControlButtons", (controls) => {
   if (tokenGroup) {
     const ci = { name: "dsc-contact-index", title: "DCS.CI.Title", icon: "fa-solid fa-address-book", button: true, order: 98,
       visible: true, onChange: () => ContactIndex.open(), onClick: () => ContactIndex.open() };
-    if (Array.isArray(tokenGroup.tools)) tokenGroup.tools.push(ci);
-    else tokenGroup.tools[ci.name] = ci;
+    const qm = { name: "dsc-quartermaster", title: "DSC Quartermaster", icon: "fa-solid fa-box-open", button: true, order: 98.5,
+      visible: true, onChange: () => Quartermaster.open(), onClick: () => Quartermaster.open() };
+    for (const t of [ci, qm]) {
+      if (Array.isArray(tokenGroup.tools)) tokenGroup.tools.push(t);
+      else tokenGroup.tools[t.name] = t;
+    }
   }
   if (!game.user.isGM) return;
   const tokens = controls.tokens ?? controls.find?.((c) => c.name === "token");
@@ -299,80 +310,6 @@ class LightLag extends ApplicationV2 {
   }
 }
 
-/* ====================================================================== mission retrieval */
-
-class Retrieval extends ApplicationV2 {
-  static DEFAULT_OPTIONS = {
-    id: "darkstar-retrieval", classes: ["darkstar-app"],
-    window: { title: "Mission Retrieval", icon: "fa-solid fa-box-open", resizable: true },
-    position: { width: 520, height: "auto" }
-  };
-
-  state = (() => {
-    const pcs = game.actors.filter((a) => a.type === "character" && a.hasPlayerOwner);
-    const level = Math.max(1, ...pcs.map((a) => a.level ?? 1));
-    return { level, pcs: Math.max(1, pcs.length), spent: 0, uncommon: false, last: null };
-  })();
-
-  _html() {
-    const s = this.state;
-    const b = budget(s.level, s.pcs);
-    const remaining = b.cell - s.spent;
-    let check = `<div class="darkstar-drop">Drop an item here to check it.</div>`;
-    if (s.last) {
-      const r = eligibility(s.last, { partyLevel: b.level, remaining, uncommonAccess: s.uncommon });
-      check = `<div class="darkstar-drop ${r.ok ? "ok" : "bad"}"><strong>${esc(s.last.name)}</strong> — ${r.ok ? "eligible" : "not eligible"}
-        <ul>${r.checks.map((c) => `<li class="${c.ok ? "ok" : "bad"}">${c.ok ? "✔" : "✘"} ${esc(c.label)}: ${esc(c.detail)}</li>`).join("")}</ul>
-        ${r.ok ? `<button type="button" data-action="spend">Record ${s.last.price.toLocaleString()} credits as retrieved</button>` : ""}</div>`;
-    }
-    return `<div class="darkstar-grid">
-      <label>Party level <input type="number" name="level" min="1" max="20" value="${s.level}"/></label>
-      <label>PCs <input type="number" name="pcs" min="1" max="10" value="${s.pcs}"/></label>
-      <label>Spent this mission <input type="number" name="spent" min="0" value="${s.spent}"/></label>
-      <label class="checkbox"><input type="checkbox" name="uncommon" ${s.uncommon ? "checked" : ""}/> Mission grants uncommon gear</label></div>
-      <table class="darkstar-table"><tbody>
-        <tr><th>Per PC</th><td>${b.perPc.toLocaleString()} credits</td></tr>
-        <tr><th>Cell budget</th><td><strong>${b.cell.toLocaleString()} credits</strong></td></tr>
-        <tr><th>Remaining</th><td><strong>${remaining.toLocaleString()} credits</strong></td></tr></tbody></table>
-      ${check}
-      <p class="hint">Soft limits: 1 permanent item per PC; at most 2 items of the highest allowed level per mission; consumables at most half the budget; one mission-critical find is free but turned in at debrief.</p>`;
-  }
-
-  async _renderHTML() { const div = document.createElement("div"); div.innerHTML = this._html(); return div; }
-  _replaceHTML(result, content) { content.replaceChildren(result); }
-
-  _onRender() {
-    const el = this.element;
-    if (this._wired === el) return;
-    this._wired = el;
-    el.addEventListener("change", () => {
-      const v = (n) => el.querySelector(`[name="${n}"]`);
-      Object.assign(this.state, { level: Number(v("level").value), pcs: Number(v("pcs").value),
-        spent: Number(v("spent").value), uncommon: v("uncommon").checked });
-      this.render();
-    });
-    el.addEventListener("dragover", (ev) => ev.preventDefault());
-    el.addEventListener("drop", async (ev) => {
-      ev.preventDefault();
-      const TE = foundry.applications.ux?.TextEditor?.implementation ?? TextEditor;
-      const data = TE.getDragEventData(ev);
-      const item = data?.uuid ? await fromUuid(data.uuid) : null;
-      if (!item || !item.system?.price) return ui.notifications.warn("Drop a physical item.");
-      this.state.last = { name: item.name, level: item.level ?? item.system.level?.value ?? 0,
-        price: credits(item.system.price), rarity: item.rarity ?? item.system.traits?.rarity ?? "common",
-        consumable: item.type === "consumable" || item.system?.traits?.value?.includes("consumable") };
-      this.render();
-    });
-    el.addEventListener("click", (ev) => {
-      if (ev.target.closest("[data-action=spend]") && this.state.last) {
-        this.state.spent += this.state.last.price;
-        this.state.last = null;
-        this.render();
-      }
-    });
-  }
-}
-
 /* ====================================================================== ancestry migration */
 
 async function migration() {
@@ -458,9 +395,13 @@ Hooks.once("ready", async () => {
     contacts: contactsAPI(),
     /** The party's place, shared with the Darkstar System Map and the Solar Line: { label, body, site, fromScene }. */
     party: Object.freeze({ get: () => partyPlace(), set: (p) => setPartyPlace(p) }),
-    retrieval: () => new Retrieval().render({ force: true }),
+    /** The shared DSC Quartermaster (mission requisitions). `retrieval` is kept for the Solar Line menu. */
+    quartermaster: () => Quartermaster.open(),
+    retrieval: () => Quartermaster.open(),
     migration
   };
+  qmLast = qmMission();
+  listenQm();
   if (!["sf2e", "pf2e"].includes(game.system.id)) return;
   if (isLeadGM()) {
     await applyPackVisibility(game.settings.get(MOD, "humansOnly"));
