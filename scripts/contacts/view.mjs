@@ -3,12 +3,13 @@
  * renders in Foundry and in the visual test harness.
  */
 import { presetIndex } from "../core/places.mjs";
-import { TIERS, ATTITUDES, FACTIONS, FIELD_TIER, SECTIONS, NET_STATES, STATUSES, fmtLag } from "./model.mjs";
+import { TIERS, ATTITUDES, FACTIONS, FIELD_TIER, SECTIONS, NET_STATES, STATUSES, SORTS, fmtLag } from "./model.mjs";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
 const para = (s) => esc(s).split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, "<br>")}</p>`).join("");
 
 const ICONS = {
+  sort: '<path d="M7 5v14M4 16l3 3 3-3M17 19V5M14 8l3-3 3 3"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
   pin: '<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/>',
   net: '<circle cx="12" cy="12" r="2.2"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.6 4.6a10.4 10.4 0 0 0 0 14.8M19.4 4.6a10.4 10.4 0 0 1 0 14.8"/>',
@@ -297,9 +298,11 @@ export function shell(ctx) {
         <div class="dci-filters">
           <label class="dci-search">${icon("search")}<input type="search" data-filter="q" value="${esc(filters.q ?? "")}" placeholder="${esc(t("Search"))}" aria-label="${esc(t("Search"))}"></label>
           <select data-filter="faction" aria-label="${esc(t("Gm.faction"))}"><option value="">${esc(t("AllFactions"))}</option>${facOpts}</select>
-          <select data-filter="tier" aria-label="${esc(t("Gm.tier"))}"><option value="0">${esc(t("AllTiers"))}</option>${tierOpts}</select>
+          <select data-filter="tier" aria-label="${esc(t("Gm.tier"))}"><option value="0">${esc(t("AllTiers"))}</option>${tierOpts}${gm && gmView !== "player" ? `<option value="-1" ${Number(filters.tier) === -1 ? "selected" : ""}>${esc(t("Tier.unknown"))}</option>` : ""}</select>
           <select data-filter="status" aria-label="${esc(t("Gm.status"))}"><option value="">${esc(t("AllStatuses"))}</option>${STATUSES.map((x) =>
             `<option value="${x}" ${filters.status === x ? "selected" : ""}>${esc(t(`Status.${x}`))}</option>`).join("")}</select>
+          <label class="dci-sort">${icon("sort")}<select data-filter="sort" aria-label="${esc(t("Sort.label"))}">${SORTS.map((x) =>
+            `<option value="${x}" ${filters.sort === x ? "selected" : ""}>${esc(t(`Sort.${x}`))}</option>`).join("")}</select></label>
           <label class="dci-check"><input type="checkbox" data-filter="net" ${filters.net ? "checked" : ""}>${icon("net")}<span>${esc(t("OnNetOnly"))}</span></label>
         </div>
         <div class="dci-grid" role="list">${grid}</div>

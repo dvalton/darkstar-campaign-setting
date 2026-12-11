@@ -7,9 +7,9 @@ import { registerSettings as registerQmSettings, listen as listenQm, mission as 
 import { gameDate } from "./core/gamedate.mjs";
 import { placePresets, presetIndex, mapApi, mapTarget } from "./core/places.mjs";
 import { ContactIndex } from "./contacts/app.mjs";
-import { SEED_BATCH } from "./contacts/model.mjs";
+import { SEED_BATCH, RETIRED, retireSeed } from "./contacts/model.mjs";
 import { sharedCards } from "./contacts/share.mjs";
-import { registerSettings as registerContactSettings, ensurePublic, loadContacts, publishedIndex, myExtras, partyPlace, setPartyPlace } from "./contacts/store.mjs";
+import { registerSettings as registerContactSettings, ensurePublic, loadContacts, saveContacts, publishedIndex, myExtras, partyPlace, setPartyPlace } from "./contacts/store.mjs";
 
 const MOD = "darkstar-campaign-setting";
 const SYS = () => game.system.id;
@@ -445,6 +445,12 @@ async function initContacts() {
       await app.importSeed({ quiet: true, after: done });
       await game.settings.set(MOD, "contactsSeeded", true);
       await game.settings.set(MOD, "contactsSeedBatch", SEED_BATCH);
+    }
+    const retired = game.settings.get(MOD, "contactsRetired") ?? [];
+    if (RETIRED.some((r) => !retired.includes(r.id))) {
+      const { contacts, removed } = retireSeed(await loadContacts());
+      if (removed) await saveContacts(contacts, { announce: false });
+      await game.settings.set(MOD, "contactsRetired", RETIRED.map((r) => r.id));
     }
   } catch (err) {
     console.error(`${MOD} | Contact Index setup failed`, err);

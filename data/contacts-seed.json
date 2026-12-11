@@ -1398,30 +1398,6 @@
    "tier": 0,
    "actor": "Compendium.darkstar-campaign-setting.darkstar-adventure-npcs.Actor.OhaskXuVe4xRjfSd",
    "img": "modules/darkstar-campaign-setting/assets/portraits/jennifer.webp"
-  },
-  {
-   "id": "james",
-   "batch": 2,
-   "name": "James",
-   "role": "Man whose revelation about a threat to the Sun the party stopped",
-   "faction": "media",
-   "place": {
-    "label": null,
-    "body": null
-   },
-   "status": "deceased",
-   "sections": {
-    "profile": "His actions and his death weigh on the party and the witnesses. What he knew is tier 5, out of context, and the party was asked to forget it.",
-    "affiliations": "",
-    "channel": "",
-    "services": "",
-    "motives": ""
-   },
-   "uses": {
-    "abilities": []
-   },
-   "gmNotes": "Mentioned in passing; consequences unfold across the act. Not the same person as James Okoye unless you decide so.",
-   "tier": 0
   }
  ]
 }

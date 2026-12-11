@@ -156,6 +156,15 @@ export function canJoinNet(contacts, id, limit) {
   return list.filter((x) => x.onNet).length < Math.max(0, Number(limit) || 0);
 }
 
+/** Seed contacts withdrawn after release: removed from worlds that still have them unchanged (same id and role). */
+export const RETIRED = [{ id: "james", role: "Man whose revelation about a threat to the Sun the party stopped" }];
+
+export function retireSeed(contacts) {
+  const gone = (c) => RETIRED.some((r) => r.id === c.id && r.role === c.role);
+  const kept = contacts.filter((c) => !gone(c));
+  return { contacts: kept, removed: contacts.length - kept.length };
+}
+
 /** The newest batch in data/contacts-seed.json (1: setting NPCs; 2: Act III, Adventure 1). */
 export const SEED_BATCH = 2;
 
@@ -200,12 +209,34 @@ export function fmtLag(seconds) {
   return `${h.toFixed(1)} h`;
 }
 
-export function search(projections, { q = "", faction = "", tier = 0, net = false, status = "" } = {}) {
+export const SORTS = ["clearance", "name", "updated", "faction", "status"];
+
+/** Order the list: by clearance (default), name, last update, faction or status; ties by name. */
+export function sortContacts(list, by = "clearance") {
+  const name = (a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+  const fac = (p) => p.fields?.faction?.value ?? "~";
+  const st = (p) => { const i = STATUSES.indexOf(p.fields?.status?.value ?? "active"); return i < 0 ? 99 : i; };
+  const cmp = {
+    clearance: (a, b) => b.tier - a.tier || name(a, b),
+    name,
+    updated: (a, b) => (b.updated ?? 0) - (a.updated ?? 0) || name(a, b),
+    faction: (a, b) => fac(a).localeCompare(fac(b)) || name(a, b),
+    status: (a, b) => st(a) - st(b) || name(a, b)
+  }[SORTS.includes(by) ? by : "clearance"];
+  return [...list].sort(cmp);
+}
+
+export function search(projections, { q = "", faction = "", tier = 0, net = false, status = "", sort = null } = {}) {
+  const found = filterContacts(projections, { q, faction, tier, net, status });
+  return sort ? sortContacts(found, sort) : found;
+}
+
+function filterContacts(projections, { q, faction, tier, net, status }) {
   const needle = q.trim().toLowerCase();
   return projections.filter((p) => {
     if (faction && p.fields.faction?.value !== faction) return false;
     if (status && (p.fields.status?.value ?? "active") !== status) return false;
-    if (tier && p.tier !== Number(tier)) return false;
+    if (Number(tier) === -1 ? p.tier !== 0 : tier && p.tier !== Number(tier)) return false;
     if (net && !p.onNet) return false;
     if (!needle) return true;
     const hay = [p.name, p.callsign, p.fields.role?.value].filter(Boolean).join(" ").toLowerCase();

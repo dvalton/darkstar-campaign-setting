@@ -143,5 +143,11 @@
  "DCS.CI.Gm.noSheet": "This contact's actor was not found.",
  "DCS.CI.ImportedPack": "{n} contacts, {a} stat blocks and {i} portraits imported.",
  "DCS.CI.Tier.unknown": "Unknown",
- "DCS.CI.Tier.unknownHint": "Unknown: not on the players' list"
+ "DCS.CI.Tier.unknownHint": "Unknown: not on the players' list",
+ "DCS.CI.Sort.label": "Sort by",
+ "DCS.CI.Sort.clearance": "Clearance",
+ "DCS.CI.Sort.name": "Name (A–Z)",
+ "DCS.CI.Sort.updated": "Recently updated",
+ "DCS.CI.Sort.faction": "Faction",
+ "DCS.CI.Sort.status": "Status"
 }

@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   normalize, project, projectAll, projectExtras, mergeSeed, fromActor, canJoinNet, netStatus, lag, revealed, fmtLag,
-  search, FIELD_TIER, SECTIONS, SEED_BATCH
+  search, FIELD_TIER, SECTIONS, SEED_BATCH, RETIRED, retireSeed, sortContacts
 } from "../scripts/contacts/model.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -110,7 +110,30 @@ test("seed batches: an update adds only the new batch, and adventure NPCs start 
   const adv = contacts.filter((c) => seed.find((s) => s.id === c.id)?.batch === 2);
   assert.ok(adv.length >= 5 && adv.every((c) => c.tier === 0));
   assert.equal(projectAll(contacts).filter((p) => adv.some((c) => c.id === p.id)).length, 0, "players never see Unknown contacts");
-  assert.ok(contacts.find((c) => c.id === "james").status === "deceased");
+  assert.ok(!seed.some((s) => s.id === "james"), "the placeholder James is gone from the seed");
+});
+
+test("the withdrawn placeholder James is removed only if it is still the seeded one", () => {
+  const seeded = normalize({ id: "james", name: "James", role: RETIRED[0].role, tier: 0 });
+  const mine = normalize({ id: "james", name: "James", role: "Pilot, my own contact" });
+  assert.equal(retireSeed([seeded, normalize({ id: "rook", name: "Rook" })]).contacts.length, 1);
+  assert.equal(retireSeed([mine]).removed, 0);
+});
+
+test("sorting: clearance (default), name, recently updated, faction, status", () => {
+  const p = projectAll([
+    { id: "b", name: "Bea", tier: 1, faction: "media", status: "missing", updated: 5 },
+    { id: "a", name: "Abe", tier: 3, faction: "dsc", status: "active", updated: 1 },
+    { id: "c", name: "Cy", tier: 3, faction: "dsc", status: "deceased", updated: 9 }
+  ].map((x) => normalize(x)));
+  const ids = (by) => sortContacts(p, by).map((x) => x.id).join("");
+  assert.equal(ids("clearance"), "acb");
+  assert.equal(ids("name"), "abc");
+  assert.equal(ids("updated"), "cba");
+  assert.equal(ids("faction"), "acb");
+  assert.equal(ids("status"), "abc");
+  assert.equal(ids("bogus"), "acb");
+  assert.equal(search(p, { faction: "dsc", sort: "name" }).map((x) => x.id).join(""), "ac");
 });
 
 test("tier 0 Unknown: hidden from the players' list, shown once raised to Heard of; old hidden flag maps to 0", () => {

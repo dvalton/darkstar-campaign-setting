@@ -88,6 +88,8 @@
 .dci-search input[type="search"] { border: 0; background: transparent; flex: 1; padding: 6px 0; }
 .dci-search input[type="search"]:focus { outline: none; }
 .dci-search:focus-within { border-color: var(--ci-ice); }
+.dci-sort { display: inline-flex; align-items: center; gap: 6px; color: var(--ci-ink-3); margin: 0; }
+.dci-sort .dci-ic { width: 14px; height: 14px; }
 .dci-check { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ci-ink-2); cursor: pointer; white-space: nowrap; }
 .dci-check input { margin: 0; accent-color: var(--ci-ice); }
 .dci-grid { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(214px, 1fr)); gap: 10px; align-content: start; scrollbar-width: thin; scrollbar-color: var(--ci-line-2) transparent; }
@@ -325,3 +327,10 @@
   font-family: var(--ci-mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.5; cursor: pointer; white-space: nowrap; }
 .dci .dci-maplink:hover { background: var(--ci-ice-dim); }
 .dci .dci-maplink svg { width: 11px; height: 11px; flex: none; }
+
+/* Foundry styles every <button> (fixed height, centred flex): the contact cards are buttons, so pin them down. */
+.dsc-contact-index .dci-grid > button.dci-card { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-rows: 1fr auto; align-items: start; justify-content: stretch;
+  width: auto; height: auto; min-height: 104px; margin: 0; padding: 12px 12px 10px; line-height: 1.45; text-align: left; font: inherit; color: inherit; text-transform: none; letter-spacing: normal; }
+.dsc-contact-index .dci-grid > button.dci-card:not(:hover):not(.is-selected) { box-shadow: none; }
+.dsc-contact-index .dci-grid > button.dci-card .dci-card-text, .dsc-contact-index .dci-grid > button.dci-card .dci-card-text * { text-align: left; }
+.dsc-contact-index .dci-grid > button.dci-card .dci-meter { align-self: end; justify-self: start; }

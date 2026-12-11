@@ -207,6 +207,8 @@ export function registerSettings() {
   game.settings.register(MOD, "netState", { scope: "world", config: false, type: String, default: "active" });
   game.settings.register(MOD, "partyPlace", { scope: "world", config: false, type: Object, default: { label: "Earth", body: "earth", fromScene: true } });
   game.settings.register(MOD, "contactsSeeded", { scope: "world", config: false, type: Boolean, default: false });
+  game.settings.register(MOD, "contactsRetired", { scope: "world", config: false, type: Array, default: [] });
+  game.settings.register(MOD, "contactsSort", { scope: "client", config: false, type: String, default: "clearance" });
   game.settings.register(MOD, "contactsSeedBatch", { scope: "world", config: false, type: Number, default: 0 });
   game.settings.register(MOD, "contactsSeen", { scope: "client", config: false, type: Object, default: {} });
 }

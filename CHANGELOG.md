@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.13.0
+
+- **Sort the contact list** by clearance (default), name, recently updated, faction or status. Each user's choice is remembered. The GM's clearance filter also offers *Unknown*.
+- **Contact cards no longer break** in Foundry: the core button style was forcing their height, pushing the clearance bars out of the card.
+- The placeholder **James** from Act III is withdrawn (the campaign's own James is already in the index). Worlds that received it lose it on update, unless you edited its role.
+
 ## 1.12.0
 
 **DSC Quartermaster**: the Mission Retrieval window becomes one requisition shared by the whole cell.
@@ -13,7 +19,7 @@
 
 ## 1.11.0
 
-- **Act III, Adventure 1 NPCs** in the module: Renata Quaresma, Ivo Maranhão, Teo Alvarenga, Adaeze Brandt, Jennifer (and James, as a contact only), with portraits, plus the Corvo Team Operative for Brandt's encounter. Stat blocks are in the new **Darkstar Adventure NPCs (GM)** compendium, which players can't open.
+- **Act III, Adventure 1 NPCs** in the module: Renata Quaresma, Ivo Maranhão, Teo Alvarenga, Adaeze Brandt and Jennifer, with portraits, plus the Corvo Team Operative for Brandt's encounter. Stat blocks are in the new **Darkstar Adventure NPCs (GM)** compendium, which players can't open.
 - **Unknown clearance.** Below *Heard of* there is now *Unknown* (the crossed eye before the clearance segments): the contact isn't on the players' list at all. Raising it to *Heard of* shows it. This replaces the separate hide button; contacts that were hidden become Unknown.
 - The adventure contacts arrive as Unknown in existing worlds when the module updates, without touching the contacts already there (a contact you deleted doesn't come back).
 

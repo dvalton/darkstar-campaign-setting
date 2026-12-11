@@ -40,7 +40,7 @@ export class ContactIndex extends ApplicationV2 {
     return app.render({ force: true });
   }
 
-  state = { tab: "index", selected: null, filters: { q: "", faction: "", tier: 0, net: false, status: "" }, gmView: "gm", editing: false };
+  state = { tab: "index", selected: null, filters: { q: "", faction: "", tier: 0, net: false, status: "", sort: (() => { try { return game.settings.get(MOD, "contactsSort"); } catch { return "clearance"; } })() || "clearance" }, gmView: "gm", editing: false };
   contacts = [];
   draft = null;
 
@@ -210,6 +210,7 @@ export class ContactIndex extends ApplicationV2 {
     const el = ev.target;
     if (el.dataset.filter) {
       this.state.filters[el.dataset.filter] = el.type === "checkbox" ? el.checked : el.value;
+      if (el.dataset.filter === "sort") game.settings.set(MOD, "contactsSort", el.value);
       if (el.dataset.filter !== "q") return this.render();
       return;
     }

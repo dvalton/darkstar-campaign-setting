@@ -222,15 +222,6 @@ def build():
                          {"id": "s2", "text": "The DSC kept her away from the party with successive reassignments."}],
                 gmNotes="Level 8. Only appears in the final scene of Episode 3. What she knows and asks is still open; her full "
                         "name is not defined."),
-            _contact("james", actor=False, name="James", role="Man whose revelation about a threat to the Sun the party stopped",
-                faction="media", place={"label": None, "body": None}, status="deceased",
-                sections={
-                    "profile": "His actions and his death weigh on the party and the witnesses. What he knew is tier 5, out of "
-                               "context, and the party was asked to forget it.",
-                    "affiliations": "", "channel": "", "services": "", "motives": ""},
-                uses={"abilities": []},
-                gmNotes="Mentioned in passing; consequences unfold across the act. Not the same person as James Okoye unless "
-                        "you decide so."),
     ]
 
     return len(actors)
